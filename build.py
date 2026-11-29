@@ -1053,8 +1053,15 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "Thanksgiving Day edition: NYC retains LERA for the independent forensic probe of the Brooklyn Flatbush collapse — what was actually installed vs. what the plans showed (ENR, Nov 26); Skanska books an additional $275M award for a 48 MW Georgia data center, and ACHR News breaks down KnowHow's 737-review analysis of why homeowners fault HVAC contractors. In Florida, Spoke Aventura (363 units, Live Local) is planned for 2028, MGM is selected as GC for the $90M SQUARE Hallandale, and 2200 Brickell receives its final certificate of occupancy. Product Spotlight (new today): Innomotics GEN C generator (electrical) and A. O. Smith CAE Series tankless instant water heater (HVAC)."),
  "2026-11-28": ("sharma-tech-news-2026-11-28-*", "Saturday, November 28, 2026",
    "Day-after-Thanksgiving edition: Miami approves the $2B Midtown Park master plan (924 units, 1.2M sq. ft.; Florida YIMBY, Nov 27); Schneider Electric launches the 720 kW EVlink Pro DC charger and Boost Pro storage in Hong Kong, and the ACCA Contractor of the Future study puts top HVAC contractors at 21% net against a 7% average. In Florida, a $51.2M loan closes for the Terraces of Hialeah expansion and the $26M Naples Pier rebuild passes midway-pavilion framing. Product Spotlight (carried from Friday): Innomotics GEN C generator (electrical) and A. O. Smith CAE Series tankless instant water heater (HVAC)."),
+ "2026-11-29": ("sharma-tech-news-2026-11-29-*", "Sunday, November 29, 2026",
+   "Thanksgiving-weekend Sunday edition: Tecumseh will build its AL and Axion R290/A2L compressors at a new 30,000 sq. m. Hangzhou plant (ACHR News, Nov 28); EIA proposes Form EIA-872, the first data center energy survey covering every facility at 1 MW or more (Federal Register, Nov 27), and Google's Farciennes data center is paused after work continued on a revoked permit. SeaTac pauses airport permits for six months across 31 projects, and the Army offers nine bases for power-plus-data-center leases. In Florida, FDOT's Sarasota-Manatee RoadWatch sets the Nov 29-Dec 5 week and Jacksonville's YIGBY church-land housing ordinance sits in committee. Product Spotlight (carried from Friday): Innomotics GEN C generator (electrical) and A. O. Smith CAE Series tankless instant water heater (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-11-29": {
+  "lead": ("tech-2026-11-29-lead.webp", "Tecumseh Products Co. facility",
+    "A Tecumseh Products Co. facility — the Ann Arbor, Michigan compressor maker will build its AL and Axion commercial refrigeration compressors, designed for R290 and A2L refrigerants, at a new 30,000 sq. m. plant in Hangzhou, China, inaugurating Feb 26, 2027 (ACHR News, Nov 28).",
+    "Photo: Tecumseh Products Co. via ACHR News"),
+ },
  "2026-11-28": {
   "lead": ("tech-2026-11-28-lead.jpg", "Rendering of Midtown Park, Midtown Miami",
     "Rendering of Midtown Park — the $2 billion, 1.2-million sq. ft. master plan in Midtown Miami approved by the City Commission (approval announced Nov 24). Up to 924 residences, more than 120,000 sq. ft. of retail and about 60,000 sq. ft. of office space; Phase 1 is a 28-story, 280-residence tower, completion anticipated 2029.",
@@ -1166,6 +1173,14 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-11-29": {  # weekend edition: Friday's pair carried forward unchanged
+  "2.1": ("tech-genc.jpg", "Innomotics GEN C generator at SPS 2026",
+    "The Innomotics GEN C — a compact three-phase synchronous generator with brushless excitation, designed specifically for data center power supply, with Class H stator insulation and an unlimited operating-hours design for backup and continuous duty. Introduced Nov 26, 2026 at SPS 2026 in Nuremberg; price not published.",
+    "Photo: Innomotics GmbH via Media OutReach Newswire"),
+  "2.2": ("tech-cae.png", "A. O. Smith CAE Series tankless instant water heater at its launch",
+    "The A. O. Smith CAE Series — a tankless instant electric water heater positioned as the smallest in its class, in 3.5 kW and 5.5 kW variants, with a next-generation heat exchanger engineered for hard-water resistance. Unveiled Nov 26, 2026 in Makati for the Philippine market; no U.S. availability or pricing announced.",
+    "Photo: Philippines Graphic"),
+ },
  "2026-11-28": {  # weekend edition: Friday's pair carried forward unchanged
   "2.1": ("tech-genc.jpg", "Innomotics GEN C generator at SPS 2026",
     "The Innomotics GEN C — a compact three-phase synchronous generator with brushless excitation, designed specifically for data center power supply, with Class H stator insulation and an unlimited operating-hours design for backup and continuous duty. Introduced Nov 26, 2026 at SPS 2026 in Nuremberg; price not published.",
@@ -1579,16 +1594,16 @@ body = f"""
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
 <a class="photolink" href="tech/index.html">{photo_html(tech_lead, "")}</a>
-<h2 class="headline"><a href="tech/index.html">Miami approves the $2B Midtown Park master plan — 924 homes, 1.2M sq. ft. in Midtown</a></h2>
+<h2 class="headline"><a href="tech/index.html">Tecumseh to build R290/A2L compressors in a new Hangzhou plant — and EIA moves to count every big data center's power use</a></h2>
 <p class="spotline">Product Spotlight — Electrical: <b>Innomotics GEN C generator</b> · HVAC: <b>A. O. Smith CAE Series tankless instant water heater</b></p>
-<p class="byline">Sharma Tech · Edition of Nov 28, 2026</p>
+<p class="byline">Sharma Tech · Edition of Nov 29, 2026</p>
 <a class="cont" href="tech/index.html">Read today's tech briefing →</a></div>
 {permit_card}
 <h2 class="sec">Legal — Back Issues</h2><ul class="arch">{legal_arch}</ul>
 <h2 class="sec">Finance — Back Issues</h2><ul class="arch">{fin_arch}</ul>
 <h2 class="sec">Tech — Back Issues</h2><ul class="arch">{tech_arch}</ul>
 """
-(DOCS / "index.html").write_text(shell("", "Home — Saturday, November 28, 2026", body, active="home"), encoding="utf-8")
+(DOCS / "index.html").write_text(shell("", "Home — Sunday, November 29, 2026", body, active="home"), encoding="utf-8")
 for _path, (_title, _sbody, _sec) in STORY_PAGES.items():
     _p = DOCS / _path
     _p.parent.mkdir(parents=True, exist_ok=True)
