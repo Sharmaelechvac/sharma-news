@@ -455,7 +455,12 @@ IMAGES = {
     "The U.S. Capitol at dusk — the Senate on Wednesday, Nov 18 cleared the BAAJA permitting bill's last 60-vote hurdle (final cloture 65–31), leaving only a simple-majority passage vote.",
     "Photo: Heatmap News"),
   "finance": ("2026-11-27-lead.jpg", "Wall Street trading floor",
-    "Markets were closed Saturday, November 28: Friday's closes stand (Dow 50,774.94, S&P 500 7,297.49, 10-year 4.94%) as the Fed blackout began, Black Friday online finished at a record $13.1B (+11.1%) and AAA fell a tenth straight day (Florida diesel $5.4727).",
+    "Markets were closed Sunday, November 29: Friday's closes stand (Dow 50,774.94, S&P 500 7,297.49, 10-year 4.94%) as OPEC+ held targets and deferred 2027 levels to June 2027, AAA fell an eleventh straight day (Florida diesel $5.4682) and futures reopened higher.",
+    "Photo: Motley Fool"),
+ },
+ "2026-11-30": {
+  "lead": ("2026-11-27-lead.jpg", "Wall Street trading floor",
+    "U.S. markets were closed Sunday, November 29 for the weekend, leaving Friday's closes as the standing prints (Dow 50,774.94, S&P 500 7,297.49) while OPEC+ held output targets, AAA fell an eleventh straight day and futures reopened modestly higher into Cyber Monday.",
     "Photo: Motley Fool"),
  },
  "2026-11-29": {
@@ -565,6 +570,13 @@ def photo_html(entry, prefix, cls=""):
 
 # ---------- at-a-glance + key numbers (from each report's own summary) ----------
 FIN_GLANCE = {
+ "2026-11-30": [
+   "Sunday, November 29 was a weekend non-trading day — U.S. stock, bond and commodity exchanges were closed and published no settlements — so Friday's closes stand: Dow 50,774.94 (+1.18%), S&P 500 7,297.49 (+1.60%), Nasdaq 24,129.50 (+2.31%), 10-year Treasury 4.94%, MND daily 30-year 7.29%, COMEX copper $5.5170/lb, CME lumber $554.00, Brent $95.44/bbl, WTI $83.08/bbl. Today, Monday, November 30 is a full session and Cyber Monday.",
+   "OPEC+ met Sunday and punted: the 42nd Ministerial Meeting kept current output targets unchanged through Q1 2027, endorsed the first-ever capacity (MSC) assessment only as a reference for 2027 baselines, and deferred 2027 production levels to June 6, 2027 (or earlier) after Iraq (~4.9M b/d audited vs its 4.431M b/d quota) and Kazakhstan challenged their figures; further consultations run to end-March 2027. The seven voluntary-adjustment countries announced no January 2027 level and warned shipping and insurance costs remain above one-third of the commodity's value.",
+   "The Fed blackout (Nov 28–Dec 10) runs on with December +25 bp effectively fully priced for the Dec 8–9 FOMC (to 4.00%–4.25%). The week ahead: JOLTS Tue Dec 1, ADP Wed Dec 2, ISM Services and Freddie Mac Thu Dec 3, and the November jobs report Fri Dec 4 — UPDATE: FactSet consensus now +85,000 (was ~90,000), unemployment 4.1%. Futures reopened Sunday at 6 PM ET modestly higher: S&P 500 +0.1%, Nasdaq-100 +0.3%, Dow flat.",
+   "Weekend mortgage money did not move: Zillow's Sunday purchase table is identical to Saturday's — 30-year 7.18% (−22 bp on the week), 15-year 6.40% (−42 bp on the week) — and MND's 7.29% Friday print carries to Monday's first new lender sheets. Freddie Mac's 7.21% stands; next survey Thursday, December 3.",
+   "No new copper, lumber, steel, PVC or R-454B settlement exists for Sunday — Friday's prints stand (COMEX copper $5.5170/lb, LME three-month official $12,330/t, lumber $554.00, Nucor HRC $1,330/short ton; next Nucor CSP due today, Monday). Scrap corroborated Friday's snapback: clean copper grades +17¢/lb and Romex +4¢/lb on the Nov 27 session (ScrapMonster).",
+   "AAA fell an eleventh straight day: U.S. regular $3.5174/gal (−1.31¢), diesel $5.657 (−0.9¢); Florida regular $3.3338 (−0.83¢), diesel $5.4682 (−0.45¢). Central Florida price cuts nearly halved to 657 listings in the week ending Nov 28 (down 491), averaging −3.47%, with 61.19% on market 60+ days; Orange County led with 307. No new Sunday lending item and no new construction bankruptcy petition dated Sunday was found. Cyber Monday is expected at $15.1B (+6.2%)."],
  "2026-11-29": [
    "Saturday, November 28 was a weekend non-trading day — U.S. stock, bond and commodity exchanges were closed and published no settlements — so Friday's closes stand: Dow 50,774.94 (+1.18%), S&P 500 7,297.49 (+1.60%), Nasdaq 24,129.50 (+2.31%), 10-year Treasury 4.94%, MND daily 30-year 7.29%, COMEX copper $5.5170/lb, CME lumber $554.00, Brent $95.44/bbl, WTI $83.08/bbl. Next session: Monday, November 30 (full session, and Cyber Monday).",
    "The Fed went silent: the pre-meeting blackout began at 12:00 AM ET Saturday, November 28 and runs through December 10, with December +25 bp at 99.2%–100% for the December 8–9 FOMC (to 4.00%–4.25%). The November jobs report on Friday, December 4 (consensus ~90,000; unemployment 4.1%) is the last major print before the decision, with no Fed official able to comment on it.",
@@ -694,6 +706,10 @@ FIN_GLANCE = {
    "Oil settled slightly higher (Brent $93.14, WTI $86.01); AAA diesel held under $6 at $5.98/gal. Central Florida October closings fell 4.0% YoY with the median at $390,000 (+1.3%)."],
 }
 FIN_NUMBERS = {
+ "2026-11-30": [("U.S. markets (Sun)", "Closed — weekend"), ("Last Dow close (Fri)", "50,774.94 +1.18%"),
+   ("Futures (Sun 6 PM)", "S&P +0.1% · NQ +0.3%"), ("OPEC+ 2027 decision", "Deferred to Jun 6, 2027"),
+   ("Zillow 30-yr purch. (Sun)", "7.18%"), ("MND daily 30-yr (Fri)", "7.29%"),
+   ("AAA FL diesel (Sun)", "$5.4682/gal"), ("Central FL price cuts (wk)", "657 −3.47% avg")],
  "2026-11-29": [("U.S. markets (Sat)", "Closed — weekend"), ("Last Dow close (Fri)", "50,774.94 +1.18%"),
    ("Dec +25 bp odds (Sat)", "99.2%–100%"), ("Fed blackout", "Nov 28 – Dec 10"),
    ("Zillow 30-yr purch. (Sat)", "7.18%"), ("MND daily 30-yr (Fri)", "7.29%"),
@@ -759,9 +775,9 @@ FIN_NUMBERS = {
 HOME_GLANCE = [
  "Legal — biggest story: the Senate clears the BAAJA permitting bill's last 60-vote hurdle (Wed Nov 18) — budget waiver 70–26, substitute adopted 69–27, final cloture 65–31 — with the passage vote still pending at the cutoff.",
  "Legal — Florida: a thin day — the First DCA nominating commission opens applications for the Tanenbaum vacancy (due Dec 2), and the new leaders firm up an affordability agenda with Amendment 3 headed to the March regular session; IRS FIRE retires today and the OSHA HazCom deadline is tomorrow.",
- "Finance — Closed-market Saturday: Friday's closes stand (Dow 50,774.94, S&P 500 7,297.49, 10-year 4.94%, MND 30-year 7.29%) and the Fed blackout is now in effect (Nov 28–Dec 10) with December +25 bp at 99.2%–100% for the Dec 8–9 FOMC; the December 4 jobs report (consensus ~90,000) is the last print that can move the meeting. Zillow's Saturday purchase average was 7.18%.",
- "Finance — No new input print Saturday: Friday's settlements stand — COMEX copper $5.5170/lb, LME three-month official $12,330/t, lumber $554.00, Nucor HRC $1,330/short ton (next CSP Monday). No new PVC or R-454B print. Miami at Nov 28: houses 5.4 months of supply vs condos 13.0 months; October medians $710,000 (+2.5%) and $410,000 (−1.4%).",
- "Finance — Black Friday online finished at a record $13.1B (+11.1%), beating Adobe's $12.9B forecast; Cyber Monday (Mon Nov 30) is expected at $15.1B. AAA fell a tenth straight day — Florida diesel $5.4727/gal. OPEC+ meets today, Sunday Nov 29, after the cutoff, set to hold Q1 2027 targets. Brayman Precast heads to a Dec 16 asset sale. Markets are closed today, Sunday."]
+ "Finance — Closed-market Sunday: Friday's closes stand (Dow 50,774.94, S&P 500 7,297.49, 10-year 4.94%, MND 30-year 7.29%) and the Fed blackout runs on (Nov 28–Dec 10) with December +25 bp effectively fully priced for the Dec 8–9 FOMC; FactSet's consensus for the December 4 jobs report trimmed to +85,000. Zillow's Sunday purchase average was unchanged at 7.18%; futures reopened Sunday evening modestly higher.",
+ "Finance — No new input print Sunday: Friday's settlements stand — COMEX copper $5.5170/lb, LME three-month official $12,330/t, lumber $554.00, Nucor HRC $1,330/short ton (next CSP today, Monday). No new PVC or R-454B print. Scrap corroborated Friday's copper snapback: clean grades +17¢/lb on Nov 27. Central Florida price cuts nearly halved to 657 in the week ending Nov 28 (average −3.47%).",
+ "Finance — OPEC+ held output targets through Q1 2027 and deferred 2027 levels to June 6, 2027 after Iraq and Kazakhstan challenged the capacity audit. AAA fell an eleventh straight day — Florida diesel $5.4682/gal. Today, Monday Nov 30, is a full session and Cyber Monday (Adobe expects $15.1B)."]
 
 def glance_html(bullets):
     lis = "\n".join(f"<li>{b}</li>" for b in bullets)
@@ -929,6 +945,8 @@ def render_article(md_text, date, prefix):
             '<p class="totop"><a href="#top">Back to top ↑</a></p>')
 
 FIN = {  # date -> (report glob, weekday label, archive one-liner)
+ "2026-11-30": ("sharma-daily-finance-news-2026-11-30-*", "Monday, November 30, 2026",
+   "A closed-market Sunday with two real outcomes: OPEC+ kept output targets unchanged through Q1 2027 and deferred 2027 production levels to June 6, 2027 after Iraq and Kazakhstan challenged the first-ever capacity audit (Iraq audited ~4.9M b/d vs its 4.431M b/d quota), and AAA fell an eleventh straight day (U.S. regular $3.5174, Florida diesel $5.4682). Friday's closes stand (Dow 50,774.94, S&P 500 7,297.49, 10-year 4.94%, MND 30-year 7.29%, COMEX copper $5.5170/lb, lumber $554.00, Brent $95.44). Futures reopened Sunday evening modestly higher (S&P 500 +0.1%, Nasdaq-100 +0.3%, Dow flat) into today — a full session and Cyber Monday (Adobe expects $15.1B). The Fed blackout runs on (Nov 28–Dec 10) with December +25 bp effectively fully priced; FactSet's jobs consensus trimmed to +85,000 for Friday, December 4. Zillow's Sunday purchase average was unchanged at 7.18%. Central Florida price cuts nearly halved to 657 (week ending Nov 28, average −3.47%, 61.19% at 60+ days). No new Sunday lending item or construction bankruptcy petition was found."),
  "2026-11-29": ("sharma-daily-finance-news-2026-11-29-*", "Sunday, November 29, 2026",
    "A closed-market Saturday with three real events: the Fed blackout began at midnight (Nov 28–Dec 10) with December +25 bp at 99.2%–100% for the Dec 8–9 FOMC and the Dec 4 jobs report (consensus ~90,000, unemployment 4.1%) as the last pre-meeting print; Black Friday online finished at a record $13.1B (+11.1% y/y), beating Adobe's $12.9B forecast, with Cyber Monday (Mon Nov 30) expected at $15.1B; and AAA fell a tenth straight day (U.S. regular $3.5305, Florida diesel $5.4727). Friday's closes stand (Dow 50,774.94, S&P 500 7,297.49, 10-year 4.94%, MND 30-year 7.29%, COMEX copper $5.5170/lb, lumber $554.00, Brent $95.44). Zillow's Saturday purchase average was 7.18% (−22 bp on the week). OPEC+ meets today, Sunday Nov 29, after the cutoff — set to hold Q1 2027 targets, with the capacity audit (Iraq ~4.9M b/d) the contested item. Miami: houses 5.4 months of supply vs condos 13.0 months. Brayman Precast heads to a Dec 16 asset sale."),
  "2026-11-28": ("sharma-daily-finance-news-2026-11-28-*", "Saturday, November 28, 2026",
@@ -1019,7 +1037,7 @@ for date, (pat, label, one) in FIN.items():
     (DOCS / "finance" / "archive" / f"{date}.html").write_text(
         shell("../../", f"Finance Briefing — {label}", body, active="finance"), encoding="utf-8")
 
-latest = "2026-11-29"
+latest = "2026-11-30"
 body = (f'<p class="crumb"><span class="kicker">Finance Briefing · Latest Edition</span></p>'
         f'<article>{render_article(fin_report(latest), latest, "../")}</article>')
 (DOCS / "finance" / "index.html").write_text(
@@ -1626,8 +1644,8 @@ body = f"""
 <a class="cont" href="{LEGAL_BASE}/">Read today's legal briefing →</a></div>
 <div class="story"><span class="kicker">Finance Briefing</span>
 <a class="photolink" href="finance/index.html">{photo_html(home_imgs.get("finance"), "")}</a>
-<h2 class="headline"><a href="finance/index.html">{FIN['2026-11-29'][2]}</a></h2>
-<p class="byline">Finance Briefing — Warren Buffett, CFO · Edition of Nov 29, 2026</p>
+<h2 class="headline"><a href="finance/index.html">{FIN['2026-11-30'][2]}</a></h2>
+<p class="byline">Finance Briefing — Warren Buffett, CFO · Edition of Nov 30, 2026</p>
 <a class="cont" href="finance/index.html">Read today's finance briefing →</a></div>
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
@@ -1641,7 +1659,7 @@ body = f"""
 <h2 class="sec">Finance — Back Issues</h2><ul class="arch">{fin_arch}</ul>
 <h2 class="sec">Tech — Back Issues</h2><ul class="arch">{tech_arch}</ul>
 """
-(DOCS / "index.html").write_text(shell("", "Home — Sunday, November 29, 2026", body, active="home"), encoding="utf-8")
+(DOCS / "index.html").write_text(shell("", "Home — Monday, November 30, 2026", body, active="home"), encoding="utf-8")
 for _path, (_title, _sbody, _sec) in STORY_PAGES.items():
     _p = DOCS / _path
     _p.parent.mkdir(parents=True, exist_ok=True)
