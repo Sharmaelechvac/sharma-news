@@ -1023,6 +1023,8 @@ LEGAL = {  # date -> (weekday label, biggest-story one-liner for hub cards/lists
    "Biggest story: another thin Thanksgiving-week window \u2014 no Florida ruling dated Fri Nov 27 was confirmed; a Philadelphia jury's $264M verdict against Home Depot's roofing supplier SRS Distribution over a roofer's fatal fall (Mon Nov 23, reported in full Nov 24\u201327); plus the Eleventh Circuit's Figg debarment-by-affiliation ruling and Florida's A.C. culpable-negligence decision (both Wed Nov 25), the ACLU 'Investigation 18' unsealing (Fri Nov 27), the Topgolf overtime-arbitration ruling, and Norse Atlantic's bankruptcy filing (Fri Nov 27)."),
  "2026-11-29": ("Sunday, November 29, 2026",
    "Biggest story: the thinnest Saturday of the run \u2014 only one item dated Sat Nov 28 itself was confirmed (a small California Chapter 11); the government takes the construction-site ICE-raids fight to the Eleventh Circuit in Garcia Venegas v. Homan (notice Wed Nov 19, announced Mon Nov 23); plus FCC Chair Carr's vow to 'continue' against ABC (Fri Nov 27), Florida's Loving v. Gusar Chapter 727 insurance-proceeds ruling (Wed Nov 25), and DOJ's Pines Care asthma-trial fraud convictions (announced Mon Nov 23)."),
+ "2026-11-30": ("Monday, November 30, 2026",
+   "Biggest story: a thin Sunday \u2014 the only Florida item dated Sun Nov 29 itself confirmed is a Subchapter V Chapter 11 filing by West Palm Beach architectural and engineering firm Radise International, LC (S.D. Fla., Case No. 26-25798); plus Montana's warrantless-arrest injunction and Florida's Fourth DCA settlement-authority ruling in Eutsey (both Wed Nov 25), and two Supreme Court rulings from May 26, 2026 recirculated Sunday night as new."),
 }
 
 def fin_report(date):
@@ -1639,8 +1641,8 @@ body = f"""
 <div class="front">
 <div class="story nyt-lead"><span class="kicker">Legal Briefing</span>
 <a class="photolink" href="{LEGAL_BASE}/">{photo_html(home_imgs.get("legal"), "")}</a>
-<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-11-29'][1]}</a></h2>
-<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Nov 29, 2026</p>
+<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-11-30'][1]}</a></h2>
+<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Nov 30, 2026</p>
 <a class="cont" href="{LEGAL_BASE}/">Read today's legal briefing →</a></div>
 <div class="story"><span class="kicker">Finance Briefing</span>
 <a class="photolink" href="finance/index.html">{photo_html(home_imgs.get("finance"), "")}</a>
