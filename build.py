@@ -1075,8 +1075,18 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "Day-after-Thanksgiving edition: Miami approves the $2B Midtown Park master plan (924 units, 1.2M sq. ft.; Florida YIMBY, Nov 27); Schneider Electric launches the 720 kW EVlink Pro DC charger and Boost Pro storage in Hong Kong, and the ACCA Contractor of the Future study puts top HVAC contractors at 21% net against a 7% average. In Florida, a $51.2M loan closes for the Terraces of Hialeah expansion and the $26M Naples Pier rebuild passes midway-pavilion framing. Product Spotlight (carried from Friday): Innomotics GEN C generator (electrical) and A. O. Smith CAE Series tankless instant water heater (HVAC)."),
  "2026-11-29": ("sharma-tech-news-2026-11-29-*", "Sunday, November 29, 2026",
    "Thanksgiving-weekend Sunday edition: Tecumseh will build its AL and Axion R290/A2L compressors at a new 30,000 sq. m. Hangzhou plant (ACHR News, Nov 28); EIA proposes Form EIA-872, the first data center energy survey covering every facility at 1 MW or more (Federal Register, Nov 27), and Google's Farciennes data center is paused after work continued on a revoked permit. SeaTac pauses airport permits for six months across 31 projects, and the Army offers nine bases for power-plus-data-center leases. In Florida, FDOT's Sarasota-Manatee RoadWatch sets the Nov 29-Dec 5 week and Jacksonville's YIGBY church-land housing ordinance sits in committee. Product Spotlight (carried from Friday): Innomotics GEN C generator (electrical) and A. O. Smith CAE Series tankless instant water heater (HVAC)."),
+ "2026-11-30": ("sharma-tech-news-2026-11-30-*", "Monday, November 30, 2026",
+   "Thanksgiving-weekend Monday edition: Google confirms it has halted construction at its Farciennes, Belgium data center (AFP, Nov 29), and a Virginia judge freezes Google's $3B Botetourt County data center over an open-government violation (ruling Nov 23, reported Nov 29). The Karachi under-construction collapse toll rises to 16 (AP, Nov 29), and GS Group breaks ground on South Korea's 1.2 GW Donghae AI campus. In Florida, Serenity Gardens tops out in Miami Gardens and ANF Group will break ground on The Lutea at Mainstreet in Coconut Creek in December. Product Spotlight (new today): Schneider Electric EVlink Pro DC 720 + Boost Pro (electrical) and Elco Aerotop Evo P heat pumps (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-11-30": {
+  "lead": ("tech-2026-11-30-lead.jpg", "Google data center construction halted in Belgium",
+    "Google said Saturday it had halted construction of its data center in Farciennes, Belgium, after local authorities ruled the work lacked proper planning approval — the merged, water-cooled design's permit amendment was revoked in August and inspectors ordered about 300 workers off the site on Nov 26 (AFP, Nov 29).",
+    "Photo: AFP via TechXplore"),
+  "inline": ("tech-2026-11-30-inline.jpg", "Serenity Gardens under construction in Miami Gardens",
+    "Serenity Gardens under construction in Miami Gardens — the eight-story, 153-unit affordable senior housing project has topped out, with $63 million in construction financing and completion expected in 2028 (Florida YIMBY, Nov 29).",
+    "Photo: SG Holdings via Florida YIMBY"),
+ },
  "2026-11-29": {
   "lead": ("tech-2026-11-29-lead.webp", "Tecumseh Products Co. facility",
     "A Tecumseh Products Co. facility — the Ann Arbor, Michigan compressor maker will build its AL and Axion commercial refrigeration compressors, designed for R290 and A2L refrigerants, at a new 30,000 sq. m. plant in Hangzhou, China, inaugurating Feb 26, 2027 (ACHR News, Nov 28).",
@@ -1193,6 +1203,14 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-11-30": {
+  "2.1": ("tech-evlink.png", "Schneider Electric EVlink Pro DC 720 and Schneider Boost Pro launch",
+    "Schneider Electric's EVlink Pro DC 720 — a DC ultra-fast charger delivering up to 720 kW, 20%-80% in about 15 minutes, for up to 12 vehicles at once — launched in Hong Kong on Nov 27, 2026 alongside the Schneider Boost Pro battery storage system, scalable from 200 kWh to 2 MWh. Price not published.",
+    "Photo: Schneider Electric via Media OutReach Newswire"),
+  "2.2": ("tech-aerotop.jpg", "Elco Aerotop Evo P R290 air-to-water heat pump",
+    "The Elco Aerotop Evo P — a commercial air-to-water heat pump series on R290 (propane), in seven sizes from 40.1 kW to 84.4 kW, cascadeable to about 1.35 MW, with SCOP up to 4.70 and flow temperatures to 75 C. Reported by pv magazine Nov 27, 2026; no price or U.S. availability announced.",
+    "Photo: Elco / Ariston Group via pv magazine"),
+ },
  "2026-11-29": {  # weekend edition: Friday's pair carried forward unchanged
   "2.1": ("tech-genc.jpg", "Innomotics GEN C generator at SPS 2026",
     "The Innomotics GEN C — a compact three-phase synchronous generator with brushless excitation, designed specifically for data center power supply, with Class H stator insulation and an unlimited operating-hours design for backup and continuous duty. Introduced Nov 26, 2026 at SPS 2026 in Nuremberg; price not published.",
