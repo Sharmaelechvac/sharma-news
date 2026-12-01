@@ -455,7 +455,12 @@ IMAGES = {
     "The U.S. Capitol at dusk — the Senate on Wednesday, Nov 18 cleared the BAAJA permitting bill's last 60-vote hurdle (final cloture 65–31), leaving only a simple-majority passage vote.",
     "Photo: Heatmap News"),
   "finance": ("2026-11-27-lead.jpg", "Wall Street trading floor",
-    "Markets were closed Sunday, November 29: Friday's closes stand (Dow 50,774.94, S&P 500 7,297.49, 10-year 4.94%) as OPEC+ held targets and deferred 2027 levels to June 2027, AAA fell an eleventh straight day (Florida diesel $5.4682) and futures reopened higher.",
+    "November closed as the worst November since 2008 (S&P 500 −3.1% on the month) even as the Nasdaq rose 1.45% on Monday, November 30; builders sold off 3–4%, copper fell to $5.4620/lb, Nucor raised steel a 19th straight week to $1,345/ton and AAA fell a twelfth straight day (Florida diesel $5.4534).",
+    "Photo: Motley Fool"),
+ },
+ "2026-12-01": {
+  "lead": ("2026-11-27-lead.jpg", "Wall Street trading floor",
+    "November ended as the worst November since 2008 — S&P 500 −3.1% on the month, Nasdaq −3.8% — even as Monday's AI-led session rose (Nasdaq +1.45% to 24,479.21); builders fell 3–4% against the rally, copper settled at $5.4620/lb and steel rose a 19th straight week.",
     "Photo: Motley Fool"),
  },
  "2026-11-30": {
@@ -570,6 +575,13 @@ def photo_html(entry, prefix, cls=""):
 
 # ---------- at-a-glance + key numbers (from each report's own summary) ----------
 FIN_GLANCE = {
+ "2026-12-01": [
+   "Monday, November 30 was a full session and November's last: Nasdaq 24,479.21 (+1.45%), S&P 500 7,344.73 (+0.65%), Dow 50,823.73 (+0.10%), VIX 21.21 (−3.42%) — but November still closed as the worst November since 2008 (S&P 500 −3.1% on the month, Nasdaq −3.8%, Dow −1.8%). Builders were sold hard against the rally: Lennar $82.27 (−4.44%), D.R. Horton $151.85 (−3.16%), PulteGroup $130.43 (−3.02%), ITB $96.26 (−2.5%).",
+   "The Fed blackout (Nov 28–Dec 10) runs on; CME FedWatch prices December at 26.0 bp of hikes — +25 bp to 4.00%–4.25% at the Dec 8–9 FOMC plus a small 50 bp tail. Monday's data split: Chicago PMI beat at 57.4 (Oct 55.3) while the Dallas Fed index missed at 6.8 (Oct 13.4). At settlement the curve flattened: 2-year 4.739% (+2.9 bp), 10-year 4.930% (−0.6 bp), 30-year 5.306%. Prime stands at 7.00%.",
+   "Mortgage money ticked up: MND's daily 30-year rose 2 bp to 7.31% (15-year 6.95%, FHA 6.99%, VA 7.01%, jumbo 7.42%); Zillow's Monday purchase table was unchanged at 7.18% / 6.40%. Freddie Mac's 7.21% stands; next survey Thursday, December 3. Today brings JOLTS and ISM Manufacturing at 10:00 AM ET; the jobs report lands Friday, December 4 (FactSet consensus +85,000).",
+   "Inputs split: COMEX copper gave back Friday's bounce, settling at $5.4620/lb (−1.00%) and ending November −15.43%; LME three-month closed near $12,094/t — copper's worst London month since 2011. CME lumber (Jan 2027) fell $17.00 (−3.07%) to $537.00. Steel rose a 19th straight week: Nucor HRC spot $1,345/short ton (+$15), CSI $1,415, lead times 3–5 weeks. No new PVC or R-454B print.",
+   "Oil closed a brutal November: WTI (Jan) settled $82.40/bbl (−0.82%); expiring January Brent $95.66 (+0.23%) with active February Brent at $90.44 — November ≈ WTI −21% / Brent −19%, the first monthly loss since June. AAA fell a twelfth straight day: U.S. regular $3.5065, Florida regular $3.3271, Florida diesel $5.4534 (−1.48¢).",
+   "Cyber Monday ran ahead of forecast: $8.7B online through 5 PM ET (+8.7% y/y); Adobe raised the day to $15.2B–$15.6B (from $15.1B) and Cyber Week to $48.2B–$48.6B — the final tally was not published by the cutoff. No new Florida statewide release, no new lending/SBA item and no new construction bankruptcy petition dated Monday was found."],
  "2026-11-30": [
    "Sunday, November 29 was a weekend non-trading day — U.S. stock, bond and commodity exchanges were closed and published no settlements — so Friday's closes stand: Dow 50,774.94 (+1.18%), S&P 500 7,297.49 (+1.60%), Nasdaq 24,129.50 (+2.31%), 10-year Treasury 4.94%, MND daily 30-year 7.29%, COMEX copper $5.5170/lb, CME lumber $554.00, Brent $95.44/bbl, WTI $83.08/bbl. Today, Monday, November 30 is a full session and Cyber Monday.",
    "OPEC+ met Sunday and punted: the 42nd Ministerial Meeting kept current output targets unchanged through Q1 2027, endorsed the first-ever capacity (MSC) assessment only as a reference for 2027 baselines, and deferred 2027 production levels to June 6, 2027 (or earlier) after Iraq (~4.9M b/d audited vs its 4.431M b/d quota) and Kazakhstan challenged their figures; further consultations run to end-March 2027. The seven voluntary-adjustment countries announced no January 2027 level and warned shipping and insurance costs remain above one-third of the commodity's value.",
@@ -706,6 +718,10 @@ FIN_GLANCE = {
    "Oil settled slightly higher (Brent $93.14, WTI $86.01); AAA diesel held under $6 at $5.98/gal. Central Florida October closings fell 4.0% YoY with the median at $390,000 (+1.3%)."],
 }
 FIN_NUMBERS = {
+ "2026-12-01": [("Dow (Mon)", "50,823.73 +0.10%"), ("S&P 500 (Mon)", "7,344.73 +0.65%"),
+   ("Nasdaq (Mon)", "24,479.21 +1.45%"), ("10-yr Treasury (Mon)", "4.930% −0.6 bp"),
+   ("MND daily 30-yr (Mon)", "7.31% +2 bp"), ("COMEX copper (Mon)", "$5.4620/lb −1.00%"),
+   ("Nucor HRC spot", "$1,345/st +$15"), ("AAA FL diesel (Mon)", "$5.4534/gal")],
  "2026-11-30": [("U.S. markets (Sun)", "Closed — weekend"), ("Last Dow close (Fri)", "50,774.94 +1.18%"),
    ("Futures (Sun 6 PM)", "S&P +0.1% · NQ +0.3%"), ("OPEC+ 2027 decision", "Deferred to Jun 6, 2027"),
    ("Zillow 30-yr purch. (Sun)", "7.18%"), ("MND daily 30-yr (Fri)", "7.29%"),
@@ -775,9 +791,9 @@ FIN_NUMBERS = {
 HOME_GLANCE = [
  "Legal — biggest story: the Senate clears the BAAJA permitting bill's last 60-vote hurdle (Wed Nov 18) — budget waiver 70–26, substitute adopted 69–27, final cloture 65–31 — with the passage vote still pending at the cutoff.",
  "Legal — Florida: a thin day — the First DCA nominating commission opens applications for the Tanenbaum vacancy (due Dec 2), and the new leaders firm up an affordability agenda with Amendment 3 headed to the March regular session; IRS FIRE retires today and the OSHA HazCom deadline is tomorrow.",
- "Finance — Closed-market Sunday: Friday's closes stand (Dow 50,774.94, S&P 500 7,297.49, 10-year 4.94%, MND 30-year 7.29%) and the Fed blackout runs on (Nov 28–Dec 10) with December +25 bp effectively fully priced for the Dec 8–9 FOMC; FactSet's consensus for the December 4 jobs report trimmed to +85,000. Zillow's Sunday purchase average was unchanged at 7.18%; futures reopened Sunday evening modestly higher.",
- "Finance — No new input print Sunday: Friday's settlements stand — COMEX copper $5.5170/lb, LME three-month official $12,330/t, lumber $554.00, Nucor HRC $1,330/short ton (next CSP today, Monday). No new PVC or R-454B print. Scrap corroborated Friday's copper snapback: clean grades +17¢/lb on Nov 27. Central Florida price cuts nearly halved to 657 in the week ending Nov 28 (average −3.47%).",
- "Finance — OPEC+ held output targets through Q1 2027 and deferred 2027 levels to June 6, 2027 after Iraq and Kazakhstan challenged the capacity audit. AAA fell an eleventh straight day — Florida diesel $5.4682/gal. Today, Monday Nov 30, is a full session and Cyber Monday (Adobe expects $15.1B)."]
+ "Finance — November closed as the worst November since 2008 (S&P 500 −3.1% on the month, Nasdaq −3.8%) even as Monday's session rose (Nasdaq +1.45% to 24,479.21, S&P 500 7,344.73, Dow 50,823.73); builders fell 3–4% against the rally (Lennar −4.44%). The Fed blackout runs on (Nov 28–Dec 10) with December priced at 26.0 bp for the Dec 8–9 FOMC; MND's daily 30-year rose to 7.31%, Zillow's purchase average held at 7.18%.",
+ "Finance — Inputs split Monday: COMEX copper settled $5.4620/lb (−1.00%, November −15.43%) and lumber fell $17 to $537.00, while Nucor HRC rose a 19th straight week to $1,345/short ton (+$15). No new PVC or R-454B print. Chicago PMI beat at 57.4; the Dallas Fed index missed at 6.8.",
+ "Finance — WTI settled $82.40/bbl (November ≈ −21%, first monthly loss since June) and AAA fell a twelfth straight day — Florida diesel $5.4534/gal. Cyber Monday reached $8.7B online through 5 PM ET (+8.7%) and Adobe raised its forecast to $15.2B–$15.6B. Today brings JOLTS and ISM Manufacturing at 10:00 AM ET; the jobs report lands Friday, December 4."]
 
 def glance_html(bullets):
     lis = "\n".join(f"<li>{b}</li>" for b in bullets)
@@ -945,6 +961,8 @@ def render_article(md_text, date, prefix):
             '<p class="totop"><a href="#top">Back to top ↑</a></p>')
 
 FIN = {  # date -> (report glob, weekday label, archive one-liner)
+ "2026-12-01": ("sharma-daily-finance-news-2026-12-01-*", "Tuesday, December 1, 2026",
+   "November closed as the worst November since 2008 (S&P 500 −3.1% on the month, Nasdaq −3.8%, Dow −1.8%) even as Monday's AI-led session rose: Nasdaq 24,479.21 (+1.45%), S&P 500 7,344.73 (+0.65%), Dow 50,823.73 (+0.10%), VIX 21.21. Builders were sold hard against the rally (Lennar $82.27 −4.44%, D.R. Horton $151.85 −3.16%, PulteGroup $130.43 −3.02%, ITB $96.26 −2.5%). The curve flattened (2-year 4.739%, 10-year 4.930% at settlement); Chicago PMI beat at 57.4, Dallas Fed missed at 6.8; December is priced at 26.0 bp for the Dec 8–9 FOMC. MND's daily 30-year rose to 7.31%; Zillow's purchase average held at 7.18%. COMEX copper settled $5.4620/lb (−1.00%, November −15.43%); LME three-month closed near $12,094/t, its worst month since 2011; lumber fell $17 to $537.00; Nucor HRC rose a 19th straight week to $1,345/short ton. WTI settled $82.40 (November ≈ −21%); AAA fell a twelfth straight day (Florida diesel $5.4534). Cyber Monday hit $8.7B through 5 PM (+8.7%) and Adobe raised its forecast to $15.2B–$15.6B."),
  "2026-11-30": ("sharma-daily-finance-news-2026-11-30-*", "Monday, November 30, 2026",
    "A closed-market Sunday with two real outcomes: OPEC+ kept output targets unchanged through Q1 2027 and deferred 2027 production levels to June 6, 2027 after Iraq and Kazakhstan challenged the first-ever capacity audit (Iraq audited ~4.9M b/d vs its 4.431M b/d quota), and AAA fell an eleventh straight day (U.S. regular $3.5174, Florida diesel $5.4682). Friday's closes stand (Dow 50,774.94, S&P 500 7,297.49, 10-year 4.94%, MND 30-year 7.29%, COMEX copper $5.5170/lb, lumber $554.00, Brent $95.44). Futures reopened Sunday evening modestly higher (S&P 500 +0.1%, Nasdaq-100 +0.3%, Dow flat) into today — a full session and Cyber Monday (Adobe expects $15.1B). The Fed blackout runs on (Nov 28–Dec 10) with December +25 bp effectively fully priced; FactSet's jobs consensus trimmed to +85,000 for Friday, December 4. Zillow's Sunday purchase average was unchanged at 7.18%. Central Florida price cuts nearly halved to 657 (week ending Nov 28, average −3.47%, 61.19% at 60+ days). No new Sunday lending item or construction bankruptcy petition was found."),
  "2026-11-29": ("sharma-daily-finance-news-2026-11-29-*", "Sunday, November 29, 2026",
@@ -1039,7 +1057,7 @@ for date, (pat, label, one) in FIN.items():
     (DOCS / "finance" / "archive" / f"{date}.html").write_text(
         shell("../../", f"Finance Briefing — {label}", body, active="finance"), encoding="utf-8")
 
-latest = "2026-11-30"
+latest = "2026-12-01"
 body = (f'<p class="crumb"><span class="kicker">Finance Briefing · Latest Edition</span></p>'
         f'<article>{render_article(fin_report(latest), latest, "../")}</article>')
 (DOCS / "finance" / "index.html").write_text(
@@ -1097,8 +1115,18 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "Thanksgiving-weekend Sunday edition: Tecumseh will build its AL and Axion R290/A2L compressors at a new 30,000 sq. m. Hangzhou plant (ACHR News, Nov 28); EIA proposes Form EIA-872, the first data center energy survey covering every facility at 1 MW or more (Federal Register, Nov 27), and Google's Farciennes data center is paused after work continued on a revoked permit. SeaTac pauses airport permits for six months across 31 projects, and the Army offers nine bases for power-plus-data-center leases. In Florida, FDOT's Sarasota-Manatee RoadWatch sets the Nov 29-Dec 5 week and Jacksonville's YIGBY church-land housing ordinance sits in committee. Product Spotlight (carried from Friday): Innomotics GEN C generator (electrical) and A. O. Smith CAE Series tankless instant water heater (HVAC)."),
  "2026-11-30": ("sharma-tech-news-2026-11-30-*", "Monday, November 30, 2026",
    "Thanksgiving-weekend Monday edition: Google confirms it has halted construction at its Farciennes, Belgium data center (AFP, Nov 29), and a Virginia judge freezes Google's $3B Botetourt County data center over an open-government violation (ruling Nov 23, reported Nov 29). The Karachi under-construction collapse toll rises to 16 (AP, Nov 29), and GS Group breaks ground on South Korea's 1.2 GW Donghae AI campus. In Florida, Serenity Gardens tops out in Miami Gardens and ANF Group will break ground on The Lutea at Mainstreet in Coconut Creek in December. Product Spotlight (new today): Schneider Electric EVlink Pro DC 720 + Boost Pro (electrical) and Elco Aerotop Evo P heat pumps (HVAC)."),
+ "2026-12-01": ("sharma-tech-news-2026-12-01-*", "Tuesday, December 1, 2026",
+   "Dubai awards nearly $15.4B in new contracts on the $35B Al Maktoum airport expansion, including two 132/11-kV substations (ENR, Nov 30); Stantec wins a 10-year, $75M San Diego dam contract inside a program put at up to $3B, and Turner completes the $462M Adams Neurosciences Center. ABB will acquire EC fan maker Ziehl-Abegg for $2.65B, and 19 cold-formed steel standards enter the 2027 IBC. In Florida, Tampa clears 330 apartments in Ybor City and construction is under way on Place Louverture in Miami. Product Spotlight (new today): Hoymiles HoyUltra 522A C&I storage (electrical) and Sinko Heat Pump Air Conditioner II A (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-12-01": {
+  "lead": ("tech-2026-12-01-lead.jpg", "Renderings of Concourse 2 and Concourse 3 at Al Maktoum International Airport, Dubai",
+    "Renderings of Concourse 2 (left) and Concourse 3 (right) at Dubai's Al Maktoum International Airport — newly awarded contracts cover both concourses' superstructures, including long-span steel roof frameworks, facades and mechanical and electrical systems, plus two new 132/11-kV electrical substations (ENR, Nov 30).",
+    "Photo: Dubai Aviation Engineering Projects (DAEP) via ENR"),
+  "inline": ("tech-2026-12-01-inline.jpg", "Aerial view of the vacant apartment buildings at 1605 North Waters Court, Tampa",
+    "Aerial 3D view of the 11 vacant two-story apartment buildings at 1605 North Waters Court in Ybor City, Tampa, set to be demolished for a five-story, 330-apartment project whose rezoning the City Council approved on Nov 5 (Florida YIMBY, Nov 30).",
+    "Photo: Florida YIMBY"),
+ },
  "2026-11-30": {
   "lead": ("tech-2026-11-30-lead.jpg", "Google data center construction halted in Belgium",
     "Google said Saturday it had halted construction of its data center in Farciennes, Belgium, after local authorities ruled the work lacked proper planning approval — the merged, water-cooled design's permit amendment was revoked in August and inspectors ordered about 300 workers off the site on Nov 26 (AFP, Nov 29).",
@@ -1223,6 +1251,14 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-12-01": {
+  "2.1": ("tech-hoyultra.jpg", "Hoymiles HoyUltra 522A C&I energy storage cabinet",
+    "The Hoymiles HoyUltra 522A — a 125 kW / 522 kWh four-hour commercial storage system in a single cabinet, doubling its predecessor's capacity, with liquid-cooled LFP packs and an optional internal static transfer switch. Launched Nov 30, 2026; price not published.",
+    "Photo: Hoymiles via pv magazine Australia"),
+  "2.2": ("tech-sinko.png", "Sinko Heat Pump Air Conditioner II A outdoor unit and air handling unit",
+    "The Sinko Heat Pump Air Conditioner II A — a commercial R32 heat pump system pairing outdoor units from 8 HP to 54 HP, combinable to 756 kW, with direct-expansion air handling units, using on average 21% less refrigerant than R410A systems. Reported by pv magazine Nov 30, 2026; on sale since Oct 1, no price or U.S. availability announced.",
+    "Photo: Sinko Industries via pv magazine"),
+ },
  "2026-11-30": {
   "2.1": ("tech-evlink.png", "Schneider Electric EVlink Pro DC 720 and Schneider Boost Pro launch",
     "Schneider Electric's EVlink Pro DC 720 — a DC ultra-fast charger delivering up to 720 kW, 20%-80% in about 15 minutes, for up to 12 vehicles at once — launched in Hong Kong on Nov 27, 2026 alongside the Schneider Boost Pro battery storage system, scalable from 200 kWh to 2 MWh. Price not published.",
@@ -1646,22 +1682,22 @@ body = f"""
 <a class="cont" href="{LEGAL_BASE}/">Read today's legal briefing →</a></div>
 <div class="story"><span class="kicker">Finance Briefing</span>
 <a class="photolink" href="finance/index.html">{photo_html(home_imgs.get("finance"), "")}</a>
-<h2 class="headline"><a href="finance/index.html">{FIN['2026-11-30'][2]}</a></h2>
-<p class="byline">Finance Briefing — Warren Buffett, CFO · Edition of Nov 30, 2026</p>
+<h2 class="headline"><a href="finance/index.html">{FIN['2026-12-01'][2]}</a></h2>
+<p class="byline">Finance Briefing — Warren Buffett, CFO · Edition of Dec 1, 2026</p>
 <a class="cont" href="finance/index.html">Read today's finance briefing →</a></div>
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
 <a class="photolink" href="tech/index.html">{photo_html(tech_lead, "")}</a>
-<h2 class="headline"><a href="tech/index.html">Tecumseh to build R290/A2L compressors in a new Hangzhou plant — and EIA moves to count every big data center's power use</a></h2>
-<p class="spotline">Product Spotlight — Electrical: <b>Innomotics GEN C generator</b> · HVAC: <b>A. O. Smith CAE Series tankless instant water heater</b></p>
-<p class="byline">Sharma Tech · Edition of Nov 29, 2026</p>
+<h2 class="headline"><a href="tech/index.html">Dubai awards $15.4B on its $35B airport expansion — and ABB moves to buy EC fan maker Ziehl-Abegg for $2.65B</a></h2>
+<p class="spotline">Product Spotlight — Electrical: <b>Hoymiles HoyUltra 522A C&amp;I energy storage system</b> · HVAC: <b>Sinko Heat Pump Air Conditioner II A</b></p>
+<p class="byline">Sharma Tech · Edition of Dec 1, 2026</p>
 <a class="cont" href="tech/index.html">Read today's tech briefing →</a></div>
 {permit_card}
 <h2 class="sec">Legal — Back Issues</h2><ul class="arch">{legal_arch}</ul>
 <h2 class="sec">Finance — Back Issues</h2><ul class="arch">{fin_arch}</ul>
 <h2 class="sec">Tech — Back Issues</h2><ul class="arch">{tech_arch}</ul>
 """
-(DOCS / "index.html").write_text(shell("", "Home — Monday, November 30, 2026", body, active="home"), encoding="utf-8")
+(DOCS / "index.html").write_text(shell("", "Home — Tuesday, December 1, 2026", body, active="home"), encoding="utf-8")
 for _path, (_title, _sbody, _sec) in STORY_PAGES.items():
     _p = DOCS / _path
     _p.parent.mkdir(parents=True, exist_ok=True)
