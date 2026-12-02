@@ -455,7 +455,12 @@ IMAGES = {
     "The U.S. Capitol at dusk — the Senate on Wednesday, Nov 18 cleared the BAAJA permitting bill's last 60-vote hurdle (final cloture 65–31), leaving only a simple-majority passage vote.",
     "Photo: Heatmap News"),
   "finance": ("2026-11-27-lead.jpg", "Wall Street trading floor",
-    "November closed as the worst November since 2008 (S&P 500 −3.1% on the month) even as the Nasdaq rose 1.45% on Monday, November 30; builders sold off 3–4%, copper fell to $5.4620/lb, Nucor raised steel a 19th straight week to $1,345/ton and AAA fell a twelfth straight day (Florida diesel $5.4534).",
+    "Tuesday, December 1: stocks rose (Nasdaq +1.31% to 24,800.05) but the 10-year Treasury jumped back above 5% (~5.05%), MND's daily 30-year rose 10 bp to 7.41%, builders fell a second straight day (Lennar −2.46%), copper bounced to $5.5040/lb, SMU steel crossed $1,400/ton and AAA fell a thirteenth straight day (Florida diesel $5.4420).",
+    "Photo: Motley Fool"),
+ },
+ "2026-12-02": {
+  "lead": ("2026-11-27-lead.jpg", "Wall Street trading floor",
+    "Stocks rose Tuesday, December 1 (Nasdaq +1.31% to 24,800.05) while the 10-year Treasury jumped back above 5% (~5.05%), MND's daily 30-year mortgage rate rose 10 bp to 7.41% and builders fell a second straight day (Lennar −2.46%, PulteGroup −2.46%, D.R. Horton −2.35%).",
     "Photo: Motley Fool"),
  },
  "2026-12-01": {
@@ -575,6 +580,13 @@ def photo_html(entry, prefix, cls=""):
 
 # ---------- at-a-glance + key numbers (from each report's own summary) ----------
 FIN_GLANCE = {
+ "2026-12-02": [
+   "Tuesday, December 1 was a split session: Nasdaq 24,800.05 (+1.31%), S&P 500 7,404.20 (+0.81%), Dow 50,935.33 (+0.22%) — while Treasuries sold off: the 10-year jumped +12 to +13 bp to ~5.05%–5.06%, its first close above 5% since November 20; 2-year ~4.84%, 30-year ~5.41%.",
+   "The day's data was firm: October JOLTS openings rose +214,000 to 7.739 million (consensus 7.45M, highest since May 2024; construction openings fell to 259,000) and November ISM Manufacturing held at 55.4 (consensus 55.0) with prices paid easing 5.0 points to 70.2. FedWatch's Tuesday-morning print: 94.1% for +25 bp at the Dec 8–9 FOMC, 5.9% for +50 bp; the blackout runs to Dec 10.",
+   "Mortgage money took the hit: MND's daily 30-year jumped 10 bp to 7.41% (FHA 7.06%, VA 7.08%, jumbo 7.45%); Bankrate printed 7.27%; Freddie Mac's 7.21% stands to Thursday, December 3. Today brings ADP; the jobs report lands Friday, December 4 (consensus +85,000).",
+   "Builders fell a second straight day against the rally: Lennar $80.26 (−2.46%), PulteGroup $127.15 (−2.46%), D.R. Horton $148.16 (−2.35%), NVR −2.02%, ITB $94.80 (−1.52%). Two-day losses from Friday: Lennar −6.8%, D.R. Horton −5.5%.",
+   "Inputs: COMEX copper bounced +0.77% to $5.5040/lb (LME three-month $12,310/t); SMU hot-rolled coil averaged $1,405/short ton (+$10) — first above $1,400 since May 2022 — with Nucor's $1,345 spot standing. Lumber was quoted near $538.50 (UNVERIFIED as a CME settlement). No new U.S. PVC or R-454B print.",
+   "Oil surged on Gulf shipping reports: WTI settled $86.41 (+4.87%), February Brent $94.79 (+4.81%). AAA fell a thirteenth straight day: U.S. regular $3.4889, Florida regular $3.3054, Florida diesel $5.4420. Cyber Monday's final: $15.6B (+9.5%), a record; Cyber Week $48.6B. Florida consumer sentiment was flat at 69.1; the SBA opened disaster loans for six Florida flood counties (EIDL-only for Orange, Osceola, Polk, Seminole, Volusia)."],
  "2026-12-01": [
    "Monday, November 30 was a full session and November's last: Nasdaq 24,479.21 (+1.45%), S&P 500 7,344.73 (+0.65%), Dow 50,823.73 (+0.10%), VIX 21.21 (−3.42%) — but November still closed as the worst November since 2008 (S&P 500 −3.1% on the month, Nasdaq −3.8%, Dow −1.8%). Builders were sold hard against the rally: Lennar $82.27 (−4.44%), D.R. Horton $151.85 (−3.16%), PulteGroup $130.43 (−3.02%), ITB $96.26 (−2.5%).",
    "The Fed blackout (Nov 28–Dec 10) runs on; CME FedWatch prices December at 26.0 bp of hikes — +25 bp to 4.00%–4.25% at the Dec 8–9 FOMC plus a small 50 bp tail. Monday's data split: Chicago PMI beat at 57.4 (Oct 55.3) while the Dallas Fed index missed at 6.8 (Oct 13.4). At settlement the curve flattened: 2-year 4.739% (+2.9 bp), 10-year 4.930% (−0.6 bp), 30-year 5.306%. Prime stands at 7.00%.",
@@ -718,6 +730,10 @@ FIN_GLANCE = {
    "Oil settled slightly higher (Brent $93.14, WTI $86.01); AAA diesel held under $6 at $5.98/gal. Central Florida October closings fell 4.0% YoY with the median at $390,000 (+1.3%)."],
 }
 FIN_NUMBERS = {
+ "2026-12-02": [("10-yr Treasury (Tue)", "~5.05% +12–13 bp"), ("MND daily 30-yr (Tue)", "7.41% +10 bp"),
+   ("JOLTS openings (Oct)", "7.739M +214k"), ("ISM Mfg (Nov)", "55.4 · prices 70.2"),
+   ("Nasdaq (Tue)", "24,800.05 +1.31%"), ("COMEX copper (Tue)", "$5.5040/lb +0.77%"),
+   ("SMU HRC spot", "$1,405/st +$10"), ("AAA FL diesel (Tue)", "$5.4420/gal")],
  "2026-12-01": [("Dow (Mon)", "50,823.73 +0.10%"), ("S&P 500 (Mon)", "7,344.73 +0.65%"),
    ("Nasdaq (Mon)", "24,479.21 +1.45%"), ("10-yr Treasury (Mon)", "4.930% −0.6 bp"),
    ("MND daily 30-yr (Mon)", "7.31% +2 bp"), ("COMEX copper (Mon)", "$5.4620/lb −1.00%"),
@@ -961,6 +977,8 @@ def render_article(md_text, date, prefix):
             '<p class="totop"><a href="#top">Back to top ↑</a></p>')
 
 FIN = {  # date -> (report glob, weekday label, archive one-liner)
+ "2026-12-02": ("sharma-daily-finance-news-2026-12-02-*", "Wednesday, December 2, 2026",
+   "Tuesday, December 1 split: stocks rose (Nasdaq 24,800.05 +1.31%, S&P 500 7,404.20 +0.81%, Dow 50,935.33 +0.22%) while the 10-year Treasury jumped +12–13 bp back above 5% (~5.05%, first since Nov 20) on firm data — JOLTS openings +214,000 to 7.739M (consensus 7.45M) and ISM Manufacturing 55.4 with prices paid easing to 70.2. FedWatch's morning print: 94.1% for +25 bp at the Dec 8–9 FOMC. MND's daily 30-year jumped 10 bp to 7.41%. Builders fell a second straight day (Lennar $80.26 −2.46%, PulteGroup $127.15 −2.46%, D.R. Horton $148.16 −2.35%, ITB $94.80 −1.52%). COMEX copper bounced +0.77% to $5.5040/lb (LME 3-mo $12,310/t); SMU hot-rolled coil averaged $1,405/st, first above $1,400 since May 2022. WTI settled $86.41 (+4.87%) on Gulf shipping reports; AAA fell a thirteenth straight day (Florida diesel $5.4420). Cyber Monday final: $15.6B (+9.5%), a record; Cyber Week $48.6B. Florida sentiment flat at 69.1; SBA disaster loans opened for six Florida flood counties."),
  "2026-12-01": ("sharma-daily-finance-news-2026-12-01-*", "Tuesday, December 1, 2026",
    "November closed as the worst November since 2008 (S&P 500 −3.1% on the month, Nasdaq −3.8%, Dow −1.8%) even as Monday's AI-led session rose: Nasdaq 24,479.21 (+1.45%), S&P 500 7,344.73 (+0.65%), Dow 50,823.73 (+0.10%), VIX 21.21. Builders were sold hard against the rally (Lennar $82.27 −4.44%, D.R. Horton $151.85 −3.16%, PulteGroup $130.43 −3.02%, ITB $96.26 −2.5%). The curve flattened (2-year 4.739%, 10-year 4.930% at settlement); Chicago PMI beat at 57.4, Dallas Fed missed at 6.8; December is priced at 26.0 bp for the Dec 8–9 FOMC. MND's daily 30-year rose to 7.31%; Zillow's purchase average held at 7.18%. COMEX copper settled $5.4620/lb (−1.00%, November −15.43%); LME three-month closed near $12,094/t, its worst month since 2011; lumber fell $17 to $537.00; Nucor HRC rose a 19th straight week to $1,345/short ton. WTI settled $82.40 (November ≈ −21%); AAA fell a twelfth straight day (Florida diesel $5.4534). Cyber Monday hit $8.7B through 5 PM (+8.7%) and Adobe raised its forecast to $15.2B–$15.6B."),
  "2026-11-30": ("sharma-daily-finance-news-2026-11-30-*", "Monday, November 30, 2026",
@@ -1059,7 +1077,7 @@ for date, (pat, label, one) in FIN.items():
     (DOCS / "finance" / "archive" / f"{date}.html").write_text(
         shell("../../", f"Finance Briefing — {label}", body, active="finance"), encoding="utf-8")
 
-latest = "2026-12-01"
+latest = "2026-12-02"
 body = (f'<p class="crumb"><span class="kicker">Finance Briefing · Latest Edition</span></p>'
         f'<article>{render_article(fin_report(latest), latest, "../")}</article>')
 (DOCS / "finance" / "index.html").write_text(
