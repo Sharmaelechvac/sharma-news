@@ -1119,8 +1119,18 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "Thanksgiving-weekend Monday edition: Google confirms it has halted construction at its Farciennes, Belgium data center (AFP, Nov 29), and a Virginia judge freezes Google's $3B Botetourt County data center over an open-government violation (ruling Nov 23, reported Nov 29). The Karachi under-construction collapse toll rises to 16 (AP, Nov 29), and GS Group breaks ground on South Korea's 1.2 GW Donghae AI campus. In Florida, Serenity Gardens tops out in Miami Gardens and ANF Group will break ground on The Lutea at Mainstreet in Coconut Creek in December. Product Spotlight (new today): Schneider Electric EVlink Pro DC 720 + Boost Pro (electrical) and Elco Aerotop Evo P heat pumps (HVAC)."),
  "2026-12-01": ("sharma-tech-news-2026-12-01-*", "Tuesday, December 1, 2026",
    "Dubai awards nearly $15.4B in new contracts on the $35B Al Maktoum airport expansion, including two 132/11-kV substations (ENR, Nov 30); Stantec wins a 10-year, $75M San Diego dam contract inside a program put at up to $3B, and Turner completes the $462M Adams Neurosciences Center. ABB will acquire EC fan maker Ziehl-Abegg for $2.65B, and 19 cold-formed steel standards enter the 2027 IBC. In Florida, Tampa clears 330 apartments in Ybor City and construction is under way on Place Louverture in Miami. Product Spotlight (new today): Hoymiles HoyUltra 522A C&I storage (electrical) and Sinko Heat Pump Air Conditioner II A (HVAC)."),
+ "2026-12-02": ("sharma-tech-news-2026-12-02-*", "Wednesday, December 2, 2026",
+   "UPDATE: the House passes the BAAJA permitting overhaul 249-176, sending it to the White House (ENR, Dec 1); October construction spending rose 1% on data centers (up at least 8% for a fifth straight month, a 210% annualized rate) while manufacturing fell to its lowest since December 2022 (Construction Dive, Dec 1). UPDATE: NYC's post-collapse sweep reaches 41 stop-work orders at 36 sites with 147 violations. Cheniere awards Bechtel a $4.69B EPC for the Sabine Pass LNG expansion. In Florida, Glass House Boca Raton tops out, Spoke Aventura closes a $140M loan (update) and Brooks Rehabilitation spends $68M near Jacksonville. Product Spotlight (new today): Sol-Ark Limitless 100K hybrid inverter (electrical) and Lanair LS Pro waste oil heaters (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-12-02": {
+  "lead": ("tech-2026-12-02-lead.jpg", "Demonstrators in Brooklyn's Flatbush neighborhood mourning the victims of the Nov 11 building collapse",
+    "Demonstrators gather in Brooklyn's Flatbush neighborhood on Nov 18 to mourn the eight people killed in the Nov 11 building collapse — NYC's follow-up sweep has now issued 41 stop-work orders at 36 sites linked to the project team, with 147 violations across 167 sites examined (ENR, Dec 1).",
+    "Photo: Andrea Renault / STAR MAX / IPx via ENR"),
+  "inline": ("tech-2026-12-02-inline.jpg", "Glass House Boca Raton at its topping out",
+    "Glass House Boca Raton — a nine-story, 28-unit condominium at 280 East Palmetto Park Road with Kaufman Lynn Construction as general contractor — has topped out, with completion expected in late 2027 (Florida YIMBY, Dec 1).",
+    "Photo: Florida YIMBY"),
+ },
  "2026-12-01": {
   "lead": ("tech-2026-12-01-lead.jpg", "Renderings of Concourse 2 and Concourse 3 at Al Maktoum International Airport, Dubai",
     "Renderings of Concourse 2 (left) and Concourse 3 (right) at Dubai's Al Maktoum International Airport — newly awarded contracts cover both concourses' superstructures, including long-span steel roof frameworks, facades and mechanical and electrical systems, plus two new 132/11-kV electrical substations (ENR, Nov 30).",
@@ -1253,6 +1263,14 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-12-02": {
+  "2.1": ("tech-solark.png", "Sol-Ark Limitless 100K commercial hybrid inverter",
+    "The Sol-Ark Limitless 100K — a 100 kW commercial hybrid inverter with native 277/480V three-phase integration, up to 200 kW of DC PV input across six MPPTs, parallel operation of up to 10 units and backup transfer under 15 milliseconds. Launched Dec 1, 2026; price not published.",
+    "Photo: Sol-Ark via Newswire.com"),
+  "2.2": ("tech-lanair.png", "Lanair LS Pro Series waste oil heater",
+    "The Lanair LS Pro Series — five waste oil heater models at 150,000, 225,000 and 300,000 BTU/hr that burn eligible used oil on site to heat shops and garages, with the LS-225D and LS-300D ductable to service bays. Announced Dec 1, 2026 (GlobeNewswire dateline); price not published.",
+    "Photo: Lanair via GlobeNewswire"),
+ },
  "2026-12-01": {
   "2.1": ("tech-hoyultra.jpg", "Hoymiles HoyUltra 522A C&I energy storage cabinet",
     "The Hoymiles HoyUltra 522A — a 125 kW / 522 kWh four-hour commercial storage system in a single cabinet, doubling its predecessor's capacity, with liquid-cooled LFP packs and an optional internal static transfer switch. Launched Nov 30, 2026; price not published.",
@@ -1690,16 +1708,16 @@ body = f"""
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
 <a class="photolink" href="tech/index.html">{photo_html(tech_lead, "")}</a>
-<h2 class="headline"><a href="tech/index.html">Dubai awards $15.4B on its $35B airport expansion — and ABB moves to buy EC fan maker Ziehl-Abegg for $2.65B</a></h2>
-<p class="spotline">Product Spotlight — Electrical: <b>Hoymiles HoyUltra 522A C&amp;I energy storage system</b> · HVAC: <b>Sinko Heat Pump Air Conditioner II A</b></p>
-<p class="byline">Sharma Tech · Edition of Dec 1, 2026</p>
+<h2 class="headline"><a href="tech/index.html">House passes the BAAJA permitting overhaul 249–176 — and October spending shows data centers carrying construction</a></h2>
+<p class="spotline">Product Spotlight — Electrical: <b>Sol-Ark Limitless 100K commercial hybrid inverter</b> · HVAC: <b>Lanair LS Pro Series waste oil heaters</b></p>
+<p class="byline">Sharma Tech · Edition of Dec 2, 2026</p>
 <a class="cont" href="tech/index.html">Read today's tech briefing →</a></div>
 {permit_card}
 <h2 class="sec">Legal — Back Issues</h2><ul class="arch">{legal_arch}</ul>
 <h2 class="sec">Finance — Back Issues</h2><ul class="arch">{fin_arch}</ul>
 <h2 class="sec">Tech — Back Issues</h2><ul class="arch">{tech_arch}</ul>
 """
-(DOCS / "index.html").write_text(shell("", "Home — Tuesday, December 1, 2026", body, active="home"), encoding="utf-8")
+(DOCS / "index.html").write_text(shell("", "Home — Wednesday, December 2, 2026", body, active="home"), encoding="utf-8")
 for _path, (_title, _sbody, _sec) in STORY_PAGES.items():
     _p = DOCS / _path
     _p.parent.mkdir(parents=True, exist_ok=True)
