@@ -1141,8 +1141,18 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "Dubai awards nearly $15.4B in new contracts on the $35B Al Maktoum airport expansion, including two 132/11-kV substations (ENR, Nov 30); Stantec wins a 10-year, $75M San Diego dam contract inside a program put at up to $3B, and Turner completes the $462M Adams Neurosciences Center. ABB will acquire EC fan maker Ziehl-Abegg for $2.65B, and 19 cold-formed steel standards enter the 2027 IBC. In Florida, Tampa clears 330 apartments in Ybor City and construction is under way on Place Louverture in Miami. Product Spotlight (new today): Hoymiles HoyUltra 522A C&I storage (electrical) and Sinko Heat Pump Air Conditioner II A (HVAC)."),
  "2026-12-02": ("sharma-tech-news-2026-12-02-*", "Wednesday, December 2, 2026",
    "UPDATE: the House passes the BAAJA permitting overhaul 249-176, sending it to the White House (ENR, Dec 1); October construction spending rose 1% on data centers (up at least 8% for a fifth straight month, a 210% annualized rate) while manufacturing fell to its lowest since December 2022 (Construction Dive, Dec 1). UPDATE: NYC's post-collapse sweep reaches 41 stop-work orders at 36 sites with 147 violations. Cheniere awards Bechtel a $4.69B EPC for the Sabine Pass LNG expansion. In Florida, Glass House Boca Raton tops out, Spoke Aventura closes a $140M loan (update) and Brooks Rehabilitation spends $68M near Jacksonville. Product Spotlight (new today): Sol-Ark Limitless 100K hybrid inverter (electrical) and Lanair LS Pro waste oil heaters (HVAC)."),
+ "2026-12-03": ("sharma-tech-news-2026-12-03-*", "Thursday, December 3, 2026",
+   "December HVAC price increases land: ICP up to 7.5% Dec 14, A. O. Smith 9.5% Dec 7, most others 3-8% from Dec 1 (ACHR News, Dec 2); ENR on subcontractor prequalification fees (Compass up to $7,500/yr, Textura 0.22%); construction turnover sped up in October (259,000 openings) and 62% of firms report shadow AI use (Construction Dive, Dec 2). In Florida, PALMA Miami Beach secures a $60M loan (KAST), Gasworx Tampa office completes (Moss), Waldorf Astoria Sarasota demolition begins. Product Spotlight (new today): ABB Grande+/Premier+/Ultima+ emergency lighting (electrical) and MRCOOL Inverter PTAC heat pump (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-12-03": {
+  "lead": ("tech-2026-12-03-lead.jpg", "Contractor and subcontractor transaction software",
+    "Contractor–subcontractor transaction software — subcontractors are pushing back on prequalification platform fees: Compass charges subs $750 a year under $2.5M revenue up to $7,500 over $100M, and Textura takes 0.22% of contract value up to $5,000 (ENR, Dec 2).",
+    "Photo: ENR"),
+  "inline": ("tech-2026-12-03-inline.jpg", "Aerial view of the PALMA Miami Beach Residences construction site",
+    "Aerial view of PALMA Miami Beach Residences at 600 71st Street — Lefferts has secured a $60 million Bank of China construction loan for the 14-story, 121-residence project, with KAST Construction as general contractor and top-off expected Q1 2027 (Florida YIMBY, Dec 2).",
+    "Photo: Florida YIMBY"),
+ },
  "2026-12-02": {
   "lead": ("tech-2026-12-02-lead.jpg", "Demonstrators in Brooklyn's Flatbush neighborhood mourning the victims of the Nov 11 building collapse",
     "Demonstrators gather in Brooklyn's Flatbush neighborhood on Nov 18 to mourn the eight people killed in the Nov 11 building collapse — NYC's follow-up sweep has now issued 41 stop-work orders at 36 sites linked to the project team, with 147 violations across 167 sites examined (ENR, Dec 1).",
@@ -1283,6 +1293,14 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-12-03": {
+  "2.1": ("tech-abb.jpg", "ABB Grande+ / Premier+ / Ultima+ emergency lighting family",
+    "The ABB flagship emergency lighting family (Grande+ from Lumacell, Premier+ from Emergi-Lite, Ultima+ from Ready-Lite) — enclosed architectural units with Easy-Aim lamps rotating up to 355 degrees, spacing up to 124 ft apart at 7.5 ft mounting height, and ELITECharge Pro battery management with optional predictive self-test diagnostics. Launched Dec 1, 2026 in Canada; price not published.",
+    "Photo: ABB"),
+  "2.2": ("tech-mrcool.jpg", "MRCOOL Inverter PTAC Heat Pump in a bedroom",
+    "The MRCOOL Inverter PTAC Heat Pump — a variable-speed inverter packaged terminal unit for hotels, multifamily, dorms and senior living, exceeding federal minimum efficiency by more than 20 percent, at 31 to 46 dB(A), on R-32, with app control and backup heat. Introduced Dec 2, 2026; price not published.",
+    "Photo: MRCOOL via PR Newswire"),
+ },
  "2026-12-02": {
   "2.1": ("tech-solark.png", "Sol-Ark Limitless 100K commercial hybrid inverter",
     "The Sol-Ark Limitless 100K — a 100 kW commercial hybrid inverter with native 277/480V three-phase integration, up to 200 kW of DC PV input across six MPPTs, parallel operation of up to 10 units and backup transfer under 15 milliseconds. Launched Dec 1, 2026; price not published.",
