@@ -455,7 +455,12 @@ IMAGES = {
     "The U.S. Capitol at dusk — the Senate on Wednesday, Nov 18 cleared the BAAJA permitting bill's last 60-vote hurdle (final cloture 65–31), leaving only a simple-majority passage vote.",
     "Photo: Heatmap News"),
   "finance": ("2026-11-27-lead.jpg", "Wall Street trading floor",
-    "Tuesday, December 1: stocks rose (Nasdaq +1.31% to 24,800.05) but the 10-year Treasury jumped back above 5% (~5.05%), MND's daily 30-year rose 10 bp to 7.41%, builders fell a second straight day (Lennar −2.46%), copper bounced to $5.5040/lb, SMU steel crossed $1,400/ton and AAA fell a thirteenth straight day (Florida diesel $5.4420).",
+    "Wednesday, December 2: the Dow rose a seventh straight day (+0.63% to 51,257.32) as tech slipped (Nasdaq −0.45%), the 10-year held above 5% at 5.076%, ADP payrolls came in soft at +76,000, MND's daily 30-year rose to 7.45%, copper closed at $5.589/lb, lumber fell to $529.00 and a Lutz, Fla. electrical contractor filed Chapter 11 Subchapter V.",
+    "Photo: Motley Fool"),
+ },
+ "2026-12-03": {
+  "lead": ("2026-11-27-lead.jpg", "Wall Street trading floor",
+    "Wednesday, December 2 was a rotation day: the Dow rose +0.63% to 51,257.32 (seventh straight gain) while the Nasdaq fell −0.45% to 24,689.01, the 10-year Treasury held above 5% at 5.076% and MND's daily 30-year mortgage rate rose 4 bp to 7.45%.",
     "Photo: Motley Fool"),
  },
  "2026-12-02": {
@@ -580,6 +585,13 @@ def photo_html(entry, prefix, cls=""):
 
 # ---------- at-a-glance + key numbers (from each report's own summary) ----------
 FIN_GLANCE = {
+ "2026-12-03": [
+   "Wednesday, December 2 was a rotation session: Dow 51,257.32 (+321.99, +0.63%, seventh straight gain), Russell 2000 2,781.24 (+0.55%) — while Nasdaq Composite fell to 24,689.01 (−0.45%), the S&P 500 eased to 7,401.26 (−0.04%), chips fell −2.59% and the VIX dropped to 18.38. Treasuries held Tuesday's jump: the 10-year closed at 5.076% (+2.2 bp), a second straight close above 5%; 2-year ~4.86%, 30-year ~5.42%.",
+   "ADP's November private payrolls rose +76,000 (Reuters consensus 80,000), with October revised down from +86,000 to +67,000; construction added +12,000, manufacturing shed −5,000, and gross pay growth held at +4.8% y/y. The soft print did not dent hike pricing: FedWatch's December 2 prints put ~91% on +25 bp and ~9% on +50 bp at the Dec 8–9 FOMC (Tuesday morning: 94.1% / 5.9%); the blackout runs to Dec 10.",
+   "Mortgage money inched up: MND's daily 30-year rose 4 bp to 7.45% — its highest since November 19 (FHA 7.05%, VA 7.07%, jumbo 7.45%); Bankrate held at 7.27%; MBA applications fell 3.6% (week ending Nov 27) even as its 30-year contract rate eased to 7.28%. Freddie Mac's 7.21% stands to later today, Thursday, December 3; the jobs report lands Friday, December 4 (consensus ~+85,000–86,000).",
+   "Builders fell a third straight day, but the selling nearly stopped: D.R. Horton $147.75 (−0.28%), Lennar $79.64 (−0.77%), PulteGroup $127.09 (−0.05%), ITB $94.58 (−0.23%), XHB $102.30 (+0.22%). Census (late-located, released Dec 1): October construction spending +1.7% to $2,215.7B, but new single-family spending fell −1.2% to $393.5B.",
+   "Inputs: COMEX copper closed at $5.589/lb (+~1.5%, Yahoo continuous series; LME officials — cash $12,296.50/t, three-month $12,330/t); CME lumber (Jan 2027) fell ~$10 to $529.00; steel had no new assessment — SMU's $1,405/short ton stands, Nucor's $1,345 spot stands, and SMU's Dec 2 survey found a majority of buyers expecting hot-rolled prices to rise into March or later. No new U.S. PVC or R-454B print.",
+   "Oil extended the Hormuz rally despite an EIA crude build (+3.3M bbl to 422.2M): WTI settled $86.99 (+0.67%), February Brent $95.33 (+0.57%). AAA regular rose for the first time after thirteen straight falls (U.S. $3.4961; Florida jumped +9.66¢ to $3.4020 on its weekly cycle) while diesel kept falling (Florida diesel $5.4174). South Florida November single-family medians rose y/y in all five counties (Palm Beach $762,500, +19.1%) against 15.3–17.5 months of condo supply in Broward and Miami-Dade. Rick's Electrical Inc. of Lutz, Fla. filed Chapter 11 Subchapter V (M.D. Fla. 26-10989)."],
  "2026-12-02": [
    "Tuesday, December 1 was a split session: Nasdaq 24,800.05 (+1.31%), S&P 500 7,404.20 (+0.81%), Dow 50,935.33 (+0.22%) — while Treasuries sold off: the 10-year jumped +12 to +13 bp to ~5.05%–5.06%, its first close above 5% since November 20; 2-year ~4.84%, 30-year ~5.41%.",
    "The day's data was firm: October JOLTS openings rose +214,000 to 7.739 million (consensus 7.45M, highest since May 2024; construction openings fell to 259,000) and November ISM Manufacturing held at 55.4 (consensus 55.0) with prices paid easing 5.0 points to 70.2. FedWatch's Tuesday-morning print: 94.1% for +25 bp at the Dec 8–9 FOMC, 5.9% for +50 bp; the blackout runs to Dec 10.",
@@ -730,6 +742,10 @@ FIN_GLANCE = {
    "Oil settled slightly higher (Brent $93.14, WTI $86.01); AAA diesel held under $6 at $5.98/gal. Central Florida October closings fell 4.0% YoY with the median at $390,000 (+1.3%)."],
 }
 FIN_NUMBERS = {
+ "2026-12-03": [("10-yr Treasury (Wed)", "5.076% +2.2 bp"), ("MND daily 30-yr (Wed)", "7.45% +4 bp"),
+   ("ADP payrolls (Nov)", "+76,000 · Oct rev. 67k"), ("Dow (Wed)", "51,257.32 +0.63%"),
+   ("COMEX copper (Wed)", "$5.589/lb +~1.5%"), ("CME lumber (Wed)", "$529.00 −$10"),
+   ("WTI crude (Wed)", "$86.99 +$0.58"), ("AAA FL diesel (Wed)", "$5.4174/gal")],
  "2026-12-02": [("10-yr Treasury (Tue)", "~5.05% +12–13 bp"), ("MND daily 30-yr (Tue)", "7.41% +10 bp"),
    ("JOLTS openings (Oct)", "7.739M +214k"), ("ISM Mfg (Nov)", "55.4 · prices 70.2"),
    ("Nasdaq (Tue)", "24,800.05 +1.31%"), ("COMEX copper (Tue)", "$5.5040/lb +0.77%"),
@@ -977,6 +993,8 @@ def render_article(md_text, date, prefix):
             '<p class="totop"><a href="#top">Back to top ↑</a></p>')
 
 FIN = {  # date -> (report glob, weekday label, archive one-liner)
+ "2026-12-03": ("sharma-daily-finance-news-2026-12-03-*", "Thursday, December 3, 2026",
+   "Wednesday, December 2 rotation: Dow +0.63% to 51,257.32 (seventh straight gain) while the Nasdaq fell −0.45% to 24,689.01 and the S&P 500 eased −0.04% to 7,401.26; the 10-year held above 5% at 5.076% (+2.2 bp) for a second straight close. ADP November payrolls +76,000 (Reuters consensus 80,000; October revised down 86,000 → 67,000; construction +12,000). FedWatch December 2 prints: ~91% for +25 bp, ~9% for +50 bp at the Dec 8–9 FOMC. MND's daily 30-year rose 4 bp to 7.45%, its highest since Nov 19; Bankrate held at 7.27%; MBA applications fell 3.6% (week ending Nov 27) even as its 30-year contract rate eased to 7.28%. Builders' losses shrank on a third straight down day (DHI $147.75 −0.28%, LEN $79.64 −0.77%, PHM $127.09 −0.05%, ITB $94.58 −0.23%). COMEX copper closed $5.589/lb (+~1.5%; LME three-month official $12,330/t); lumber fell ~$10 to $529.00; SMU steel held at $1,405/st with no new assessment, buyers expecting rises into March. WTI settled $86.99 (+0.67%) and Brent $95.33 as EIA crude stocks rose +3.3M bbl. AAA regular rose for the first time in fourteen days (U.S. $3.4961; Florida +9.66¢ to $3.4020 on its weekly cycle) while diesel kept falling (Florida $5.4174). South Florida November single-family medians rose y/y in all five counties. Rick's Electrical Inc. of Lutz, Fla. filed Chapter 11 Subchapter V (M.D. Fla. 26-10989)."),
  "2026-12-02": ("sharma-daily-finance-news-2026-12-02-*", "Wednesday, December 2, 2026",
    "Tuesday, December 1 split: stocks rose (Nasdaq 24,800.05 +1.31%, S&P 500 7,404.20 +0.81%, Dow 50,935.33 +0.22%) while the 10-year Treasury jumped +12–13 bp back above 5% (~5.05%, first since Nov 20) on firm data — JOLTS openings +214,000 to 7.739M (consensus 7.45M) and ISM Manufacturing 55.4 with prices paid easing to 70.2. FedWatch's morning print: 94.1% for +25 bp at the Dec 8–9 FOMC. MND's daily 30-year jumped 10 bp to 7.41%. Builders fell a second straight day (Lennar $80.26 −2.46%, PulteGroup $127.15 −2.46%, D.R. Horton $148.16 −2.35%, ITB $94.80 −1.52%). COMEX copper bounced +0.77% to $5.5040/lb (LME 3-mo $12,310/t); SMU hot-rolled coil averaged $1,405/st, first above $1,400 since May 2022. WTI settled $86.41 (+4.87%) on Gulf shipping reports; AAA fell a thirteenth straight day (Florida diesel $5.4420). Cyber Monday final: $15.6B (+9.5%), a record; Cyber Week $48.6B. Florida sentiment flat at 69.1; SBA disaster loans opened for six Florida flood counties."),
  "2026-12-01": ("sharma-daily-finance-news-2026-12-01-*", "Tuesday, December 1, 2026",
@@ -1065,6 +1083,8 @@ LEGAL = {  # date -> (weekday label, biggest-story one-liner for hub cards/lists
    "Biggest story: a federal judge stays Fort Hood shooter Nidal Hasan's Dec 3 firing-squad execution on Mon Nov 30 and DOJ appeals the same evening; plus both scheduled Supreme Court arguments (Crowther, Wassily), Florida's Sixth DCA quashing bail in Caruso, the $147.5M WWE/TKO settlement approval, Getty Images objections filed on the Nov 30 deadline, and the Character.AI data-sale auction today, Dec 1."),
  "2026-12-02": ("Wednesday, December 2, 2026",
    "Biggest story: Congress completes passage of the BAAJA permitting overhaul — the House concurs 249–176 on Tue Dec 1 and sends it to the President; plus Florida's record 21st execution of 2026 (Gonzalez, pronounced dead 11:13 PM after the Supreme Court declined to intervene), the divided Jouppi excessive-fines argument over a $95,000 plane seized over a passenger's beer, two Dec 1 immigration rulings against the administration (Nemer; Franklin County courthouse arrests), the Fed's final FedNow intermediary rule, and the Character.AI auction day passing with no winner notice filed (sale hearing now Dec 7–8)."),
+ "2026-12-03": ("Thursday, December 3, 2026",
+   "Biggest story: the Tenth Circuit vacates the Hasan stay on Wed Dec 2 and Hasan files an emergency Supreme Court application the same night, with the Army moving the firing-squad execution to Sat Dec 5; plus the Supreme Court's Khaya/Grant AR-15 argument (five justices skeptical of the bans), Florida AG Uthmeier's FDUTPA suit against six medical-marijuana groups, Character.AI's announced $24.7M sale to Smirks and Pangs with minors' data carved out, the Bolton ERISA-exhaustion resolution, and three Florida First DCA rulings including the workers' comp 120-day clock."),
 }
 
 def fin_report(date):
@@ -1079,7 +1099,7 @@ for date, (pat, label, one) in FIN.items():
     (DOCS / "finance" / "archive" / f"{date}.html").write_text(
         shell("../../", f"Finance Briefing — {label}", body, active="finance"), encoding="utf-8")
 
-latest = "2026-12-02"
+latest = "2026-12-03"
 body = (f'<p class="crumb"><span class="kicker">Finance Briefing · Latest Edition</span></p>'
         f'<article>{render_article(fin_report(latest), latest, "../")}</article>')
 (DOCS / "finance" / "index.html").write_text(
@@ -1735,13 +1755,13 @@ body = f"""
 <div class="front">
 <div class="story nyt-lead"><span class="kicker">Legal Briefing</span>
 <a class="photolink" href="{LEGAL_BASE}/">{photo_html(home_imgs.get("legal"), "")}</a>
-<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-02'][1]}</a></h2>
-<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 1, 2026</p>
+<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-03'][1]}</a></h2>
+<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 2, 2026</p>
 <a class="cont" href="{LEGAL_BASE}/">Read today's legal briefing →</a></div>
 <div class="story"><span class="kicker">Finance Briefing</span>
 <a class="photolink" href="finance/index.html">{photo_html(home_imgs.get("finance"), "")}</a>
-<h2 class="headline"><a href="finance/index.html">{FIN['2026-12-01'][2]}</a></h2>
-<p class="byline">Finance Briefing — Warren Buffett, CFO · Edition of Dec 1, 2026</p>
+<h2 class="headline"><a href="finance/index.html">{FIN['2026-12-03'][2]}</a></h2>
+<p class="byline">Finance Briefing — Warren Buffett, CFO · Edition of Dec 3, 2026</p>
 <a class="cont" href="finance/index.html">Read today's finance briefing →</a></div>
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
@@ -1755,7 +1775,7 @@ body = f"""
 <h2 class="sec">Finance — Back Issues</h2><ul class="arch">{fin_arch}</ul>
 <h2 class="sec">Tech — Back Issues</h2><ul class="arch">{tech_arch}</ul>
 """
-(DOCS / "index.html").write_text(shell("", "Home — Wednesday, December 2, 2026", body, active="home"), encoding="utf-8")
+(DOCS / "index.html").write_text(shell("", "Home — Thursday, December 3, 2026", body, active="home"), encoding="utf-8")
 for _path, (_title, _sbody, _sec) in STORY_PAGES.items():
     _p = DOCS / _path
     _p.parent.mkdir(parents=True, exist_ok=True)
