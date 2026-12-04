@@ -1163,8 +1163,18 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "UPDATE: the House passes the BAAJA permitting overhaul 249-176, sending it to the White House (ENR, Dec 1); October construction spending rose 1% on data centers (up at least 8% for a fifth straight month, a 210% annualized rate) while manufacturing fell to its lowest since December 2022 (Construction Dive, Dec 1). UPDATE: NYC's post-collapse sweep reaches 41 stop-work orders at 36 sites with 147 violations. Cheniere awards Bechtel a $4.69B EPC for the Sabine Pass LNG expansion. In Florida, Glass House Boca Raton tops out, Spoke Aventura closes a $140M loan (update) and Brooks Rehabilitation spends $68M near Jacksonville. Product Spotlight (new today): Sol-Ark Limitless 100K hybrid inverter (electrical) and Lanair LS Pro waste oil heaters (HVAC)."),
  "2026-12-03": ("sharma-tech-news-2026-12-03-*", "Thursday, December 3, 2026",
    "December HVAC price increases land: ICP up to 7.5% Dec 14, A. O. Smith 9.5% Dec 7, most others 3-8% from Dec 1 (ACHR News, Dec 2); ENR on subcontractor prequalification fees (Compass up to $7,500/yr, Textura 0.22%); construction turnover sped up in October (259,000 openings) and 62% of firms report shadow AI use (Construction Dive, Dec 2). In Florida, PALMA Miami Beach secures a $60M loan (KAST), Gasworx Tampa office completes (Moss), Waldorf Astoria Sarasota demolition begins. Product Spotlight (new today): ABB Grande+/Premier+/Ultima+ emergency lighting (electrical) and MRCOOL Inverter PTAC heat pump (HVAC)."),
+ "2026-12-04": ("sharma-tech-news-2026-12-04-*", "Friday, December 4, 2026",
+   "Turner opens the $745M Concourse E at Dulles (14 gates, 435,000 sq. ft.; Construction Dive, Dec 3); 52 of 55 local data center measures passed in the midterms favoured limits, with Florida among states making owners carry power costs; Arup-SYSTRA JV takes the $95M final-design contract for Baltimore's $4B Key Bridge replacement (ENR, Dec 3); a salt-based Blue Frontier AC cut a Georgia Waffle House's cooling energy 40% (ACHR News, Dec 3). In Florida, civil work starts on Integra's 120-unit Boca Raton townhomes and Coastal Construction moves into 2600 Biscayne. Product Spotlight (new today): Samsung SDI SBB 2.0 LFP energy storage (electrical) and Excel Dryer XLERATORsync enhanced version (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-12-04": {
+  "lead": ("tech-2026-12-04-lead.webp", "Concourse E at Washington Dulles International Airport in Virginia",
+    "Concourse E at Washington Dulles International Airport — Turner Construction has opened the $745 million, 14-gate, approximately 435,000-square-foot concourse, the airport's first new concourse in nearly 20 years and the first phase of its Global Gateway program (Construction Dive, Dec 3).",
+    "Photo: Turner Construction via Construction Dive"),
+  "inline": ("tech-2026-12-04-inline.png", "Aerial view of the 2600 NW 5th Ave build site in Boca Raton prior to groundbreaking",
+    "Aerial view of the eight-acre site at 2600 NW 5th Ave, Boca Raton — civil work is under way for Integra Investments' 120-unit, three-story luxury rental townhome project, with Integra also acting as general contractor (Florida YIMBY, Dec 3).",
+    "Photo: Google Earth via Florida YIMBY"),
+ },
  "2026-12-03": {
   "lead": ("tech-2026-12-03-lead.jpg", "Contractor and subcontractor transaction software",
     "Contractor–subcontractor transaction software — subcontractors are pushing back on prequalification platform fees: Compass charges subs $750 a year under $2.5M revenue up to $7,500 over $100M, and Textura takes 0.22% of contract value up to $5,000 (ENR, Dec 2).",
@@ -1313,6 +1323,11 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-12-04": {
+  "2.1": ("tech-sbb2.jpg", "Samsung SDI SBB 2.0 (Samsung Battery Box) energy storage system",
+    "The Samsung SDI SBB 2.0 — the maker's first LFP-based fully integrated energy storage system, with 273Ah prismatic LFP cells made in Indiana since October, No Thermal Propagation protection, a passed UL large-scale fire test and AI-based anomaly detection. First shipment announced Dec 3, 2026; price not published.",
+    "Photo: Samsung SDI via Money Today"),
+ },
  "2026-12-03": {
   "2.1": ("tech-abb.jpg", "ABB Grande+ / Premier+ / Ultima+ emergency lighting family",
     "The ABB flagship emergency lighting family (Grande+ from Lumacell, Premier+ from Emergi-Lite, Ultima+ from Ready-Lite) — enclosed architectural units with Easy-Aim lamps rotating up to 355 degrees, spacing up to 124 ft apart at 7.5 ft mounting height, and ELITECharge Pro battery management with optional predictive self-test diagnostics. Launched Dec 1, 2026 in Canada; price not published.",
