@@ -1185,8 +1185,18 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "December HVAC price increases land: ICP up to 7.5% Dec 14, A. O. Smith 9.5% Dec 7, most others 3-8% from Dec 1 (ACHR News, Dec 2); ENR on subcontractor prequalification fees (Compass up to $7,500/yr, Textura 0.22%); construction turnover sped up in October (259,000 openings) and 62% of firms report shadow AI use (Construction Dive, Dec 2). In Florida, PALMA Miami Beach secures a $60M loan (KAST), Gasworx Tampa office completes (Moss), Waldorf Astoria Sarasota demolition begins. Product Spotlight (new today): ABB Grande+/Premier+/Ultima+ emergency lighting (electrical) and MRCOOL Inverter PTAC heat pump (HVAC)."),
  "2026-12-04": ("sharma-tech-news-2026-12-04-*", "Friday, December 4, 2026",
    "Turner opens the $745M Concourse E at Dulles (14 gates, 435,000 sq. ft.; Construction Dive, Dec 3); 52 of 55 local data center measures passed in the midterms favoured limits, with Florida among states making owners carry power costs; Arup-SYSTRA JV takes the $95M final-design contract for Baltimore's $4B Key Bridge replacement (ENR, Dec 3); a salt-based Blue Frontier AC cut a Georgia Waffle House's cooling energy 40% (ACHR News, Dec 3). In Florida, civil work starts on Integra's 120-unit Boca Raton townhomes and Coastal Construction moves into 2600 Biscayne. Product Spotlight (new today): Samsung SDI SBB 2.0 LFP energy storage (electrical) and Excel Dryer XLERATORsync enhanced version (HVAC)."),
+ "2026-12-05": ("sharma-tech-news-2026-12-05-*", "Saturday, December 5, 2026",
+   "UPDATE: Trump signs the BAAJA permitting act into law (Dec 3) — data centers must pay for their own generation and transmission, FERC has 90 days to revise pricing; New York's Construction Reporting Pay Act takes effect Dec 8 (cancelled shifts pay two to four hours; ENR, Dec 4); Skanska signs a $72M Sutter Health lab contract and Core & Main agrees a $2.05B Harrington acquisition (Dec 3-4). In Florida, Rio Marine Village (342 homes, 131-slip marina, Straticon GC) is under way in Jensen Beach and OAG closes on the Lake Worth West land. Product Spotlight (carried from Friday): Samsung SDI SBB 2.0 LFP energy storage (electrical) and Excel Dryer XLERATORsync enhanced version (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-12-05": {
+  "lead": ("tech-2026-12-05-lead.webp", "Jacobs CEO Bob Pragada at the River Bend data center groundbreaking in Louisiana",
+    "Jacobs CEO Bob Pragada (far right) at the Oct 5, 2026 groundbreaking for River Bend, Hut 8's data center campus in Saint Francisville, Louisiana — Jacobs has appointed former APTIM chair and CEO Mark Fallon as president and COO effective Dec 1, against a $28.65 billion backlog, up 24% (Construction Dive, Dec 4).",
+    "Photo: Kathleen Flynn via Getty Images via Construction Dive"),
+  "inline": ("tech-2026-12-05-inline.jpg", "Waterfront rendering of Rio Marine Village in Jensen Beach, Florida",
+    "Waterfront rendering of Rio Marine Village on the St. Lucie River in Jensen Beach — construction is under way on 342 homes across 30 acres with a 131-slip marina, with Straticon as general contractor and first-phase completion expected in Q4 2028 (Florida YIMBY, Dec 4).",
+    "Photo: Curated Group via Florida YIMBY"),
+ },
  "2026-12-04": {
   "lead": ("tech-2026-12-04-lead.webp", "Concourse E at Washington Dulles International Airport in Virginia",
     "Concourse E at Washington Dulles International Airport — Turner Construction has opened the $745 million, 14-gate, approximately 435,000-square-foot concourse, the airport's first new concourse in nearly 20 years and the first phase of its Global Gateway program (Construction Dive, Dec 3).",
@@ -1343,6 +1353,11 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-12-05": {  # weekend edition: Friday's pair carried forward unchanged
+  "2.1": ("tech-sbb2.jpg", "Samsung SDI SBB 2.0 (Samsung Battery Box) energy storage system",
+    "The Samsung SDI SBB 2.0 — the maker's first LFP-based fully integrated energy storage system, with 273Ah prismatic LFP cells made in Indiana since October, No Thermal Propagation protection, a passed UL large-scale fire test and AI-based anomaly detection. First shipment announced Dec 3, 2026; price not published.",
+    "Photo: Samsung SDI via Money Today"),
+ },
  "2026-12-04": {
   "2.1": ("tech-sbb2.jpg", "Samsung SDI SBB 2.0 (Samsung Battery Box) energy storage system",
     "The Samsung SDI SBB 2.0 — the maker's first LFP-based fully integrated energy storage system, with 273Ah prismatic LFP cells made in Indiana since October, No Thermal Propagation protection, a passed UL large-scale fire test and AI-based anomaly detection. First shipment announced Dec 3, 2026; price not published.",
