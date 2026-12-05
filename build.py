@@ -455,7 +455,12 @@ IMAGES = {
     "The U.S. Capitol at dusk — the Senate on Wednesday, Nov 18 cleared the BAAJA permitting bill's last 60-vote hurdle (final cloture 65–31), leaving only a simple-majority passage vote.",
     "Photo: Heatmap News"),
   "finance": ("2026-11-27-lead.jpg", "Wall Street trading floor",
-    "Thursday, December 3: the Dow's seven-day streak ended (−0.20% to 51,156.87) as chips surged (semiconductor index +3.90%), the 10-year held above 5% at 5.075%, jobless claims fell to 181,000 — the lowest since 1969 — ISM Services beat at 55.8, Freddie Mac held the 30-year at 7.21% while MND's daily eased to 7.44%, copper settled at $5.6180/lb and oil reversed to $84.36.",
+    "Friday, December 4: November payrolls fell 6,000 against +85,000 expected (unemployment 4.0%) and an AI selloff hit stocks — Nasdaq −2.37% to 24,186.78, S&P 500 −1.47%, Nvidia −7.81%, semiconductors −6.40% — while the 10-year eased to 5.021%, MND's daily 30-year fell 7 bp to 7.37%, Michigan sentiment jumped to 55.7, copper settled at $5.5780/lb and WTI fell to $83.15.",
+    "Photo: Motley Fool"),
+ },
+ "2026-12-05": {
+  "lead": ("2026-11-27-lead.jpg", "Wall Street trading floor",
+    "Friday, December 4 was a two-shock session: November payrolls fell −6,000 against +85,000 expected with 78,000 revised away, and an OpenAI revenue report sparked an AI selloff (Nasdaq −2.37% to 24,186.78, semiconductors −6.40%, Nvidia −7.81%) — while the 10-year Treasury eased to 5.021% and MND's daily 30-year mortgage rate fell 7 bp to 7.37%.",
     "Photo: Motley Fool"),
  },
  "2026-12-04": {
@@ -590,6 +595,13 @@ def photo_html(entry, prefix, cls=""):
 
 # ---------- at-a-glance + key numbers (from each report's own summary) ----------
 FIN_GLANCE = {
+ "2026-12-05": [
+   "Friday, December 4 delivered two shocks: November nonfarm payrolls fell −6,000 (consensus +85,000–86,000) with September and October revised down a combined 78,000 (September to just +3,000; October to +144,000), while the unemployment rate fell to 4.0% — lowest since January 2025 — only because 178,000 people left the labor force (participation 61.8%); wages rose +0.2% to $38.10 (+3.0% y/y). Construction added 8,000 to 8,372,000, all nonresidential (specialty trades +8,800; residential specialty trades −3,400, now −35,300 on the year); construction unemployment fell to 3.2%, the lowest for a November since at least 2000.",
+   "The second shock was AI: the WSJ reported OpenAI's revenue run rate has stalled near $50B (~20% under its Q4 target) and Nvidia's 10-Q went late — Nvidia fell −7.81% to $138.81, the semiconductor index dropped −6.40% to 9,362.48 a day after +3.90%, the Nasdaq fell −2.37% to 24,186.78, the S&P 500 −1.47% to 7,297.07, the Dow −0.77% to 50,760.79, the Russell 2000 just −0.21% to 2,772.90 and the VIX jumped +17.39% to 21.67. Oracle fell −9.44% to $97.52 as its five-year CDS hit a record 384.87 bp.",
+   "Bonds took the miss the other way: the 10-year fell −5.5 bp to 5.021% (par 5.01%; week +8.8 bp), the 2-year eased to 4.79% and the 30-year to ~5.37%. A December hike stayed fully priced (FedWatch Friday prints: 87.5%–96.6% for +25 bp, balance +50 bp, hold 0% at the Dec 8–9 FOMC) while January cumulative odds eased to ~67.6%–67.8%. Michigan preliminary December sentiment jumped to 55.7 (consensus 53.0; November 51.5), with year-ahead inflation expectations down to 3.5% — though interviews ran Nov 17–Dec 1, before the jobs report.",
+   "Mortgage money eased with yields: MND's daily 30-year fell −7 bp to 7.37% (15-year 6.96%, FHA 6.97%, VA 6.99%, jumbo 7.42%), Bankrate rose to 7.30% and Freddie Mac's 7.21% stands. Builders rose against the selloff: D.R. Horton $149.62 (+1.7%), Lennar $79.67 (+1.0%), PulteGroup $128.16 (+0.9%), ITB $95.31 (+0.72%). Florida's new Altos week: median list $469,999, inventory 86,905, 42% cut, median 91 days on market. South Florida supply (Dec 4, at November's pace): Miami-Dade 7.8 months houses vs 16.7 condos; Palm Beach 5.8 vs 10.0; Broward 6.2 vs 14.9.",
+   "Inputs eased at the margin: COMEX copper settled $5.5780/lb (−0.71%; week +1.11%) while LME officials fell (cash $12,106.50/t, three-month $12,175.00/t; stocks 343,825 t) against a $12,342.50/t close (−0.7%); CME lumber (Jan 2027) was last $535.00 (+$2.00) in AP's table, official settlement not captured; steel had no new Friday assessment — SMU $1,405/st and Nucor's $1,345 stand. No new U.S. PVC or R-454B print; Carrier's +8% (Dec 15, trade-sourced) stands.",
+   "Oil fell a second day: WTI settled $83.15 (−1.43%), finishing the week +0.08% and snapping a four-week decline; Brent $91.63 (−1.41%). AAA regular eased (U.S. $3.4956; Florida $3.4521) and diesel kept falling (U.S. $5.543; Florida $5.3808). One construction-adjacent bankruptcy dated Friday (Deepwater Companies, equipment rental, LA, Subchapter V) and one late-located Florida trade filing (SRS Roofing Specialist, Miami, Chapter 7, filed Dec 3). Markets are closed today, Saturday; next week brings the FOMC decision Wed Dec 9 and CPI Thu Dec 10."],
  "2026-12-04": [
    "Thursday, December 3 was a wait-for-Friday session with firm data underneath: Dow 51,156.87 (−100.45, −0.20%, seven-day streak ended), S&P 500 7,405.98 (+0.06%), Nasdaq Composite 24,773.02 (+0.34%), Russell 2000 2,778.70 (−0.09%), VIX 18.46 — while the Philadelphia Semiconductor Index surged +3.90% to 10,002.29. Treasuries marked a third straight close above 5%: the 10-year was unchanged at 5.075% (par 5.08%); 2-year ~4.86%, 30-year ~5.42%.",
    "The day's releases pointed the same way: initial jobless claims fell to 181,000 (week ending Nov 28) — the lowest since May 1969 (Reuters consensus 195,000; prior revised to 191,000; four-week average 194,000) — while continuing claims rose +44,000 to 1.730 million; ISM Services beat at 55.8 (consensus 54.5) with new orders +6.0 points to 61.9, the highest since December 2021, employment slipping to 48.9 and prices easing to 68.5; Challenger put November announced cuts at 75,321 (+71% m/m, most for a November since 2022; AI cited for 20,992). FedWatch's December 3 prints: 89.6%–91.5% for +25 bp, 8.5%–10.4% for +50 bp at the Dec 8–9 FOMC.",
@@ -1105,6 +1117,8 @@ LEGAL = {  # date -> (weekday label, biggest-story one-liner for hub cards/lists
    "Biggest story: the Tenth Circuit vacates the Hasan stay on Wed Dec 2 and Hasan files an emergency Supreme Court application the same night, with the Army moving the firing-squad execution to Sat Dec 5; plus the Supreme Court's Khaya/Grant AR-15 argument (five justices skeptical of the bans), Florida AG Uthmeier's FDUTPA suit against six medical-marijuana groups, Character.AI's announced $24.7M sale to Smirks and Pangs with minors' data carved out, the Bolton ERISA-exhaustion resolution, and three Florida First DCA rulings including the workers' comp 120-day clock."),
  "2026-12-04": ("Friday, December 4, 2026",
    "Biggest story: the President signs BAAJA into law on Thu Dec 3 (H.R. 2347) at the Interior Department — the permitting overhaul tracked since November is now law; plus the Hasan emergency application still pending with the government's response filed Dec 3 (execution Sat Dec 5), the NCPC's preliminary approval of the East Potomac golf-course redevelopment, the $13.75M AMPAM Parks Mechanical ESOP settlement approval, a Duval County injunction restoring University Christian to the football semifinals, and the Dec 2 Epstein estate $35M settlement approval (late-located)."),
+ "2026-12-05": ("Saturday, December 5, 2026",
+   "Biggest story: the Supreme Court denies Hasan's emergency stay on Fri Dec 4 — the firing-squad execution stands for today, Sat Dec 5, 1:00 PM CT; plus the Abrams criminal-appeal grant, the Kennedy Center injunction dissolved, the refugee-detention policy vacated, the Section 232 solar price floors taking effect Dec 4, Florida's Smith affirmance and Missy's Law / small-claims rules opinions (Dec 3, confirmed), and Character.AI's sale hearing moved to Dec 14–15."),
 }
 
 def fin_report(date):
@@ -1805,8 +1819,8 @@ body = f"""
 <div class="front">
 <div class="story nyt-lead"><span class="kicker">Legal Briefing</span>
 <a class="photolink" href="{LEGAL_BASE}/">{photo_html(home_imgs.get("legal"), "")}</a>
-<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-04'][1]}</a></h2>
-<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 4, 2026</p>
+<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-05'][1]}</a></h2>
+<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 5, 2026</p>
 <a class="cont" href="{LEGAL_BASE}/">Read today's legal briefing →</a></div>
 <div class="story"><span class="kicker">Finance Briefing</span>
 <a class="photolink" href="finance/index.html">{photo_html(home_imgs.get("finance"), "")}</a>
