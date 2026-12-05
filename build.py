@@ -766,6 +766,10 @@ FIN_GLANCE = {
    "Oil settled slightly higher (Brent $93.14, WTI $86.01); AAA diesel held under $6 at $5.98/gal. Central Florida October closings fell 4.0% YoY with the median at $390,000 (+1.3%)."],
 }
 FIN_NUMBERS = {
+ "2026-12-05": [("10-yr Treasury (Fri)", "5.021% −5.5 bp"), ("MND daily 30-yr (Fri)", "7.37% −7 bp"),
+   ("Payrolls (Nov)", "−6,000 · cons. +85k"), ("Unemployment (Nov)", "4.0% · low since Jan '25"),
+   ("Michigan sentiment (Dec p)", "55.7 · Nov 51.5"), ("Nasdaq (Fri)", "24,186.78 −2.37%"),
+   ("COMEX copper (Fri)", "$5.5780/lb −0.71%"), ("AAA FL diesel (Fri)", "$5.3808/gal")],
  "2026-12-04": [("10-yr Treasury (Thu)", "5.075% unch."), ("Freddie Mac 30-yr (Thu)", "7.21% unch."),
    ("MND daily 30-yr (Thu)", "7.44% −1 bp"), ("Jobless claims (w/e Nov 28)", "181,000 · low since 1969"),
    ("ISM Services (Nov)", "55.8 · orders 61.9"), ("Dow (Thu)", "51,156.87 −0.20%"),
@@ -1021,6 +1025,8 @@ def render_article(md_text, date, prefix):
             '<p class="totop"><a href="#top">Back to top ↑</a></p>')
 
 FIN = {  # date -> (report glob, weekday label, archive one-liner)
+ "2026-12-05": ("sharma-daily-finance-news-2026-12-05-*", "Saturday, December 5, 2026",
+   "Friday, December 4 delivered two shocks: November payrolls fell −6,000 (consensus +85,000–86,000; September revised to +3,000 and October to +144,000, a combined −78,000) while unemployment fell to 4.0% (lowest since Jan 2025) on a 178,000 labor-force exit (participation 61.8%); wages +0.2% to $38.10 (+3.0% y/y). Construction +8,000 to 8,372,000 — nonresidential specialty +8,800, residential specialty −3,400 (−35,300 y/y); construction unemployment 3.2%, lowest for a November since at least 2000. The AI unwind: WSJ put OpenAI's run rate at ~$50B, ~20% under target, and Nvidia's 10-Q went late — Nvidia −7.81% to $138.81, SOX −6.40% to 9,362.48, Nasdaq −2.37% to 24,186.78, S&P 500 −1.47% to 7,297.07, Dow −0.77% to 50,760.79, Russell 2000 −0.21% to 2,772.90, VIX 21.67 (+17.39%); Oracle −9.44% to $97.52 with its 5-yr CDS at a record 384.87 bp. Yields fell on the miss: 10-year 5.021% (−5.5 bp; par 5.01%; week +8.8 bp), 2-year 4.79%, 30-year ~5.37%. FedWatch Friday prints: 87.5%–96.6% for +25 bp at the Dec 8–9 FOMC (hold 0%); January cumulative ~67.6%–67.8%. Michigan prelim December sentiment 55.7 (consensus 53.0; Nov 51.5; 1-yr inflation expectations 3.5%). MND daily 30-year fell 7 bp to 7.37% (FHA 6.97%, VA 6.99%, jumbo 7.42%); Bankrate 7.30%; Freddie Mac 7.21% stands. Builders rose (DHI $149.62 +1.7%, LEN $79.67 +1.0%, PHM $128.16 +0.9%, ITB $95.31 +0.72%). COMEX copper settled $5.5780/lb (−0.71%; week +1.11%); LME officials cash $12,106.50/t, three-month $12,175.00/t (close $12,342.50/t); lumber last $535.00, settlement not captured; SMU steel held at $1,405/st. WTI settled $83.15 (−1.43%; week +0.08%) and Brent $91.63. AAA regular eased (Florida $3.4521) while diesel fell (Florida $5.3808). Florida Altos: median list $469,999, inventory 86,905, 42% cut, median 91 DOM. South Florida months of supply: Miami-Dade 7.8 houses / 16.7 condos. Deepwater Companies (LA equipment rental) filed Subchapter V; SRS Roofing Specialist (Miami) Chapter 7 late-located (filed Dec 3). Markets closed Saturday."),
  "2026-12-04": ("sharma-daily-finance-news-2026-12-04-*", "Friday, December 4, 2026",
    "Thursday, December 3 was a wait-for-Friday session with firm data underneath: Dow 51,156.87 (−0.20%, seven-day streak ended), S&P 500 7,405.98 (+0.06%), Nasdaq 24,773.02 (+0.34%) on a semiconductor surge (SOX 10,002.29, +3.90%), Russell 2000 2,778.70 (−0.09%), VIX 18.46. The 10-year held above 5% a third straight day at 5.075% unchanged (par 5.08%). Initial claims fell to 181,000 (w/e Nov 28) — lowest since May 1969 (consensus 195,000); continuing claims rose to 1.730M. ISM Services beat at 55.8 (consensus 54.5) with new orders 61.9, the highest since Dec 2021; employment 48.9, prices 68.5. Challenger November cuts 75,321 (+71% m/m; AI 20,992). FedWatch Dec 3 prints: 89.6%–91.5% for +25 bp at the Dec 8–9 FOMC. Freddie Mac held the 30-year at 7.21% (15-year 6.50%); MND daily eased to 7.44%; Bankrate 7.28%. Builders steadied (DHI $147.19 −0.37%, LEN $79.06 −0.56%, PHM $127.08 +0.07%, ITB $94.63 +0.05%). COMEX copper settled $5.6180/lb (+0.52%); LME officials cash $12,276.50/t, three-month $12,322.00/t (close $12,471.50/t); lumber last $533.00, settlement not captured; SMU steel held at $1,405/st. WTI settled $84.36 (−3.02%) and Brent $92.94 as the Hormuz rally reversed. AAA regular rose a second day (Florida $3.4536) while diesel fell (Florida $5.3981). Florida Altos: median list $469,900, inventory 87,128, 43% cut. UPDATED South Florida November: Miami-Dade 608 closings at $710,000 (+6.0%); Broward 691 at $650,000 (+8.3%). Carrier +8% now dated Dec 15 by a second trade source; Whirlpool +7% took effect Dec 3. No construction-trade bankruptcy dated Thursday."),
  "2026-12-03": ("sharma-daily-finance-news-2026-12-03-*", "Thursday, December 3, 2026",
@@ -1133,7 +1139,7 @@ for date, (pat, label, one) in FIN.items():
     (DOCS / "finance" / "archive" / f"{date}.html").write_text(
         shell("../../", f"Finance Briefing — {label}", body, active="finance"), encoding="utf-8")
 
-latest = "2026-12-04"
+latest = "2026-12-05"
 body = (f'<p class="crumb"><span class="kicker">Finance Briefing · Latest Edition</span></p>'
         f'<article>{render_article(fin_report(latest), latest, "../")}</article>')
 (DOCS / "finance" / "index.html").write_text(
@@ -1824,8 +1830,8 @@ body = f"""
 <a class="cont" href="{LEGAL_BASE}/">Read today's legal briefing →</a></div>
 <div class="story"><span class="kicker">Finance Briefing</span>
 <a class="photolink" href="finance/index.html">{photo_html(home_imgs.get("finance"), "")}</a>
-<h2 class="headline"><a href="finance/index.html">{FIN['2026-12-04'][2]}</a></h2>
-<p class="byline">Finance Briefing — Warren Buffett, CFO · Edition of Dec 4, 2026</p>
+<h2 class="headline"><a href="finance/index.html">{FIN['2026-12-05'][2]}</a></h2>
+<p class="byline">Finance Briefing — Warren Buffett, CFO · Edition of Dec 5, 2026</p>
 <a class="cont" href="finance/index.html">Read today's finance briefing →</a></div>
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
