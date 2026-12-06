@@ -1143,6 +1143,8 @@ LEGAL = {  # date -> (weekday label, biggest-story one-liner for hub cards/lists
    "Biggest story: the President signs BAAJA into law on Thu Dec 3 (H.R. 2347) at the Interior Department — the permitting overhaul tracked since November is now law; plus the Hasan emergency application still pending with the government's response filed Dec 3 (execution Sat Dec 5), the NCPC's preliminary approval of the East Potomac golf-course redevelopment, the $13.75M AMPAM Parks Mechanical ESOP settlement approval, a Duval County injunction restoring University Christian to the football semifinals, and the Dec 2 Epstein estate $35M settlement approval (late-located)."),
  "2026-12-05": ("Saturday, December 5, 2026",
    "Biggest story: the Supreme Court denies Hasan's emergency stay on Fri Dec 4 — the firing-squad execution stands for today, Sat Dec 5, 1:00 PM CT; plus the Abrams criminal-appeal grant, the Kennedy Center injunction dissolved, the refugee-detention policy vacated, the Section 232 solar price floors taking effect Dec 4, Florida's Smith affirmance and Missy's Law / small-claims rules opinions (Dec 3, confirmed), and Character.AI's sale hearing moved to Dec 14–15."),
+ "2026-12-06": ("Sunday, December 6, 2026",
+   "Biggest story: the Army executes Nidal Hasan by firing squad on Sat Dec 5 — pronounced dead 1:17 PM CT at Fort Hood after Judge Mattivi, the Tenth Circuit and the Supreme Court (for the second time in two days) denied his last requests that morning; plus the Lemmon arch injunction located (Chutkan, issued Dec 3; DOJ appeal Dec 4), the John Wayne renaming executive order (signed Fri Dec 4, late-located), Florida's Diaz fees-for-fees and Cohen true-up rulings (Dec 2, widen), and the SEC/DOJ fraud actions (Freedom Holding; Galata FCA settlement; Manning bid-rigging plea)."),
 }
 
 def fin_report(date):
@@ -1858,8 +1860,8 @@ body = f"""
 <div class="front">
 <div class="story nyt-lead"><span class="kicker">Legal Briefing</span>
 <a class="photolink" href="{LEGAL_BASE}/">{photo_html(home_imgs.get("legal"), "")}</a>
-<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-05'][1]}</a></h2>
-<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 5, 2026</p>
+<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-06'][1]}</a></h2>
+<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 6, 2026</p>
 <a class="cont" href="{LEGAL_BASE}/">Read today's legal briefing →</a></div>
 <div class="story"><span class="kicker">Finance Briefing</span>
 <a class="photolink" href="finance/index.html">{photo_html(home_imgs.get("finance"), "")}</a>
