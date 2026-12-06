@@ -1207,8 +1207,18 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "Turner opens the $745M Concourse E at Dulles (14 gates, 435,000 sq. ft.; Construction Dive, Dec 3); 52 of 55 local data center measures passed in the midterms favoured limits, with Florida among states making owners carry power costs; Arup-SYSTRA JV takes the $95M final-design contract for Baltimore's $4B Key Bridge replacement (ENR, Dec 3); a salt-based Blue Frontier AC cut a Georgia Waffle House's cooling energy 40% (ACHR News, Dec 3). In Florida, civil work starts on Integra's 120-unit Boca Raton townhomes and Coastal Construction moves into 2600 Biscayne. Product Spotlight (new today): Samsung SDI SBB 2.0 LFP energy storage (electrical) and Excel Dryer XLERATORsync enhanced version (HVAC)."),
  "2026-12-05": ("sharma-tech-news-2026-12-05-*", "Saturday, December 5, 2026",
    "UPDATE: Trump signs the BAAJA permitting act into law (Dec 3) — data centers must pay for their own generation and transmission, FERC has 90 days to revise pricing; New York's Construction Reporting Pay Act takes effect Dec 8 (cancelled shifts pay two to four hours; ENR, Dec 4); Skanska signs a $72M Sutter Health lab contract and Core & Main agrees a $2.05B Harrington acquisition (Dec 3-4). In Florida, Rio Marine Village (342 homes, 131-slip marina, Straticon GC) is under way in Jensen Beach and OAG closes on the Lake Worth West land. Product Spotlight (carried from Friday): Samsung SDI SBB 2.0 LFP energy storage (electrical) and Excel Dryer XLERATORsync enhanced version (HVAC)."),
+ "2026-12-06": ("sharma-tech-news-2026-12-06-*", "Sunday, December 6, 2026",
+   "Data centers pay about 4x what homebuilders pay for land on average, and 10x to 20x for powered land with electrical supply secured (Acres.com via Fast Company, Dec 5); AECOM Hunt delivers the first phase of JFK's $4.2B Terminal 6 and TerraFirma raises $290M for robotic construction crews (Construction Dive, Dec 4); Cochise County staff recommend approving SpaceX's $50B, 6 GW Colossus 3 under conditions ahead of a Dec 9 vote. In Florida, David Weekley plans 85 townhomes in Maitland (Orange County) for a summer 2027 start, The Sound Apartments (358 units) opens in West Palm Beach and Feldman closes a $48M Fort Lauderdale refinancing. Product Spotlight (carried from Friday): Samsung SDI SBB 2.0 LFP energy storage (electrical) and Excel Dryer XLERATORsync enhanced version (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-12-06": {
+  "lead": ("tech-2026-12-06-lead.png", "Rendering of The Towns at Trelago in Maitland, Florida",
+    "Rendering of The Towns at Trelago in Maitland — David Weekley Homes plans 85 townhomes in 20 buildings at 601 Trelago Way on a 7.67-acre site bought for $8.9 million, with construction slated to start in summer 2027 (Florida YIMBY, Dec 5).",
+    "Photo: David Weekley Homes via Florida YIMBY"),
+  "inline": ("tech-2026-12-06-inline.jpg", "The Sound Apartments in West Palm Beach, Florida",
+    "The Sound Apartments at 8111 South Dixie Highway in West Palm Beach has opened — an eight-story, 358-apartment mixed-use development including 90 workforce housing units, built by Verdex Construction for Woodfield Development and Flagler Realty & Development (Florida YIMBY, Dec 5).",
+    "Photo: Woodfield Development via Florida YIMBY"),
+ },
  "2026-12-05": {
   "lead": ("tech-2026-12-05-lead.webp", "Jacobs CEO Bob Pragada at the River Bend data center groundbreaking in Louisiana",
     "Jacobs CEO Bob Pragada (far right) at the Oct 5, 2026 groundbreaking for River Bend, Hut 8's data center campus in Saint Francisville, Louisiana — Jacobs has appointed former APTIM chair and CEO Mark Fallon as president and COO effective Dec 1, against a $28.65 billion backlog, up 24% (Construction Dive, Dec 4).",
@@ -1373,6 +1383,11 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-12-06": {  # weekend edition: Friday's pair carried forward unchanged
+  "2.1": ("tech-sbb2.jpg", "Samsung SDI SBB 2.0 (Samsung Battery Box) energy storage system",
+    "The Samsung SDI SBB 2.0 — the maker's first LFP-based fully integrated energy storage system, with 273Ah prismatic LFP cells made in Indiana since October, No Thermal Propagation protection, a passed UL large-scale fire test and AI-based anomaly detection. First shipment announced Dec 3, 2026; price not published.",
+    "Photo: Samsung SDI via Money Today"),
+ },
  "2026-12-05": {  # weekend edition: Friday's pair carried forward unchanged
   "2.1": ("tech-sbb2.jpg", "Samsung SDI SBB 2.0 (Samsung Battery Box) energy storage system",
     "The Samsung SDI SBB 2.0 — the maker's first LFP-based fully integrated energy storage system, with 273Ah prismatic LFP cells made in Indiana since October, No Thermal Propagation protection, a passed UL large-scale fire test and AI-based anomaly detection. First shipment announced Dec 3, 2026; price not published.",
@@ -1836,9 +1851,9 @@ body = f"""
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
 <a class="photolink" href="tech/index.html">{photo_html(tech_lead, "")}</a>
-<h2 class="headline"><a href="tech/index.html">House passes the BAAJA permitting overhaul 249–176 — and October spending shows data centers carrying construction</a></h2>
-<p class="spotline">Product Spotlight — Electrical: <b>Sol-Ark Limitless 100K commercial hybrid inverter</b> · HVAC: <b>Lanair LS Pro Series waste oil heaters</b></p>
-<p class="byline">Sharma Tech · Edition of Dec 2, 2026</p>
+<h2 class="headline"><a href="tech/index.html">Data centers pay about 4× what builders pay for land — and 10× to 20× for powered land</a></h2>
+<p class="spotline">Product Spotlight — Electrical: <b>Samsung SDI SBB 2.0 (Samsung Battery Box)</b> · HVAC: <b>Excel Dryer XLERATORsync — enhanced version</b></p>
+<p class="byline">Sharma Tech · Edition of Dec 6, 2026</p>
 <a class="cont" href="tech/index.html">Read today's tech briefing →</a></div>
 {permit_card}
 <h2 class="sec">Legal — Back Issues</h2><ul class="arch">{legal_arch}</ul>
