@@ -1163,6 +1163,8 @@ LEGAL = {  # date -> (weekday label, biggest-story one-liner for hub cards/lists
    "Biggest story: the Supreme Court denies Hasan's emergency stay on Fri Dec 4 — the firing-squad execution stands for today, Sat Dec 5, 1:00 PM CT; plus the Abrams criminal-appeal grant, the Kennedy Center injunction dissolved, the refugee-detention policy vacated, the Section 232 solar price floors taking effect Dec 4, Florida's Smith affirmance and Missy's Law / small-claims rules opinions (Dec 3, confirmed), and Character.AI's sale hearing moved to Dec 14–15."),
  "2026-12-06": ("Sunday, December 6, 2026",
    "Biggest story: the Army executes Nidal Hasan by firing squad on Sat Dec 5 — pronounced dead 1:17 PM CT at Fort Hood after Judge Mattivi, the Tenth Circuit and the Supreme Court (for the second time in two days) denied his last requests that morning; plus the Lemmon arch injunction located (Chutkan, issued Dec 3; DOJ appeal Dec 4), the John Wayne renaming executive order (signed Fri Dec 4, late-located), Florida's Diaz fees-for-fees and Cohen true-up rulings (Dec 2, widen), and the SEC/DOJ fraud actions (Freedom Holding; Galata FCA settlement; Manning bid-rigging plea)."),
+ "2026-12-07": ("Monday, December 7, 2026",
+   "Biggest story: DOJ defends routing TikTok's $300M settlement payment to the President's D.C. projects fund on Sun Dec 6; plus AG Blanche's Sunday statements that DOJ has no evidence Nvidia or Jensen Huang committed a crime, the confirmed expiry of the Isaias emergency and DBPR contractor relief on Sat Dec 5 (registered-contractor territory relief ended, permit carve-out preserved), the CFTC event-contracts rule confirmed from the CFTC's Dec 4 release with Judge Shelby's Dec 4 TRO denial, and FDACS's Dec 4 hemp stop-sale notice for Dec 11."),
 }
 
 def fin_report(date):
@@ -1893,8 +1895,8 @@ body = f"""
 <div class="front">
 <div class="story nyt-lead"><span class="kicker">Legal Briefing</span>
 <a class="photolink" href="{LEGAL_BASE}/">{photo_html(home_imgs.get("legal"), "")}</a>
-<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-06'][1]}</a></h2>
-<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 6, 2026</p>
+<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-07'][1]}</a></h2>
+<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 7, 2026</p>
 <a class="cont" href="{LEGAL_BASE}/">Read today's legal briefing →</a></div>
 <div class="story"><span class="kicker">Finance Briefing</span>
 <a class="photolink" href="finance/index.html">{photo_html(home_imgs.get("finance"), "")}</a>
