@@ -1229,8 +1229,18 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "UPDATE: Trump signs the BAAJA permitting act into law (Dec 3) — data centers must pay for their own generation and transmission, FERC has 90 days to revise pricing; New York's Construction Reporting Pay Act takes effect Dec 8 (cancelled shifts pay two to four hours; ENR, Dec 4); Skanska signs a $72M Sutter Health lab contract and Core & Main agrees a $2.05B Harrington acquisition (Dec 3-4). In Florida, Rio Marine Village (342 homes, 131-slip marina, Straticon GC) is under way in Jensen Beach and OAG closes on the Lake Worth West land. Product Spotlight (carried from Friday): Samsung SDI SBB 2.0 LFP energy storage (electrical) and Excel Dryer XLERATORsync enhanced version (HVAC)."),
  "2026-12-06": ("sharma-tech-news-2026-12-06-*", "Sunday, December 6, 2026",
    "Data centers pay about 4x what homebuilders pay for land on average, and 10x to 20x for powered land with electrical supply secured (Acres.com via Fast Company, Dec 5); AECOM Hunt delivers the first phase of JFK's $4.2B Terminal 6 and TerraFirma raises $290M for robotic construction crews (Construction Dive, Dec 4); Cochise County staff recommend approving SpaceX's $50B, 6 GW Colossus 3 under conditions ahead of a Dec 9 vote. In Florida, David Weekley plans 85 townhomes in Maitland (Orange County) for a summer 2027 start, The Sound Apartments (358 units) opens in West Palm Beach and Feldman closes a $48M Fort Lauderdale refinancing. Product Spotlight (carried from Friday): Samsung SDI SBB 2.0 LFP energy storage (electrical) and Excel Dryer XLERATORsync enhanced version (HVAC)."),
+ "2026-12-07": ("sharma-tech-news-2026-12-07-*", "Monday, December 7, 2026",
+   "Four federal construction awards total nearly $116M, led by Christman's $89.8M MEP-heavy renovation of the Armed Forces Retirement Home's Sheridan Building (ENR, Dec 6); Jacobs wins design and construction support at Sacramento's EchoWater biosolids facility (Construction Dive, Dec 4); UPDATE: A. O. Smith's 9.5% water heater increase takes effect today. In Florida, WM raises steel on its $88M Tampa Bay recycling facility, and Related Group and IMC Equity propose 339 apartments in North Miami (Florida YIMBY, Dec 6). Product Spotlight (new today): Eaton PowerWave 2 800 A Aluminum busway (electrical) and HTP EliteMAX commercial condensing boiler / water heater (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-12-07": {
+  "lead": ("tech-2026-12-07-lead.jpg", "Aerial view of the Armed Forces Retirement Home campus in Washington, D.C.",
+    "Aerial view of the Armed Forces Retirement Home campus in Washington, D.C. — The Christman Co. has won an $89.8 million GSA contract to renovate the 387,350-square-foot Sheridan Building, including mechanical, electrical, plumbing and fire protection upgrades, with options that could take the value to $179.8 million (ENR, Dec 6).",
+    "Photo: Duane Lempke Photography via ENR"),
+  "inline": ("tech-2026-12-07-inline.png", "Aerial view of the proposed development site at 12350 Biscayne Boulevard in North Miami, outlined in yellow",
+    "Aerial view of the proposed development site in North Miami — Related Group and IMC Equity Group have submitted plans for a 12-story mixed-use project with 339 apartments, 27,000 square feet of retail and 628 parking spaces on part of the former Johnson & Wales University campus (Florida YIMBY, Dec 6).",
+    "Photo: Florida YIMBY"),
+ },
  "2026-12-06": {
   "lead": ("tech-2026-12-06-lead.png", "Rendering of The Towns at Trelago in Maitland, Florida",
     "Rendering of The Towns at Trelago in Maitland — David Weekley Homes plans 85 townhomes in 20 buildings at 601 Trelago Way on a 7.67-acre site bought for $8.9 million, with construction slated to start in summer 2027 (Florida YIMBY, Dec 5).",
@@ -1403,6 +1413,11 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-12-07": {  # 2.1 Eaton PowerWave 2 runs without a photo: Eaton's listing image is served behind an access denial for direct download
+  "2.2": ("tech-elitemax.webp", "HTP EliteMAX commercial condensing boiler / water heater",
+    "The HTP EliteMAX — a compact commercial condensing boiler and volume water heater from HTP and Ariston USA, in seven sizes from 400,000 to 2 million Btuh, up to 98% thermal efficiency, with a 10:1 turndown ratio, touchscreen controls, BMS readiness and Wi-Fi remote diagnostics. Introduced Dec 2, 2026; price not published.",
+    "Photo: Ariston Group via ACHR News"),
+ },
  "2026-12-06": {  # weekend edition: Friday's pair carried forward unchanged
   "2.1": ("tech-sbb2.jpg", "Samsung SDI SBB 2.0 (Samsung Battery Box) energy storage system",
     "The Samsung SDI SBB 2.0 — the maker's first LFP-based fully integrated energy storage system, with 273Ah prismatic LFP cells made in Indiana since October, No Thermal Propagation protection, a passed UL large-scale fire test and AI-based anomaly detection. First shipment announced Dec 3, 2026; price not published.",
@@ -1871,9 +1886,9 @@ body = f"""
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
 <a class="photolink" href="tech/index.html">{photo_html(tech_lead, "")}</a>
-<h2 class="headline"><a href="tech/index.html">Data centers pay about 4× what builders pay for land — and 10× to 20× for powered land</a></h2>
-<p class="spotline">Product Spotlight — Electrical: <b>Samsung SDI SBB 2.0 (Samsung Battery Box)</b> · HVAC: <b>Excel Dryer XLERATORsync — enhanced version</b></p>
-<p class="byline">Sharma Tech · Edition of Dec 6, 2026</p>
+<h2 class="headline"><a href="tech/index.html">Four federal construction awards total nearly $116 million, led by Christman's $89.8M MEP-heavy renovation</a></h2>
+<p class="spotline">Product Spotlight — Electrical: <b>Eaton PowerWave 2 800 A Aluminum</b> · HVAC: <b>HTP EliteMAX</b></p>
+<p class="byline">Sharma Tech · Edition of Dec 7, 2026</p>
 <a class="cont" href="tech/index.html">Read today's tech briefing →</a></div>
 {permit_card}
 <h2 class="sec">Legal — Back Issues</h2><ul class="arch">{legal_arch}</ul>
