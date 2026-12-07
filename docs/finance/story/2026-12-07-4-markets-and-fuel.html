@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en" class="sk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#264387">
+<meta name="color-scheme" content="light">
+<script>(function(){try{if(localStorage.getItem("sk-scheme")==="dark"){var d=document.documentElement;d.setAttribute("data-scheme","dark");var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=d.getAttribute("data-theme")==="track"?"#1C1C1E":"#1a2f61"}}catch(e){}})()</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="News">
+<title>4. Markets and fuel — Sharma News</title>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="https://sharma-kit.sharma-crew.workers.dev/assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://sharma-kit.sharma-crew.workers.dev/assets/favicon-32.png">
+<link rel="stylesheet" href="https://sharma-kit.sharma-crew.workers.dev/sharma-kit.css">
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<script src="https://sharma-kit.sharma-crew.workers.dev/sharma-kit.js" defer></script>
+<style>
+:root{--navy:#264387;--navy-d:#1a2f61;--gold:#F0A846;--ink:#1d2433;--mute:#5b6478;
+--line:#dfe4ee;--tint:#f4f6fb;--paper:#ffffff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--tint);color:var(--ink);
+font-family:-apple-system,"SF Pro Text",Inter,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+font-size:18px;line-height:1.65}
+h1,h2,h3,.headline,.item-head,.kicker,.secname,h2.sec,.glance h2,nav.main a,.top .ttl b,
+.spotline,.cont{font-family:-apple-system,"SF Pro Display",Inter,"Segoe UI",Arial,sans-serif;font-weight:700}
+a{color:var(--navy);text-decoration:underline;text-decoration-color:#b9c4dc;text-underline-offset:2px}
+a:hover{color:var(--navy-d);text-decoration-color:var(--navy-d)}
+.num,.kn b,.dateline{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
+/* ---------- header ---------- */
+.top{background:#fff;border-bottom:3px solid var(--gold)}
+.top .bar{max-width:1040px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;
+justify-content:space-between;gap:12px}
+.top .brand{display:block;line-height:0}
+.top img.logo{height:54px;width:auto}
+.top .ttl{text-align:right;line-height:1.25}
+.top .ttl b{display:block;font-size:19px;color:var(--navy-d);font-weight:700}
+.top .ttl span{display:block;font-size:14px;color:var(--mute)}
+nav.main{background:#fff;border-bottom:1px solid var(--line)}
+nav.main .in{max-width:1040px;margin:0 auto;padding:0 8px;display:flex;overflow-x:auto;
+-webkit-overflow-scrolling:touch;scrollbar-width:none}
+nav.main .in::-webkit-scrollbar{display:none}
+nav.main a{color:var(--navy);text-decoration:none;font-size:17px;font-weight:700;white-space:nowrap;
+padding:13px 12px;display:flex;align-items:center;min-height:48px}
+nav.main a:hover{color:var(--navy-d)}
+nav.main a.on{color:var(--navy-d);border-bottom:3px solid var(--gold);padding-bottom:10px}
+.wrap{max-width:1040px;margin:0 auto;padding:8px 16px 48px;background:#fff}
+/* ---------- photos ---------- */
+.photo{margin:10px 0 12px}
+.photo img{width:100%;height:auto;display:block;background:var(--tint);border:1px solid var(--line)}
+.photo figcaption{font-size:14px;color:var(--mute);margin-top:5px;line-height:1.45}
+.photo .credit{display:block;font-size:13px;color:var(--mute);margin-top:1px}
+.photo.small{max-width:430px}
+.story .photo img{max-height:260px;object-fit:cover;object-position:top}
+/* ---------- at a glance / key numbers ---------- */
+.glance{background:var(--tint);border-left:3px solid var(--gold);padding:12px 16px 6px;margin:16px 0 14px}
+.glance h2{font-size:14px;text-transform:uppercase;letter-spacing:.12em;color:var(--navy);
+margin:0 0 6px;border:none;padding:0;font-weight:700}
+.glance ul{margin:0 0 8px;padding-left:18px}
+.glance li{margin:4px 0;font-size:17px}
+.keynums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border:1px solid var(--line);
+margin:0 0 18px}
+.kn{padding:9px 12px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
+.kn b{display:block;font-size:28px;line-height:1.15;color:var(--navy-d)}
+.kn span{font-size:14px;color:var(--mute)}
+/* ---------- front page ---------- */
+.front{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:18px;
+border-bottom:1px solid var(--line);padding-bottom:18px}
+.story{padding:0 20px}
+.story:first-child{padding-left:0}
+.story + .story{border-left:1px solid var(--line);padding-right:0}
+.kicker{display:inline-block;font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+color:var(--navy);border-bottom:2px solid var(--gold);padding-bottom:2px}
+.story .headline,.techfeature .headline{font-weight:700;color:var(--navy-d);
+font-size:44px;line-height:1.12;margin:8px 0 10px}
+.byline{font-size:14px;color:var(--mute);margin:0 0 6px}
+.cont{font-size:17px;font-weight:700;color:var(--navy);display:inline-block;padding:10px 0}
+/* ---------- index / archive ---------- */
+h2.sec{font-size:30px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--navy);
+border-bottom:2px solid var(--navy);padding-bottom:6px;margin:34px 0 0}
+.arch{list-style:none;margin:0;padding:0}
+.arch li{border-bottom:1px solid var(--line);padding:12px 0;overflow:hidden}
+.arch li a{font-size:19px;font-weight:700;color:var(--navy-d);text-decoration:none}
+.arch li a:hover{text-decoration:underline}
+.arch .d{color:var(--mute);font-size:14px;letter-spacing:0;text-transform:none}
+.arch p{margin:2px 0 0;color:#3a4255;font-size:17px}
+.arch img.thumb{width:96px;height:64px;object-fit:cover;float:left;margin:3px 12px 4px 0;
+background:var(--tint);border:1px solid var(--line)}
+/* ---------- article pages ---------- */
+article{overflow-wrap:break-word;padding-top:4px;max-width:72ch}
+article h1{font-size:28px;line-height:1.2;color:var(--navy-d);margin:8px 0 10px}
+article h2{font-size:30px;line-height:1.2;color:var(--navy-d);margin-top:32px;border-bottom:2px solid var(--gold);padding-bottom:6px}
+article h3{font-size:22px;color:var(--ink);margin-top:24px}
+article a{word-break:break-word}
+article table{border-collapse:collapse;width:100%;display:block;overflow-x:auto;font-size:16px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--tint);color:var(--navy-d)}
+article code{background:var(--tint);padding:1px 5px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em}
+article blockquote{border-left:3px solid var(--gold);margin:14px 0;padding:2px 14px;color:#3a4255}
+.windowline{font-size:16px;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:8px}
+.jump{position:sticky;top:0;z-index:6;background:#fff;border-bottom:1px solid var(--line);
+display:flex;gap:0 16px;overflow-x:auto;white-space:nowrap;padding:0;margin:0 0 6px;scrollbar-width:none}
+.jump::-webkit-scrollbar{display:none}
+.jump a{color:var(--navy);text-decoration:none;font-size:15px;font-weight:600;padding:14px 0}
+.jump a:hover{color:var(--navy-d);text-decoration:underline}
+.item{border-bottom:1px solid var(--line);padding:12px 0 12px}
+.item .item-head{font-size:26px;line-height:1.25;color:var(--navy-d);margin:2px 0 6px}
+.item .deck{margin:0 0 6px;color:#3a4255;font-size:20px;line-height:1.5}
+.item .impact{margin:0 0 4px;font-size:17px;background:#fff8ec;border-left:3px solid var(--gold);padding:6px 12px}
+.item .impact b{color:var(--navy-d)}
+.item-head a,.spotlight .item-head a,.headline a{color:inherit;text-decoration:none}
+.item-head a:hover,.spotlight .item-head a:hover,.headline a:hover{text-decoration:underline}
+a.photolink{display:block;text-decoration:none}
+.storyhead{font-size:28px;line-height:1.2;color:var(--navy-d);margin:6px 0 10px}
+details.full{margin-top:6px}
+details.full summary{cursor:pointer;font-size:16px;font-weight:600;color:var(--navy);padding:12px 0}
+details.full .fullbody{border-top:1px solid var(--line);padding-top:4px}
+.sec-intro{color:#3a4255}
+.totop{text-align:right;margin-top:22px}
+.totop a{font-size:15px;font-weight:600;padding:10px 0;display:inline-block}
+.secname{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);
+border-bottom:2px solid var(--navy);padding:6px 0;margin:12px 0 4px}
+.spotlight{border:1px solid var(--line);border-top:3px solid var(--gold);padding:14px 18px 10px;margin:0 0 22px;background:#fff}
+.spotlight .item-head{font-size:28px;line-height:1.25;color:var(--navy-d);margin:2px 0 6px}
+.spotlight .makerline{font-size:16px;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:7px;margin:0 0 10px}
+.spotlight .photo{max-width:560px}
+.spotlight .deck{font-size:20px;line-height:1.5;color:#3a4255;margin:0 0 6px}
+.techfeature{border-bottom:1px solid var(--line);padding:18px 0 18px;display:grid;
+grid-template-columns:300px 1fr;column-gap:20px;align-items:start}
+.techfeature .kicker{grid-column:1/-1;justify-self:start;margin-bottom:6px}
+.techfeature .photolink{grid-row:2/6}
+.techfeature.nophoto{grid-template-columns:1fr}
+.techfeature .photo{margin:4px 0 0}
+.techfeature .photo img{max-height:200px;object-fit:cover}
+.techfeature .photo figcaption{display:none}
+.spotline{font-size:17px;margin:0 0 6px}
+.crumb{color:var(--mute);font-size:14px;margin:14px 0 6px}
+.crumb a{padding:8px 0;display:inline-block}
+footer{background:var(--navy-d);color:#cfd8ee;border-top:3px solid var(--gold);font-size:14px}
+.pagehead{font-size:38px;line-height:1.15;color:var(--navy-d);margin:8px 0 10px}
+table.data{border-collapse:collapse;width:100%;font-size:17px;margin:6px 0 10px}
+table.data th,table.data td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+table.data th{background:var(--tint);color:var(--navy-d);
+font-family:"-apple-system","SF Pro Display",Inter,"Segoe UI",sans-serif;font-weight:700;font-size:17px}
+table.data td.n,table.data th.n{text-align:right;font-family:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
+.tblwrap{overflow-x:auto}
+footer .fin{max-width:1040px;margin:0 auto;padding:14px 16px 18px}
+footer .fin b{color:#fff}
+@media(max-width:760px){
+body{font-size:17px}
+.top img.logo{height:44px}
+.top .ttl b{font-size:17px}
+.top .ttl span{font-size:14px}
+.front{grid-template-columns:1fr}
+.story{padding:0}
+.story + .story{border-left:none;border-top:1px solid var(--line);margin-top:16px;padding-top:14px}
+.techfeature{grid-template-columns:1fr}
+.techfeature .photolink{grid-row:auto}
+.story .headline,.techfeature .headline{font-size:34px}
+article h1,.storyhead{font-size:26px}
+article h2{font-size:26px}
+.item .item-head{font-size:24px}
+.item .deck,.spotlight .deck{font-size:19px}
+.spotlight .item-head{font-size:26px}
+h2.sec{font-size:26px}
+.pagehead{font-size:30px}
+.kn b{font-size:24px}
+table.data{font-size:16px}
+.photo.small{max-width:none}
+.story .photo img{max-height:200px}
+}
+
+/* ---------- NYT LOOK (Sanjay 2026-11-20: "Still blocky — mimic NYT") —
+   Replaces the Home News v3 card look. New York Times style: flat white
+   paper, black serif headlines (Georgia), hairline rules instead of
+   cards/shadows/rounded corners, small sans kickers and bylines, photos
+   square-cornered with small gray captions. Content unchanged. ---------- */
+body{background:#fff;color:#121212}
+.wrap{background:#fff;padding-top:10px}
+nav.main{background:#fff;border-bottom:1px solid #121212}
+nav.main a{border-radius:0;color:#121212}
+nav.main a.on{background:none;color:#121212;border-bottom:3px solid #121212;box-shadow:none;padding-bottom:10px}
+h1,h2,h3,.headline,.item-head,.storyhead,.pagehead,.glance h2,.kn b{
+font-family:Georgia,"Times New Roman",Times,serif;color:#121212}
+.kicker{display:inline-block;background:none;color:#121212;box-shadow:none;border-radius:0;
+padding:0;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.glance{background:#fff;border:none;border-top:2px solid #121212;border-bottom:1px solid #DFDFDD;
+border-radius:0;box-shadow:none;padding:14px 0 8px;margin:14px 0 16px}
+.glance h2{font-family:-apple-system,"SF Pro Text",Inter,Arial,sans-serif;font-size:14px;
+font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.glance h2::after{display:none}
+.keynums{gap:0;border:none;border-bottom:1px solid #DFDFDD}
+.kn{background:#fff;border:none;border-right:1px solid #DFDFDD;border-radius:0;box-shadow:none;padding:10px 14px}
+.kn:last-child{border-right:none}
+.kn b{font-size:26px}
+.kn span{color:#727272}
+.front{grid-template-columns:1.55fr 1fr;gap:0;border-bottom:1px solid #DFDFDD;padding-bottom:20px;margin-top:16px}
+@media(max-width:760px){.front{grid-template-columns:1fr}}
+.story,.story:first-child,.story + .story,.techfeature{background:#fff;border:none;border-left:none;
+border-radius:0;box-shadow:none;padding:0 20px;overflow:visible;display:block;margin:0}
+.story:first-child{padding-left:0}
+.story + .story{border-left:1px solid #DFDFDD;padding-right:0}
+@media(max-width:760px){.story,.story:first-child,.story + .story{padding:0}
+.story + .story{border-left:none;border-top:1px solid #DFDFDD;margin-top:16px;padding-top:14px}}
+.story .kicker,.techfeature .kicker{margin:0}
+.story .photolink,.techfeature .photolink{display:block}
+.photo{margin:10px 0 12px}
+.photo img,.story .photo img,.techfeature .photo img,.front .story:first-child .photo img{
+border:none;border-radius:0;box-shadow:none;width:100%;height:auto;aspect-ratio:auto;
+max-height:none;object-fit:initial;background:none}
+.photo figcaption{padding:6px 0 0;font-size:12px;color:#727272;line-height:1.45}
+.photo .credit{font-size:11px;color:#727272;text-transform:none}
+.story .headline,.techfeature .headline{font-size:25px;line-height:1.2;letter-spacing:0;
+margin:8px 0 8px;padding:0;display:block;-webkit-line-clamp:none;overflow:visible}
+.front .story:first-child .headline{font-size:38px;line-height:1.12}
+.headline a,.item-head a{color:#121212}
+.byline,.spotline{padding:0;font-size:13px;color:#727272}
+.byline{font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.cont{display:inline-block;background:none;color:#121212;box-shadow:none;border-radius:0;
+margin:8px 0 0;padding:8px 0;font-size:14px;font-weight:700;text-decoration:underline;
+text-underline-offset:3px}
+.cont:hover{color:#121212}
+.techfeature{display:grid;grid-template-columns:300px 1fr;column-gap:20px;align-items:start;
+padding:18px 0;margin-top:0;border-bottom:1px solid #DFDFDD}
+@media(max-width:760px){.techfeature{grid-template-columns:1fr}}
+.techfeature .photo{margin:4px 0 0}
+.techfeature.nophoto{background:#fff;color:#121212;display:block}
+.techfeature.nophoto .headline,.techfeature.nophoto .headline a{color:#121212}
+.techfeature.nophoto .byline,.techfeature.nophoto .spotline{color:#727272}
+.techfeature.nophoto .cont{background:none;color:#121212}
+h2.sec,.pagehead{font-family:-apple-system,"SF Pro Text",Inter,Arial,sans-serif;font-size:15px;
+font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#121212;
+border-bottom:1px solid #121212;padding-bottom:6px}
+h2.sec::after,.pagehead::after{display:none}
+.arch li{background:#fff;border-bottom:1px solid #DFDFDD;border-radius:0;box-shadow:none;
+padding:14px 0;margin-bottom:0}
+.arch img.thumb{width:96px;height:72px;border:none;border-radius:0;margin:3px 12px 4px 0}
+.arch li a{color:#121212;font-family:Georgia,"Times New Roman",Times,serif}
+article{background:#fff;border-radius:0;box-shadow:none;padding:4px 0 28px;margin-top:6px}
+article .photo img{border-radius:0}
+.item{background:#fff;border-bottom:1px solid #DFDFDD;border-radius:0;box-shadow:none;
+padding:18px 0;margin-top:0}
+.item .item-head{font-size:26px;line-height:1.22}
+.item .deck{color:#333}
+.item .impact{background:#F7F7F5;border-left:2px solid #121212;border-radius:0;padding:8px 12px}
+.item .impact b{color:#121212}
+.spotlight{background:#fff;border:none;border-top:2px solid #121212;border-radius:0;
+box-shadow:none;padding:14px 0 10px}
+.jump{background:#fff;border-bottom:1px solid #DFDFDD}
+.jump a{background:none;border:none;border-radius:0;box-shadow:none;padding:12px 0;margin:0 16px 0 0;
+font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#121212}
+.tblwrap{background:#fff;border-radius:0;box-shadow:none;padding:0}
+table.data th{background:#F7F7F5;color:#121212}
+.storyhead{font-size:32px;line-height:1.15}
+a{color:#121212}
+html[data-scheme="dark"] .story,html[data-scheme="dark"] .techfeature,
+html[data-scheme="dark"] .item,html[data-scheme="dark"] .spotlight,
+html[data-scheme="dark"] article,html[data-scheme="dark"] .glance,
+html[data-scheme="dark"] .arch li,html[data-scheme="dark"] .kn{background:#fff}
+html[data-scheme="dark"] .story .headline,html[data-scheme="dark"] .techfeature .headline,
+html[data-scheme="dark"] .item .item-head,html[data-scheme="dark"] .storyhead{color:#121212}
+/* ---------- NYT FRONT PAGE STRUCTURE (Sanjay 2026-11-20: "Copy the real
+   NYT front page layout exactly") — blackletter masthead with double rule,
+   lead story centered in a wide middle column, secondary stories in ruled
+   side rails, glance and archives flowing in newspaper columns. Hub-only
+   grid uses :has(> .front) so edition/story pages keep the article layout. */
+.masthead{text-align:center;padding:20px 0 12px;border-bottom:4px double #121212;margin-bottom:6px}
+.mast-name{font-family:"UnifrakturMaguntia",Georgia,"Times New Roman",serif;
+font-size:68px;line-height:1;color:#121212}
+.mast-tag{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#555;margin-top:8px}
+@media(max-width:760px){.mast-name{font-size:44px}}
+nav.main{border-top:1px solid #DFDFDD}
+nav.main .in{justify-content:center}
+.wrap:has(> .front){display:grid;grid-template-columns:1fr 2.1fr 1.15fr;
+grid-template-areas:"head head head" "left center right" "left center right2"
+"glance glance glance";column-gap:0}
+.wrap:has(> .front) > .masthead{grid-area:head}
+.wrap:has(> .front) > .front{display:contents}
+.wrap:has(> .front) > .glance{grid-area:glance}
+.wrap:has(> .front) > h2.sec,.wrap:has(> .front) > .arch{grid-column:1 / -1}
+.nyt-lead{grid-area:center;padding:2px 22px 0 !important;border:none !important;
+display:flex !important;flex-direction:column;text-align:center}
+.nyt-lead .kicker{align-self:center}
+.nyt-lead .headline{order:1;font-size:44px !important;line-height:1.08 !important;margin:12px 0 10px}
+.nyt-lead .byline{order:2}
+.nyt-lead .photolink{order:3;margin-top:12px}
+.nyt-lead .photo figcaption{text-align:left}
+.nyt-lead .cont{order:4;align-self:center}
+.wrap:has(> .front) > .front .story:not(.nyt-lead){grid-area:left;
+padding-right:18px !important;border-right:1px solid #DFDFDD}
+.wrap:has(> .front) > .front .story:not(.nyt-lead) .headline{font-size:23px;line-height:1.22}
+.wrap:has(> .front) > .techfeature{grid-area:right;display:block;
+padding-left:18px;border-left:1px solid #DFDFDD;border-bottom:none}
+.wrap:has(> .front) > .techfeature .headline{font-size:20px;line-height:1.25}
+.wrap:has(> .front) > .techfeature.nophoto{grid-area:right2}
+@media(max-width:860px){
+.wrap:has(> .front){grid-template-columns:1fr;
+grid-template-areas:"head" "center" "left" "right" "right2" "glance"}
+.nyt-lead{padding:0 !important}
+.nyt-lead .headline{font-size:33px !important}
+.wrap:has(> .front) > .front .story:not(.nyt-lead){padding-right:0 !important;
+border-right:none;border-top:1px solid #DFDFDD;padding-top:14px;margin-top:6px}
+.wrap:has(> .front) > .techfeature{padding-left:0;border-left:none;
+border-top:1px solid #DFDFDD;padding-top:14px}}
+.glance ul{columns:2;column-gap:36px}
+@media(max-width:760px){.glance ul{columns:1}}
+.arch{columns:3;column-gap:30px}
+.arch li{break-inside:avoid}
+@media(max-width:860px){.arch{columns:1}}
+article{max-width:840px;margin-left:auto;margin-right:auto}
+article h1{text-align:center;font-size:40px;line-height:1.12}
+.crumb{text-align:center}
+.jump{justify-content:center}
+.jump a{margin:0 8px}
+.sitehead .brand{justify-content:center;text-align:center;flex-direction:column;gap:8px}
+.sitetitle{font-size:44px}
+.pagenav{justify-content:center}
+.frontmatter{text-align:center}
+.frontmatter h1.headline{font-size:48px}
+.frontmatter .coverage{margin:0 auto}
+/* ---------- CONSISTENT THROUGHOUT (Sanjay 2026-11-20) — every page type
+   carries the same NYT system: mini nameplate on section/story/archive
+   pages, paper-white footer with double rule, black rules under section
+   heads, centered serif page/story heads. ---------- */
+.masthead--mini{padding:12px 0 8px;margin-bottom:4px}
+.masthead--mini .mast-name{font-size:36px}
+.masthead--mini .mast-tag{display:none}
+footer{background:#fff;color:#555;border-top:4px double #121212}
+footer .fin b{color:#121212}
+article h2{border-bottom:1px solid #121212}
+.storyhead{text-align:center;font-size:36px;line-height:1.12;color:#121212}
+.pagehead{font-family:Georgia,"Times New Roman",Times,serif;text-align:center;
+font-size:40px;text-transform:none;letter-spacing:0;color:#121212}
+.secname{font-family:-apple-system,"SF Pro Text",Inter,Arial,sans-serif;font-size:15px;
+font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#121212;
+border-bottom:1px solid #121212;padding:6px 0;text-align:center}
+.windowline{text-align:center;border-bottom:none;color:#727272}
+.totop{text-align:center}
+.totop a{color:#555;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+details.full summary{color:#121212}
+/* ---------- REFINEMENT — THE CLICK (Sanjay 2026-11-20: "more refined,
+   especially when clicking") — story/edition pages read like an NYT
+   article: narrow serif reading column, proper byline/caption small
+   print, ruled full-text section, quiet link behaviour. ---------- */
+article{max-width:720px}
+article p,.item .deck,.deck,details.full .fullbody{font-family:Georgia,"Times New Roman",Times,serif;
+font-size:18px;line-height:1.62;color:#333}
+.storyhead{font-size:38px;letter-spacing:-.01em;margin-top:10px}
+article h1{letter-spacing:-.01em}
+.crumb{font-family:-apple-system,"SF Pro Text",Inter,Arial,sans-serif;font-size:12px;
+text-transform:uppercase;letter-spacing:.06em;color:#727272}
+.photo figcaption{font-size:12px;color:#727272;line-height:1.5}
+.photo .credit{font-size:11px;color:#909090;display:block;margin-top:2px}
+.item{padding:22px 0}
+.item .impact{font-family:-apple-system,"SF Pro Text",Inter,Arial,sans-serif;font-size:16px;line-height:1.55}
+.item-head a:hover,.headline a:hover,.arch li a:hover{text-decoration:underline;text-underline-offset:3px}
+a{-webkit-tap-highlight-color:transparent}
+details.full{margin-top:10px}
+details.full summary{font-family:-apple-system,"SF Pro Text",Inter,Arial,sans-serif;
+font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#121212;
+padding:14px 0;border-top:1px solid #DFDFDD;list-style:none}
+details.full .fullbody{border-top:1px solid #DFDFDD;padding-top:10px}
+::selection{background:#E8EEF7}
+html{scroll-behavior:smooth}
+.glance li{margin:0;padding:7px 0;border-bottom:1px solid #EDEDEB;font-size:16.5px;line-height:1.5}
+.glance li:last-child{border-bottom:none}
+.kn span{font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+</style></head>
+<body id="top" class="sk">
+<header class="sk-header"><div class="sk-header__bar">
+<div class="sk-header__lead"><a class="sk-header__logo" href="../../index.html"><img src="https://sharma-kit.sharma-crew.workers.dev/assets/logo-white-header.png" alt="Sharma Electric &amp; HVAC" width="103" height="20"></a></div>
+<div class="sk-header__title">Sharma News</div>
+<div class="sk-header__trail"><a class="sk-header__btn" href="../../more/" aria-label="More"><svg class="sk-icon"><use href="#i-more"/></svg></a></div>
+</div></header>
+<div class="sk-offline"></div>
+<nav class="main"><div class="in">
+<a href="../../index.html">Home</a>
+<a href="https://sharmaelechvac.github.io/sharma-legal-briefing/">Legal</a>
+<a href="../../finance/index.html" class="on">Finance</a>
+<a href="../../finance/archive/index.html">Finance archive</a>
+<a href="../../tech/index.html">Tech</a>
+<a href="../../tech/archive/index.html">Tech archive</a>
+<a href="../../permits/index.html">Permit News</a>
+</div></nav>
+<div class="wrap"><div class="masthead masthead--mini"><div class="mast-name">Sharma News</div></div><p class="crumb"><a href="../../finance/index.html">&larr; Finance Briefing</a> &middot; <a href="../../finance/archive/2026-12-07.html">Edition of 2026-12-07</a></p><span class="kicker">Finance Briefing &middot; Monday, December 7, 2026</span><h1 class="storyhead">4. Markets and fuel</h1><p class="deck">U.S. equity, Treasury, COMEX and NYMEX cash sessions were closed Sunday. Friday's closes stand: Dow 50,760.79 (−0.77%), S&P 500 7,297.07 (−1.47%), Nasdaq Composite 24,186.78 (−2.37%), Russell 2000 2,772.90 (−0.21%), Philadelphia…</p><p class="impact"><b>Why it matters to Sharma:</b> The futures fade is positioning, not news — a market that spent the weekend digesting Friday's two shocks (payrolls, AI) and chose caution into the FOMC. Nothing in Sunday's tape reprices a Sharma input or a builder counterparty; it sets a soft tone for…</p><div class="fullbody">
+<p><strong>Item 4A — Cash markets closed Sunday; futures reopened firm, then eased: Dow futures +22 early, S&amp;P 500 futures −0.2% and Nasdaq futures −0.5% in the late wraps; 10-year holding at 5.016% — Sunday, December 6</strong>
+- Source / links: Barron's, Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week (Dec 6, 2026; shortly after 6:00 PM ET: Dow futures +22 points, +0.04%; S&amp;P 500 futures flat; Nasdaq futures +0.1%; FedWatch quarter-point odds at 94.3% in its print) — <a href="https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0" target="_blank" rel="noopener">https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0</a> ; Reuters, Asia shares edge down, with wary eye on Nvidia (Dec 7, 2026; after a choppy open S&amp;P 500 futures eased 0.2% and Nasdaq futures dipped 0.5%; EUROSTOXX 50 futures −0.4%, DAX futures −0.5%; Nikkei −0.3%, Korea's KOSPI −1.4%, MSCI Asia-Pacific ex-Japan −0.3%; 10-year Treasury holding at 5.016% after falling 5 bp Friday; dollar +0.9% on the week at $1.0821 per euro and 160.80 yen) — <a href="https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/" target="_blank" rel="noopener">https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/</a> ; TradingView (Stocktwits), Dow, S&amp;P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week's Agenda (Dec 6, 2026; as of 10:16 PM ET: Dow futures −0.23%, S&amp;P 500 futures −0.15%, Nasdaq-100 futures −0.25%) — <a href="https://www.tradingview.com/news/stocktwits:7300417a9094b:0-dow-s-p-500-futures-nasdaq-futures-slip-as-fed-rate-decision-23-hour-trading-launch-nvidia-fallout-set-week-s-agenda-mstr-glxy-inoq-uso-in-focus/" target="_blank" rel="noopener">https://www.tradingview.com/news/stocktwits:7300417a9094b:0-dow-s-p-500-futures-nasdaq-futures-slip-as-fed-rate-decision-23-hour-trading-launch-nvidia-fallout-set-week-s-agenda-mstr-glxy-inoq-uso-in-focus/</a> ; CNBC TV18 via TradingView, U.S. futures look to recover from Friday's sell-off (Dec 6, 2026; Dow futures up 60 points, S&amp;P 500 futures just above flat, Nasdaq futures up close to 100 points at its snapshot) — <a href="https://www.tradingview.com/news/cnbctv:e25fa5f8a094b:0/" target="_blank" rel="noopener">https://www.tradingview.com/news/cnbctv:e25fa5f8a094b:0/</a>
+- Published: Sunday, December 6, 2026 (inside the window; the Reuters wrap is dated December 7 from Asian hours and reports Sunday-evening U.S. futures).
+- Key figures: <strong>U.S. equity, Treasury, COMEX and NYMEX cash sessions were closed Sunday. Friday's closes stand: Dow 50,760.79 (−0.77%), S&amp;P 500 7,297.07 (−1.47%), Nasdaq Composite 24,186.78 (−2.37%), Russell 2000 2,772.90 (−0.21%), Philadelphia Semiconductor Index 9,362.48 (−6.40%), VIX 21.67 (+17.39%); 10-year Treasury 5.021%, 2-year 4.79%, 30-year ~5.37%. Futures reopened at 6:00 PM ET Sunday and traced a fade: firm at the open (Dow futures +22 points, +0.04%, S&amp;P 500 futures flat, Nasdaq futures +0.1% shortly after 6:00 PM per Barron's; a CNBC TV18 snapshot had Dow futures +60 and Nasdaq futures up close to 100 points), then negative by late evening — Dow futures −0.23%, S&amp;P 500 futures −0.15% and Nasdaq-100 futures −0.25% at 10:16 PM ET (Stocktwits), and S&amp;P 500 futures −0.2% with Nasdaq futures −0.5% in Reuters' Asia wrap, which also put the 10-year holding at 5.016%. Gold printed two different Reuters values at different hours — flat at $3,788/oz in the Asia wrap and $3,759.57/oz, −0.8%, at 01:50 GMT Monday in the gold-specific piece (see Could not verify). Today's regular session is the first full test.</strong>
+- Why it matters to Sharma: The futures fade is positioning, not news — a market that spent the weekend digesting Friday's two shocks (payrolls, AI) and chose caution into the FOMC. Nothing in Sunday's tape reprices a Sharma input or a builder counterparty; it sets a soft tone for today's open, with Toll Brothers tonight and Wednesday's decision the scheduled chances to change it.</p>
+<p><strong>Item 4B — 23/5 trading begins: Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X launch the overnight session at 9:00 PM ET Sunday — 23 hours a day, five days a week — Sunday, December 6</strong>
+- Source / links: Sidley Austin, 23/5 Trading Begins December 6: A Reminder for Nasdaq- and NYSE-Listed Companies (Dec 2026; launch Sunday, December 6 at 9:00 PM ET; trading 9:00 PM Sunday to 8:00 PM Friday with a daily 8:00–9:00 PM pause; overnight session 9:00 PM–4:00 AM, Nasdaq's Night Session ending 3:55 AM; the 9:30 AM open, 4:00 PM close and official opening/closing prices unchanged; SEC has approved 23/5 rules for Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X) — <a href="https://www.sidley.com/en/insights/newsupdates/2026/12/235-trading-begins-december-6-a-reminder-for-nasdaq-and-new-york-stock-exchangelisted-companies" target="_blank" rel="noopener">https://www.sidley.com/en/insights/newsupdates/2026/12/235-trading-begins-december-6-a-reminder-for-nasdaq-and-new-york-stock-exchangelisted-companies</a> ; Barron's, How 23-Hour Stock Trading Will Change the Market Starting Today (Dec 6, 2026) — <a href="https://www.barrons.com/articles/23-hour-stock-trading-nasdaq-nyse-arca-71f15445" target="_blank" rel="noopener">https://www.barrons.com/articles/23-hour-stock-trading-nasdaq-nyse-arca-71f15445</a> ; Reuters, Great, now we have to watch Nvidia 23 hours a day (Dec 7, 2026; Nvidia trading under the new longer hours, yo-yoing around $137.50 against Friday's $138.81 regular close) — <a href="https://www.reuters.com/world/china/global-markets-view-europe-2026-12-07/" target="_blank" rel="noopener">https://www.reuters.com/world/china/global-markets-view-europe-2026-12-07/</a>
+- Published: Sunday, December 6, 2026 (inside the window; the launch was at 9:00 PM ET Sunday).
+- Key figures: <strong>From 9:00 PM ET Sunday, five venues — Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X National Exchange — trade U.S.-listed stocks and ETFs 23 hours a day, five days a week: continuously from 9:00 PM Sunday to 8:00 PM Friday, pausing 8:00–9:00 PM ET Monday through Thursday. The new piece is the overnight session, 9:00 PM–4:00 AM ET (Nasdaq's Night Session ends at 3:55 AM); premarket (4:00–9:30 AM), regular (9:30 AM–4:00 PM) and after-hours (4:00–8:00 PM) sessions are unchanged, as are official opening and closing prices. NYSE itself is not extending its hours, but NYSE-listed stocks trade overnight on the other venues under unlisted trading privileges, and a trade executed between 9:00 PM and midnight carries the next day's trade date. In the first overnight hours, Nvidia — the stock at the centre of the week's story — traded around $137.50, about 0.9% under Friday's $138.81 close (Reuters).</strong>
+- Why it matters to Sharma: This changes the briefing's clock, not Sharma's costs. From tonight, builder, supplier and index prices can move at 2:00 AM on Asian or European news, and a Monday-morning edition can carry genuine overnight prints instead of only futures. For Sharma's purposes the regular-session close remains the number of record — overnight sessions are thin and wide — but a violent overnight move in a builder name or in Nvidia is now a same-night event, not a Tuesday surprise.</p>
+<p><strong>Item 4C — Bitcoin reverses Saturday's slide: Sunday's candle closes at $46,428.74 (+7.78%), range $42,938.99–$47,314.31; still down almost 22% on the week — Sunday, December 6</strong>
+- Source / links: Finnhub, Bitcoin (BTC/USDT, Binance) daily candles (Dec 6, 2026: open $43,077.93, high $47,314.31, low $42,938.99, close $46,428.74; Dec 5 close $43,078.71; stored returns: 5 sessions −18.85%, 1 month −36.96%) — <a href="https://finnhub.io/?q=%22BTC%22" target="_blank" rel="noopener">https://finnhub.io/?q=%22BTC%22</a> ; Reuters, Asia shares edge down, with wary eye on Nvidia (Dec 7, 2026; Bitcoin a shade softer at $46,070 in early Monday trade, having shed almost 22% last week) — <a href="https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/" target="_blank" rel="noopener">https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/</a>
+- Published: Sunday, December 6, 2026 (inside the window).
+- Key figures: <strong>Bitcoin's Sunday daily candle (UTC, Binance via Finnhub): open $43,077.93, high $47,314.31, low $42,938.99, close $46,428.74 — up $3,350.03 (+7.78%) from Saturday's $43,078.71 close, recovering most of Saturday's −5.32% fall but none of the week's damage: Finnhub's stored returns are −18.85% over five sessions and −36.96% over one month, and Reuters puts the weekly loss at almost 22%. Reuters' early-Monday snapshot ($46,070, "a shade softer") is consistent with the candle's close area. A weekly-analysis piece put the weekend rebound at +4.62% to $45,004 at its earlier timestamp — a different moment in the same rally, not a conflicting close. The driver remains the December 2 NSA/CISA post-quantum encryption warning and the AI-complex unwind; no new crypto-specific development dated Sunday was found.</strong>
+- Why it matters to Sharma: Same read as Saturday, with the sign flipped: the bounce says the weekend's risk unwind paused, it does not say it ended — a market still down ~19% in five sessions and ~37% in a month is a sentiment gauge flashing stress into FOMC week. Sharma holds no crypto; the use of this print is as a tone check on the risk appetite Sharma's counterparties bring to Monday, nothing more.</p>
+<p><strong>Item 4D — UPDATE: CENTCOM says Friday's F-16 was downed by "incorrect targeting by another U.S. aircraft"; U.S. aircraft disable the tanker M/T Fogas on Sunday; crude holds — Brent ~$91.95 (+0.3%), WTI $83.39 (+0.3%) in Sunday-evening trade — Sunday, December 6</strong>
+- Source / links: Air &amp; Space Forces Magazine, US Fighter Accidentally Shot Down F-16 Near Iran, Pentagon Says (Dec 6, 2026; CENTCOM statement of Dec 6: preliminary investigation indicates the F-16 crashed "due to incorrect targeting by another U.S. aircraft"; the pilot is in good condition; the incident followed multiple IRGC drone and missile threats; a full investigation is ongoing; Pentagon spokesman Sean Parnell said the department will no longer use the term "friendly fire," substituting "incorrect targeting") — <a href="https://www.airandspaceforces.com/us-fighter-jet-accidentally-shot-down-f-16-iran-pentagon/" target="_blank" rel="noopener">https://www.airandspaceforces.com/us-fighter-jet-accidentally-shot-down-f-16-iran-pentagon/</a> ; CNN, US military says friendly fire likely downed fighter jet near Strait of Hormuz (Dec 6, 2026; CENTCOM post on X with the same preliminary assessment) — <a href="https://www.cnn.com/2026/12/06/politics/fighter-jet-strait-of-hormuz-downed-friendly-fire?cid=external-feeds_iluminar_meta" target="_blank" rel="noopener">https://www.cnn.com/2026/12/06/politics/fighter-jet-strait-of-hormuz-downed-friendly-fire?cid=external-feeds_iluminar_meta</a> ; Aviation Week, Friendly Fire Caused U.S. Air Force F-16 Crash Near Iran: Centcom (Dec 6, 2026; also: on Dec 6 CENTCOM announced U.S. aircraft disabled the Angola-flagged M/T Fogas with precision munitions, stating the ship was attempting to evade American forces) — <a href="https://aviationweek.com/defense/friendly-fire-caused-us-air-force-f-16-crash-near-iran-centcom" target="_blank" rel="noopener">https://aviationweek.com/defense/friendly-fire-caused-us-air-force-f-16-crash-near-iran-centcom</a> ; Wall Street Journal, U.S. Says Friendly Fire Brought Down F-16 Near Strait of Hormuz (Dec 6, 2026; CENTCOM said separately Sunday that a U.S. aircraft fired precision munitions to disable a commercial tanker in the Gulf of Oman after its crew ignored warnings against breaking the blockade of Iranian ports) — <a href="https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94" target="_blank" rel="noopener">https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94</a> ; Reuters, Asia shares edge down, with wary eye on Nvidia (Dec 7, 2026; Brent futures +0.3% to $91.95/bbl, U.S. crude futures +0.3% to $83.39/bbl; crude and refined flows out of the Gulf around 80% of pre-war levels despite the ongoing attacks) — <a href="https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/" target="_blank" rel="noopener">https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/</a> ; Seeking Alpha, Oil holds steady as Middle East attacks offset supply glut concerns (Dec 6, 2026, 6:36 PM ET; Brent hovering near $92 after declining almost 4% over the previous two sessions, WTI near $83) — <a href="https://seekingalpha.com/news/4679810-oil-holds-steady-as-middle-east-attacks-offset-supply-glut-concerns" target="_blank" rel="noopener">https://seekingalpha.com/news/4679810-oil-holds-steady-as-middle-east-attacks-offset-supply-glut-concerns</a>
+- Published: Sunday, December 6, 2026 (inside the window). UPDATE to the December 6 edition's Item 4B, which carried the December 4 F-16 loss as cause-under-investigation (shot down vs mechanical not established).
+- Key figures: <strong>CENTCOM's December 6 statement: its preliminary assessment is that the U.S. Air Force F-16 pilot ejected on December 4 "due to incorrect targeting by another U.S. aircraft" — in plain terms, friendly fire, a term the Pentagon said Sunday it will no longer use. The two jets were defending commercial vessels and U.S. forces from Iranian missiles and drones near the Strait of Hormuz; the pilot, rescued by the Saronic Corsair drone boat, remains in good condition; a full investigation is ongoing. U.S. officials told CNN no ground flashes consistent with Iranian fire were detected, and Iranian officials were overheard expressing surprise — Iran has denied responsibility. Separately on Sunday, CENTCOM announced U.S. aircraft fired precision munitions to disable the Angola-flagged M/T Fogas in the Gulf of Oman, which had departed an Iranian port and repeatedly tried to evade U.S. forces enforcing the blockade. Crude's Sunday-evening verdict was calm: Brent futures +0.3% to $91.95/bbl and U.S. crude +0.3% to $83.39/bbl (Reuters), with Gulf crude and refined flows running at about 80% of pre-war levels. An IRGC claim that five tankers exploded during lightering east of the strait on December 5 circulated again Sunday; it remains a single-source Iranian claim and is quarantined in Could not verify.</strong>
+- Why it matters to Sharma: The update lowers the escalation temperature the December 6 edition flagged: Friday's loss was not an Iranian shootdown, so the specific ladder-rung that could have gapped crude this morning is removed — and the market's Sunday-evening shrug (+0.3% on both benchmarks) confirms it. The standing Hormuz exposure is unchanged (a blockade actively enforced, tankers still being hit near Fujairah and Khor Fakkan, flows at 80%), but it is a managed-risk premium inside an $83 WTI, not a new shock. Fuel costing stays on averages; Item 4E is where the pump actually moved.</p>
+<p><strong>Item 4E — AAA Sunday: regular flat-to-down (U.S. $3.4796; Florida $3.4226); diesel falls again (U.S. $5.4939; Florida $5.3423) — Sunday, December 6</strong>
+- Source / links: AAA Gas Prices, U.S. averages (Dec 7, 2026 page; "yesterday" row = Dec 6: regular $3.4796, diesel $5.4939) — <a href="https://gasprices.aaa.com/?state=US" target="_blank" rel="noopener">https://gasprices.aaa.com/?state=US</a> ; AAA Gas Prices, Florida averages (Dec 7, 2026 page; "yesterday" row = Dec 6: regular $3.4226, diesel $5.3423; current Dec 7: regular $3.4150, diesel $5.3219) — <a href="https://gasprices.aaa.com/?state=FL" target="_blank" rel="noopener">https://gasprices.aaa.com/?state=FL</a>
+- Published: Sunday, December 6, 2026 (inside the window; values are AAA's December 6 averages as printed in the yesterday rows of AAA's December 7 pages — the same derivation used in prior editions, verified on a fresh read of both pages this morning).
+- Key figures: <strong>U.S. regular $3.4796/gal (+0.01¢ from Saturday's $3.4795 — flat); U.S. diesel $5.4939/gal (−2.00¢ from Saturday's $5.5139). Florida regular $3.4226/gal (−1.06¢ from Saturday's $3.4332); Florida diesel $5.3423/gal (−1.49¢ from Saturday's $5.3572) — Florida diesel's lowest print yet in this run of editions, down ~16¢ from last Sunday's $5.4534 area on AAA's week-ago comparison. AAA's December 7 current rows (outside the window, shown only to source the derivation) continue the direction: Florida regular $3.4150, Florida diesel $5.3219.</strong>
+- Why it matters to Sharma: Diesel has now fallen every day for more than two straight weeks of editions, and Sunday kept the streak even with a war headline in the window — because Sunday's headline (Item 4D) de-escalated the one that mattered. The fleet number keeps doing quiet work in Sharma's favour; the level, $5.34 in Florida, is still $1.71 above a year ago on AAA's table, so this remains relief at the margin, not a new cost regime.</p>
+</div><p class="totop"><a href="../../finance/index.html">&larr; Back to the Finance Briefing</a></p></div>
+<footer><div class="fin"><b>Sharma Electric &amp; HVAC</b> · Sharma News, updated daily at 5:00 AM ET. News summaries for the Sharma team. Not legal or financial advice.</div></footer>
+<script>if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) { addEventListener("load", function(){ navigator.serviceWorker.register("../../sw.js?kit=https://sharma-kit.sharma-crew.workers.dev", { scope: "/sharma-news/" }).catch(function(){}); }); }</script>
+</body></html>

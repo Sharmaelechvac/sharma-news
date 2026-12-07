@@ -455,7 +455,12 @@ IMAGES = {
     "The U.S. Capitol at dusk — the Senate on Wednesday, Nov 18 cleared the BAAJA permitting bill's last 60-vote hurdle (final cloture 65–31), leaving only a simple-majority passage vote.",
     "Photo: Heatmap News"),
   "finance": ("2026-11-27-lead.jpg", "Wall Street trading floor",
-    "Saturday, December 5: markets were closed, so Friday's closes stand — while Saturday pricing put the Dec 9 hike at 95.6% for +25 bp (4.4% for +50 bp, hold 0%), Zillow's Saturday 30-year purchase rate rose 2 bp to 7.31%, AAA Florida diesel fell to $5.3572, Bitcoin closed Saturday at $43,078.71 (−5.3%) and South Florida supply eased (Miami-Dade 7.6 months of houses vs 16.3 of condos).",
+    "Sunday, December 6: cash markets were closed and Friday's closes stand — while Sunday pricing kept the Dec 9 hike at 100% (FedWatch cluster 94.6%–96.6% for +25 bp), Trump demanded a 'giant' rate cut, CENTCOM said Friday's F-16 was downed by incorrect targeting by another U.S. aircraft, Bitcoin rebounded to $46,428.74 (+7.78%), AAA Florida diesel fell to $5.3423 and 23/5 trading launched at 9:00 PM ET.",
+    "Photo: Motley Fool"),
+ },
+ "2026-12-07": {
+  "lead": ("2026-11-27-lead.jpg", "Wall Street trading floor",
+    "Sunday, December 6 was a closed-market day with live edges: Friday's closes stand (Dow 50,760.79, S&P 500 7,297.07, 10-year 5.021%) while Sunday kept the Dec 9 hike priced at 100%, CENTCOM attributed Friday's F-16 loss to incorrect targeting by another U.S. aircraft, Bitcoin rebounded +7.78% to $46,428.74, AAA Florida diesel fell to $5.3423 and 23/5 trading launched at 9:00 PM ET.",
     "Photo: Motley Fool"),
  },
  "2026-12-06": {
@@ -600,6 +605,13 @@ def photo_html(entry, prefix, cls=""):
 
 # ---------- at-a-glance + key numbers (from each report's own summary) ----------
 FIN_GLANCE = {
+ "2026-12-07": [
+   "U.S. cash markets were closed Sunday, December 6 — Friday's closes stand (Dow 50,760.79, S&P 500 7,297.07, Nasdaq 24,186.78, VIX 21.67, 10-year 5.021%, MND daily 30-year 7.37%, Freddie Mac 7.21%). Sunday's FedWatch prints cluster at 94.6%–96.6% for +25 bp and the balance for +50 bp at the Dec 8–9 FOMC (hold 0%, cut 0% — a hike at 100% in every print; 12:30 PM ET print 96.6% / 3.4%); futures imply 89 bp of tightening by July (Reuters), Citi expects another +25 bp in January, and short-term futures now price two additional 2027 hikes, down from three. Prime stands at 7.00%, repricing to 7.25% on Wednesday's expected move.",
+   "President Trump posted at 10:15 AM ET Sunday demanding a 'giant' rate cut — 'there is no real inflation, there is deflation,' housing 'dead' because of the Fed — against October PCE at +3.8% y/y (core +3.3%). Pricing did not move. Futures reopened firm (Dow futures +22, +0.04%, shortly after 6 PM ET) then faded: S&P 500 futures −0.2% and Nasdaq futures −0.5% in Reuters' Asia wrap, Dow futures −0.23% at 10:16 PM ET; the 10-year held at 5.016%. At 9:00 PM ET, 23/5 trading began on Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X — 23 hours a day, five days a week; Nvidia traded around $137.50 overnight vs Friday's $138.81 close.",
+   "UPDATE on Friday's F-16: CENTCOM said Sunday its preliminary assessment is 'incorrect targeting by another U.S. aircraft' — friendly fire; the pilot remains in good condition and a full investigation is ongoing. Separately Sunday, U.S. aircraft disabled the Angola-flagged tanker M/T Fogas in the Gulf of Oman for attempting to breach the blockade. Crude shrugged: Brent +0.3% to $91.95, U.S. crude +0.3% to $83.39 in Sunday-evening trade, with Gulf flows at ~80% of pre-war levels. The IRGC's five-tanker claim remains UNVERIFIED.",
+   "Bitcoin reversed Saturday's slide: Sunday's Binance candle closed at $46,428.74 (+$3,350.03, +7.78%; range $42,938.99–$47,314.31) — still −18.85% over five sessions and almost −22% on the week. Zillow Sunday: purchase rates unchanged across the board (30-year 7.31%, 15-year 6.61%, 5/1 ARM 7.13%, VA 6.64%); refinance 30-year eased 7 bp to 7.52%. AAA Sunday: U.S. regular $3.4796 (+0.01¢), U.S. diesel $5.4939 (−2.00¢); Florida regular $3.4226 (−1.06¢), Florida diesel $5.3423 (−1.49¢) — a new low for this run.",
+   "Florida housing UPDATE (PBP, Dec 6): Miami-Dade 7.5 months of houses vs 16.2 of condos, Palm Beach 5.7 vs 9.9, Broward 6.1 vs 14.6, Martin 6.5 vs 7.6, St. Lucie 7.7 vs 10.9; 20,826 of 48,522 listings (42.9%) have cut price. Altos' Dec 7 page is identical again (median list $469,999, inventory 86,905, MAI 30) — no new weekly move. Inputs had no Sunday session: COMEX copper's Friday settle $5.5780/lb, CME lumber last $535.00 and SMU steel $1,405/st stand; Nucor's letter is due today and SMU's Tuesday.",
+   "Today, Monday, December 7: A. O. Smith's 9.5% water-heater increase takes effect (ACHR News); Toll Brothers reports after the close (Zacks consensus $4.88 vs $4.58; guided deliveries 3,450–3,550 at $995,000–$1,005,000 ASP; adjusted home-sales gross margin guided to 26%, −110 bp). Ahead: FOMC decision + dot plot Wed Dec 9 at 2 PM ET — the same day as Nvidia's 10-Q deadline — then CPI, Freddie Mac and Huang's classified House Intelligence session Thu Dec 10; federal funding expires after Fri Dec 11. No construction-trade bankruptcy dated Sunday was found."],
  "2026-12-06": [
    "U.S. markets were closed Saturday, December 5 — Friday's closes stand (Dow 50,760.79, S&P 500 7,297.07, Nasdaq 24,186.78, VIX 21.67, 10-year 5.021%, MND daily 30-year 7.37%, Freddie Mac 7.21%). Saturday priced next week instead: CME FedWatch (Sat, Motley Fool) 95.6% for +25 bp and 4.4% for +50 bp at the Dec 8–9 FOMC (hold 0%), and all 93 Reuters-polled economists expect +25 bp to 4.00%–4.25% (prime 7.00% → 7.25%). Friday's −6,000 payrolls print cut the 2027 path, not December: futures now price two more hikes in 2027, down from three (Reuters); Yardeni puts 50 bp across Dec+Jan at 71%, Nomura sees three straight hikes to 4.50%–4.75%.",
    "Saturday's mortgage print is Zillow's: 30-year purchase 7.31% (+2 bp), 15-year 6.61% (−1 bp), 5/1 ARM 7.13% (−3 bp), VA purchase 6.64%, 30-year refinance 7.59% (−1 bp). Zillow's 2027 outlook (released Dec 3, covered Saturday): existing-home sales −5.4% to ~3.5M — lowest since 2011 — values +1.3%, rates above 7% until at least September, payments peaking in February at +$215/month vs 2026.",
@@ -778,6 +790,10 @@ FIN_GLANCE = {
    "Oil settled slightly higher (Brent $93.14, WTI $86.01); AAA diesel held under $6 at $5.98/gal. Central Florida October closings fell 4.0% YoY with the median at $390,000 (+1.3%)."],
 }
 FIN_NUMBERS = {
+ "2026-12-07": [("U.S. markets (Sun)", "Closed — Fri closes stand"), ("FedWatch +25 bp (Sun)", "94.6%–96.6% · hike 100%"),
+   ("Zillow 30-yr purch. (Sun)", "7.31% unch."), ("Bitcoin close (Sun)", "$46,428.74 +7.78%"),
+   ("AAA FL diesel (Sun)", "$5.3423/gal −1.49¢"), ("Miami-Dade supply (houses)", "7.5 mo · condos 16.2"),
+   ("A. O. Smith +9.5%", "Effective today Mon Dec 7"), ("Toll Brothers (today)", "After close · cons. $4.88")],
  "2026-12-06": [("U.S. markets (Sat)", "Closed — Fri closes stand"), ("FedWatch +25 bp (Sat)", "95.6% · +50 bp 4.4%"),
    ("Zillow 30-yr purch. (Sat)", "7.31% +2 bp"), ("Bitcoin close (Sat)", "$43,078.71 −5.3%"),
    ("AAA FL diesel (Sat)", "$5.3572/gal −2.36¢"), ("Miami-Dade supply (houses)", "7.6 mo · condos 16.3"),
@@ -1041,6 +1057,8 @@ def render_article(md_text, date, prefix):
             '<p class="totop"><a href="#top">Back to top ↑</a></p>')
 
 FIN = {  # date -> (report glob, weekday label, archive one-liner)
+ "2026-12-07": ("sharma-daily-finance-news-2026-12-07-*", "Monday, December 7, 2026",
+   "A closed-market Sunday with live edges: Friday's closes stand (Dow 50,760.79, S&P 500 7,297.07, Nasdaq 24,186.78, VIX 21.67, 10-year 5.021%, MND daily 30-year 7.37%, Freddie Mac 7.21%). Sunday's FedWatch prints cluster at 94.6%–96.6% for +25 bp with the balance for +50 bp at the Dec 8–9 FOMC (hold 0% — a hike at 100% in every print; 12:30 PM ET print 96.6% / 3.4%); futures imply 89 bp of tightening by July (Reuters); Citi expects another +25 bp in January; 2027 futures pricing is two more hikes, down from three. Trump posted at 10:15 AM ET demanding a 'giant' rate cut ('there is no real inflation, there is deflation'; housing 'dead') against October PCE +3.8% y/y — pricing did not move. Futures reopened firm (Dow +22 early) then faded (S&P 500 futures −0.2%, Nasdaq futures −0.5% in Reuters' wrap; 10-year holding at 5.016%). 23/5 trading launched at 9:00 PM ET on Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X; Nvidia traded ~$137.50 overnight vs $138.81. UPDATE: CENTCOM says Friday's F-16 was downed by 'incorrect targeting by another U.S. aircraft' (pilot in good condition; full investigation ongoing), and U.S. aircraft disabled the tanker M/T Fogas Sunday; crude held (Brent $91.95 +0.3%, WTI $83.39 +0.3%; Gulf flows ~80% of pre-war). Bitcoin rebounded: Sunday close $46,428.74 (+7.78%; range $42,938.99–$47,314.31), still −18.85% over five sessions. Zillow Sunday purchase rates unchanged (30-year 7.31%, 15-year 6.61%, VA 6.64%); refinance 30-year −7 bp to 7.52%. AAA Sunday: U.S. regular $3.4796, Florida regular $3.4226, Florida diesel $5.3423 (−1.49¢, new low for this run). Florida UPDATE (PBP Dec 6): Miami-Dade 7.5 months houses / 16.2 condos, Palm Beach 5.7 / 9.9, Broward 6.1 / 14.6; 42.9% of 48,522 listings cut. Altos Dec 7 page identical — no new weekly move. Inputs stand: COMEX copper $5.5780/lb, SMU steel $1,405/st, Nucor $1,345 (letter due today); no new PVC or R-454B print. A. O. Smith +9.5% takes effect today, Mon Dec 7; Toll Brothers reports after today's close (Zacks cons. $4.88 vs $4.58; deliveries guided 3,450–3,550, margin 26% −110 bp). Nvidia's 10-Q deadline is Wed Dec 9, the FOMC day. No construction-trade bankruptcy dated Sunday (Rogue Burgers, a San Diego restaurant, filed Subchapter V)."),
  "2026-12-06": ("sharma-daily-finance-news-2026-12-06-*", "Sunday, December 6, 2026",
    "A closed-market Saturday: Friday's closes stand (Dow 50,760.79, S&P 500 7,297.07, Nasdaq 24,186.78, VIX 21.67, 10-year 5.021%, MND daily 30-year 7.37%, Freddie Mac 7.21%). Saturday priced the FOMC week: FedWatch 95.6% for +25 bp and 4.4% for +50 bp at the Dec 8–9 FOMC (hold 0%); all 93 Reuters-polled economists expect +25 bp to 4.00%–4.25% (prime → 7.25%); Friday's −6,000 payrolls cut the 2027 path (futures: two more 2027 hikes, down from three; Yardeni 71% for 50 bp across Dec+Jan; Nomura three straight hikes to 4.50%–4.75%). Zillow Saturday: 30-year purchase 7.31% (+2 bp), 15-year 6.61%, refinance 7.59%. Zillow's 2027 outlook (Dec 3, late-located): sales −5.4% to ~3.5M, lowest since 2011; values +1.3%; rates above 7% until at least September. Week ahead: Toll Brothers Monday after the close (consensus $4.88 vs $4.58), FOMC decision Wed Dec 9 at 2 PM ET, CPI Thu Dec 10 (consensus 0.0% m/m, +3.7% y/y; core +0.2%, +2.9%), funding expires after Fri Dec 11. Bitcoin closed Saturday at $43,078.71 (−5.3%; low $40,832.87; 5 sessions −26.45%). LATE-LOCATED: a U.S. F-16 went down over the Strait of Hormuz Friday (pilot rescued; cause under investigation) — WTI's Friday $83.15 settle predates the pricing test, which comes Monday. AAA Saturday: U.S. regular $3.4795, Florida regular $3.4332, Florida diesel $5.3572 (−2.36¢, lowest of this run). Florida UPDATE (PBP Dec 5): Miami-Dade 7.6 months houses / 16.3 condos, Palm Beach 5.7 / 9.9, Broward 6.1 / 14.7; 42.9% of 48,509 listings cut; November houses closed at 94.3%–95.4% of original ask. Altos Dec 6 page identical to Saturday's — no new weekly move. Inputs stand: COMEX copper $5.5780/lb, SMU steel $1,405/st, Nucor $1,345; no new PVC or R-454B print. A. O. Smith up to +9.5% dated Mon Dec 7; Carrier +8% Dec 15 (trade-sourced). No construction-trade bankruptcy dated Saturday."),
  "2026-12-05": ("sharma-daily-finance-news-2026-12-05-*", "Saturday, December 5, 2026",
@@ -1159,7 +1177,7 @@ for date, (pat, label, one) in FIN.items():
     (DOCS / "finance" / "archive" / f"{date}.html").write_text(
         shell("../../", f"Finance Briefing — {label}", body, active="finance"), encoding="utf-8")
 
-latest = "2026-12-06"
+latest = "2026-12-07"
 body = (f'<p class="crumb"><span class="kicker">Finance Briefing · Latest Edition</span></p>'
         f'<article>{render_article(fin_report(latest), latest, "../")}</article>')
 (DOCS / "finance" / "index.html").write_text(
@@ -1880,8 +1898,8 @@ body = f"""
 <a class="cont" href="{LEGAL_BASE}/">Read today's legal briefing →</a></div>
 <div class="story"><span class="kicker">Finance Briefing</span>
 <a class="photolink" href="finance/index.html">{photo_html(home_imgs.get("finance"), "")}</a>
-<h2 class="headline"><a href="finance/index.html">{FIN['2026-12-06'][2]}</a></h2>
-<p class="byline">Finance Briefing — Warren Buffett, CFO · Edition of Dec 6, 2026</p>
+<h2 class="headline"><a href="finance/index.html">{FIN['2026-12-07'][2]}</a></h2>
+<p class="byline">Finance Briefing — Warren Buffett, CFO · Edition of Dec 7, 2026</p>
 <a class="cont" href="finance/index.html">Read today's finance briefing →</a></div>
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
