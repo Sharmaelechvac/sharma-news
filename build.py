@@ -1251,8 +1251,18 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "Data centers pay about 4x what homebuilders pay for land on average, and 10x to 20x for powered land with electrical supply secured (Acres.com via Fast Company, Dec 5); AECOM Hunt delivers the first phase of JFK's $4.2B Terminal 6 and TerraFirma raises $290M for robotic construction crews (Construction Dive, Dec 4); Cochise County staff recommend approving SpaceX's $50B, 6 GW Colossus 3 under conditions ahead of a Dec 9 vote. In Florida, David Weekley plans 85 townhomes in Maitland (Orange County) for a summer 2027 start, The Sound Apartments (358 units) opens in West Palm Beach and Feldman closes a $48M Fort Lauderdale refinancing. Product Spotlight (carried from Friday): Samsung SDI SBB 2.0 LFP energy storage (electrical) and Excel Dryer XLERATORsync enhanced version (HVAC)."),
  "2026-12-07": ("sharma-tech-news-2026-12-07-*", "Monday, December 7, 2026",
    "Four federal construction awards total nearly $116M, led by Christman's $89.8M MEP-heavy renovation of the Armed Forces Retirement Home's Sheridan Building (ENR, Dec 6); Jacobs wins design and construction support at Sacramento's EchoWater biosolids facility (Construction Dive, Dec 4); UPDATE: A. O. Smith's 9.5% water heater increase takes effect today. In Florida, WM raises steel on its $88M Tampa Bay recycling facility, and Related Group and IMC Equity propose 339 apartments in North Miami (Florida YIMBY, Dec 6). Product Spotlight (new today): Eaton PowerWave 2 800 A Aluminum busway (electrical) and HTP EliteMAX commercial condensing boiler / water heater (HVAC)."),
+ "2026-12-08": ("sharma-tech-news-2026-12-08-*", "Tuesday, December 8, 2026",
+   "ENR's Building for AI series: data center rack drops climb from 30 A 'legacy' to 60-125 A designs, with NVIDIA's 800-volt DC architecture moving conversion to the perimeter (ENR, Dec 7); TSMC breaks ground on the fifth phase of its $265B Phoenix complex, at more than 40,000 construction jobs (Construction Dive, Dec 7); data centers took $104B of the $123B rise in commercial starts as construction cost inflation runs 7.3%. In Florida, Shore Club Private Collection tops out in Miami Beach (Florida YIMBY, Dec 7). Product Spotlight (new today): Trystar 17.5mm relay series, five series (electrical) and WeatherMaker by Carrier (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-12-08": {
+  "lead": ("tech-2026-12-08-lead.jpg", "Comparison of conventional 415-volt AC and proposed 800-volt DC data center power distribution",
+    "Comparison of conventional 415-volt AC and proposed 800-volt DC data center power distribution — ENR's Building for AI series reports rack drops climbing from 30 A, now called legacy, to 60 A, 100 A and 125 A designs, with NVIDIA's 800-volt DC architecture moving AC-to-DC conversion to the building perimeter from 2027 (ENR, Dec 7).",
+    "Graphic: ENR using ChatGPT Enterprise, based on NVIDIA technical documentation, via ENR"),
+  "inline": ("tech-2026-12-08-inline.jpeg", "Exterior rendering of Shore Club Private Collection in Miami Beach",
+    "Exterior rendering of Shore Club Private Collection at 1901 Collins Avenue in Miami Beach — the 20-story, 49-residence oceanfront tower has topped out, with completion expected in 2028 (Florida YIMBY, Dec 7).",
+    "Rendering: The Boundary via Florida YIMBY"),
+ },
  "2026-12-07": {
   "lead": ("tech-2026-12-07-lead.jpg", "Aerial view of the Armed Forces Retirement Home campus in Washington, D.C.",
     "Aerial view of the Armed Forces Retirement Home campus in Washington, D.C. — The Christman Co. has won an $89.8 million GSA contract to renovate the 387,350-square-foot Sheridan Building, including mechanical, electrical, plumbing and fire protection upgrades, with options that could take the value to $179.8 million (ENR, Dec 6).",
@@ -1433,6 +1443,11 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-12-08": {  # 2.2 WeatherMaker by Carrier runs without a photo: Carrier's release page serves no usable product photo
+  "2.1": ("tech-trystar.png", "Trystar 17.5mm relay, PxE Series for three-phase monitoring and protection",
+    "The Trystar 17.5mm relay portfolio — five new DIN-rail series (TE5 and TE6 timing, PxE 3-phase monitoring and protection, AE-1 alternating and VxE 1-phase voltage monitoring) in one narrow 17.5mm form factor for panel builders and OEMs. Introduced Dec 7, 2026; price not published.",
+    "Photo: Trystar LLC via CCR Magazine"),
+ },
  "2026-12-07": {  # 2.1 Eaton PowerWave 2 runs without a photo: Eaton's listing image is served behind an access denial for direct download
   "2.2": ("tech-elitemax.webp", "HTP EliteMAX commercial condensing boiler / water heater",
     "The HTP EliteMAX — a compact commercial condensing boiler and volume water heater from HTP and Ariston USA, in seven sizes from 400,000 to 2 million Btuh, up to 98% thermal efficiency, with a 10:1 turndown ratio, touchscreen controls, BMS readiness and Wi-Fi remote diagnostics. Introduced Dec 2, 2026; price not published.",
@@ -1906,9 +1921,9 @@ body = f"""
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
 <a class="photolink" href="tech/index.html">{photo_html(tech_lead, "")}</a>
-<h2 class="headline"><a href="tech/index.html">Four federal construction awards total nearly $116 million, led by Christman's $89.8M MEP-heavy renovation</a></h2>
-<p class="spotline">Product Spotlight — Electrical: <b>Eaton PowerWave 2 800 A Aluminum</b> · HVAC: <b>HTP EliteMAX</b></p>
-<p class="byline">Sharma Tech · Edition of Dec 7, 2026</p>
+<h2 class="headline"><a href="tech/index.html">Building data centers for chips that don't yet exist: rack drops climb past 100 A, 800-volt DC enters the design</a></h2>
+<p class="spotline">Product Spotlight — Electrical: <b>Trystar 17.5mm Relay Series</b> · HVAC: <b>WeatherMaker by Carrier</b></p>
+<p class="byline">Sharma Tech · Edition of Dec 8, 2026</p>
 <a class="cont" href="tech/index.html">Read today's tech briefing →</a></div>
 {permit_card}
 <h2 class="sec">Legal — Back Issues</h2><ul class="arch">{legal_arch}</ul>
