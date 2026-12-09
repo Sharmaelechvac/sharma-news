@@ -1273,8 +1273,18 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "Four federal construction awards total nearly $116M, led by Christman's $89.8M MEP-heavy renovation of the Armed Forces Retirement Home's Sheridan Building (ENR, Dec 6); Jacobs wins design and construction support at Sacramento's EchoWater biosolids facility (Construction Dive, Dec 4); UPDATE: A. O. Smith's 9.5% water heater increase takes effect today. In Florida, WM raises steel on its $88M Tampa Bay recycling facility, and Related Group and IMC Equity propose 339 apartments in North Miami (Florida YIMBY, Dec 6). Product Spotlight (new today): Eaton PowerWave 2 800 A Aluminum busway (electrical) and HTP EliteMAX commercial condensing boiler / water heater (HVAC)."),
  "2026-12-08": ("sharma-tech-news-2026-12-08-*", "Tuesday, December 8, 2026",
    "ENR's Building for AI series: data center rack drops climb from 30 A 'legacy' to 60-125 A designs, with NVIDIA's 800-volt DC architecture moving conversion to the perimeter (ENR, Dec 7); TSMC breaks ground on the fifth phase of its $265B Phoenix complex, at more than 40,000 construction jobs (Construction Dive, Dec 7); data centers took $104B of the $123B rise in commercial starts as construction cost inflation runs 7.3%. In Florida, Shore Club Private Collection tops out in Miami Beach (Florida YIMBY, Dec 7). Product Spotlight (new today): Trystar 17.5mm relay series, five series (electrical) and WeatherMaker by Carrier (HVAC)."),
+ "2026-12-09": ("sharma-tech-news-2026-12-09-*", "Wednesday, December 9, 2026",
+   "Hensel Phelps tops out Tampa International's $1.5B Airside D (Construction Dive, Dec 8); the Dodge Momentum Index jumps 6.8% to 273.0 on healthcare, education and government planning; TKO and WWE announce a nearly 100,000 sq. ft. Performance Center in downtown Orlando and a $16.5M OUC Lake Highland Substation permit is recorded in Orlando; Washington State extends the HVAC GFCI exception into 2028 (ACCA, Dec 8). Product Spotlight (new today): Siemens LOGO! 9 programmable logic modules (electrical) and Webstone Carbon Steel Press by NIBCO (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-12-09": {
+  "lead": ("tech-2026-12-09-lead.webp", "The final beam rises at the Airside D topping out ceremony at Tampa International Airport",
+    "The final beam rises at the Airside D topping out ceremony at Tampa International Airport — Hensel Phelps has topped out the $1.5 billion, about 600,000 sq. ft. terminal, the airport's first new airside in two decades and its largest, opening in 2029 (Construction Dive, Dec 8).",
+    "Photo: Tampa International Airport via Construction Dive"),
+  "inline": ("tech-2026-12-09-inline.webp", "Hyatt Regency Orlando, the 1,641-key hotel connected to the Orange County Convention Center",
+    "Hyatt Regency Orlando — the 1,641-key International Drive hotel connected to the Orange County Convention Center is getting a $72 million renovation, including a 75-by-15 ft LED screen at the Terrace Pool and refreshes of all rooms and 144 suites (Construction Dive, Dec 8).",
+    "Photo: JLL via Construction Dive"),
+ },
  "2026-12-08": {
   "lead": ("tech-2026-12-08-lead.jpg", "Comparison of conventional 415-volt AC and proposed 800-volt DC data center power distribution",
     "Comparison of conventional 415-volt AC and proposed 800-volt DC data center power distribution — ENR's Building for AI series reports rack drops climbing from 30 A, now called legacy, to 60 A, 100 A and 125 A designs, with NVIDIA's 800-volt DC architecture moving AC-to-DC conversion to the building perimeter from 2027 (ENR, Dec 7).",
@@ -1463,6 +1473,14 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-12-09": {
+  "2.1": ("tech-logo9.jpg", "Siemens LOGO! 9 logic modules",
+    "The Siemens LOGO! 9 — Siemens' new-generation logic modules with up to 800 function blocks, support for up to 16 expansion modules, a built-in 2.4-inch color touchscreen for on-device diagnostics, and Ethernet, Modbus and MQTT connectivity. RS announced the line Dec 7, 2026; price not published.",
+    "Photo: RS / Siemens via PR Newswire"),
+  "2.2": ("tech-webstone.webp", "Webstone CS press fittings for hydronic applications",
+    "The Webstone Carbon Steel Press fittings — carbon steel press ends for NIBCO's Webstone Pro-Connect and G-Series valves, for hydronic applications on Schedule 10 to Schedule 40 carbon steel pipe from a half inch to two inches, with no dies, threads or tape. Released Dec 8, 2026; price not published.",
+    "Photo: NIBCO Inc. via ACHR News"),
+ },
  "2026-12-08": {  # 2.2 WeatherMaker by Carrier runs without a photo: Carrier's release page serves no usable product photo
   "2.1": ("tech-trystar.png", "Trystar 17.5mm relay, PxE Series for three-phase monitoring and protection",
     "The Trystar 17.5mm relay portfolio — five new DIN-rail series (TE5 and TE6 timing, PxE 3-phase monitoring and protection, AE-1 alternating and VxE 1-phase voltage monitoring) in one narrow 17.5mm form factor for panel builders and OEMs. Introduced Dec 7, 2026; price not published.",
