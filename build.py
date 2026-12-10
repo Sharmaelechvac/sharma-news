@@ -1295,8 +1295,18 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "ENR's Building for AI series: data center rack drops climb from 30 A 'legacy' to 60-125 A designs, with NVIDIA's 800-volt DC architecture moving conversion to the perimeter (ENR, Dec 7); TSMC breaks ground on the fifth phase of its $265B Phoenix complex, at more than 40,000 construction jobs (Construction Dive, Dec 7); data centers took $104B of the $123B rise in commercial starts as construction cost inflation runs 7.3%. In Florida, Shore Club Private Collection tops out in Miami Beach (Florida YIMBY, Dec 7). Product Spotlight (new today): Trystar 17.5mm relay series, five series (electrical) and WeatherMaker by Carrier (HVAC)."),
  "2026-12-09": ("sharma-tech-news-2026-12-09-*", "Wednesday, December 9, 2026",
    "Hensel Phelps tops out Tampa International's $1.5B Airside D (Construction Dive, Dec 8); the Dodge Momentum Index jumps 6.8% to 273.0 on healthcare, education and government planning; TKO and WWE announce a nearly 100,000 sq. ft. Performance Center in downtown Orlando and a $16.5M OUC Lake Highland Substation permit is recorded in Orlando; Washington State extends the HVAC GFCI exception into 2028 (ACCA, Dec 8). Product Spotlight (new today): Siemens LOGO! 9 programmable logic modules (electrical) and Webstone Carbon Steel Press by NIBCO (HVAC)."),
+ "2026-12-10": ("sharma-tech-news-2026-12-10-*", "Thursday, December 10, 2026",
+   "The Fed raises its benchmark rate 25 bp to 4.00%-4.25% and AGC warns input prices are up 13.3% against bid prices up 5.5% (Construction Dive, Dec 9); Nscale ramps down its Monarch data center campus over financing (Reuters, Dec 9); Orlando seeks bids for the $28.7M Corrine Drive redesign, and Florida YIMBY confirms the $1B W Pompano Beach groundbreaking. Product Spotlight (new today): Flexfire LEDs ColorBright RGB Valor LED strip light (electrical) and Trane IntelliPak rooftops with factory-installed Trane Cloud connectivity (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-12-10": {
+  "lead": ("tech-2026-12-10-lead.webp", "The Federal Reserve Building in Washington, D.C.",
+    "The Federal Reserve Building in Washington, D.C. — the Fed on Dec 9 raised its benchmark rate 25 bp to 4.00%-4.25%; AGC told Construction Dive nonresidential input prices rose 13.3% year over year in October against bid prices up only 5.5% (Construction Dive, Dec 9).",
+    "Photo: Win McNamee via Getty Images via Construction Dive"),
+  "inline": ("tech-2026-12-10-inline.jpeg", "Pedestrian view of W Pompano Beach Hotel & Residences from A1A",
+    "Pedestrian view of W Pompano Beach Hotel & Residences from A1A — Related Group and BH Group have broken ground on the $1 billion, 24-story oceanfront development with 77 residences and 296 condo-hotel suites, completion expected in 2029 (Florida YIMBY, Dec 9).",
+    "Photo: Florida YIMBY"),
+ },
  "2026-12-09": {
   "lead": ("tech-2026-12-09-lead.webp", "The final beam rises at the Airside D topping out ceremony at Tampa International Airport",
     "The final beam rises at the Airside D topping out ceremony at Tampa International Airport — Hensel Phelps has topped out the $1.5 billion, about 600,000 sq. ft. terminal, the airport's first new airside in two decades and its largest, opening in 2029 (Construction Dive, Dec 8).",
@@ -1493,6 +1503,14 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-12-10": {
+  "2.1": ("tech-flexfire.jpeg", "Flexfire LEDs ColorBright RGB Valor LED strip light in blue",
+    "The Flexfire LEDs ColorBright RGB Valor — an IP67 diffused RGB LED strip for wet locations and exteriors, with an integrated silicone diffuser, 3-oz PCB and runs up to 16 feet in series. Launched Dec 9, 2026; price not published.",
+    "Photo: Flexfire LEDs via EIN Presswire"),
+  "2.2": ("tech-trane.jpg", "Trane IntelliPak rooftop unit with factory-installed connectivity",
+    "Trane IntelliPak commercial rooftop units now ship with factory-installed Trane Cloud connectivity — dedicated cellular connection independent of facility IT, with an introductory period of Equipment Insights analytics. Announced Dec 9, 2026; price not published.",
+    "Photo: Trane via HVAC Insider"),
+ },
  "2026-12-09": {
   "2.1": ("tech-logo9.jpg", "Siemens LOGO! 9 logic modules",
     "The Siemens LOGO! 9 — Siemens' new-generation logic modules with up to 800 function blocks, support for up to 16 expansion modules, a built-in 2.4-inch color touchscreen for on-device diagnostics, and Ethernet, Modbus and MQTT connectivity. RS announced the line Dec 7, 2026; price not published.",
@@ -1979,9 +1997,9 @@ body = f"""
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
 <a class="photolink" href="tech/index.html">{photo_html(tech_lead, "")}</a>
-<h2 class="headline"><a href="tech/index.html">Building data centers for chips that don't yet exist: rack drops climb past 100 A, 800-volt DC enters the design</a></h2>
-<p class="spotline">Product Spotlight — Electrical: <b>Trystar 17.5mm Relay Series</b> · HVAC: <b>WeatherMaker by Carrier</b></p>
-<p class="byline">Sharma Tech · Edition of Dec 8, 2026</p>
+<h2 class="headline"><a href="tech/index.html">Fed hikes rate again, adding pressure to construction bids: inputs up 13.3%, bid prices up 5.5%</a></h2>
+<p class="spotline">Product Spotlight — Electrical: <b>Flexfire LEDs ColorBright RGB Valor LED Strip Light</b> · HVAC: <b>Trane IntelliPak with Factory-Installed Trane Cloud Connectivity</b></p>
+<p class="byline">Sharma Tech · Edition of Dec 10, 2026</p>
 <a class="cont" href="tech/index.html">Read today's tech briefing →</a></div>
 {permit_card}
 <h2 class="sec">Legal — Back Issues</h2><ul class="arch">{legal_arch}</ul>
