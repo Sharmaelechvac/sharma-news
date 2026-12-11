@@ -455,7 +455,12 @@ IMAGES = {
     "The U.S. Capitol at dusk — the Senate on Wednesday, Nov 18 cleared the BAAJA permitting bill's last 60-vote hurdle (final cloture 65–31), leaving only a simple-majority passage vote.",
     "Photo: Heatmap News"),
   "finance": ("2026-11-27-lead.jpg", "Wall Street trading floor",
-    "Wednesday, December 9: the Fed hiked 25 bp to 4.00%–4.25% (12–0) and the dot plot pointed to two more hikes in 2027 (median end-2027 4.625%) — yet the 10-year Treasury rallied 9 bp to 4.92%, stocks closed flat (S&P 500 7,258.07, +0.01%; VIX 20.73), prime moved to 7.25%, November existing-home sales hit a 16-year low of 3.49M, Nvidia filed its 10-Q after the close with no restatement, builders rebounded 2–4% and AAA Florida diesel fell to $5.2900.",
+    "Thursday, December 10: the Dow plunged 1,586.58 points (−3.13%) to 49,148.59 and the S&P 500 fell 2.91% to 7,046.57 (VIX 26.23) after Nscale paused its West Virginia data centre for Anthropic over financing — while November CPI landed exactly on forecast (−0.1% m/m, +3.7% y/y), the 10-year held at 4.93%, MND's 30-year held at 7.33%, Freddie Mac rose to 7.23%, Nvidia fell 5.46% to $125.57, builders fell 3–4% and AAA Florida diesel fell to $5.2609.",
+    "Photo: Motley Fool"),
+ },
+ "2026-12-11": {
+  "lead": ("2026-11-27-lead.jpg", "Wall Street trading floor",
+    "Thursday, December 10 was the reversal: the Dow plunged 1,586.58 points (\u22123.13%) to 49,148.59, the S&P 500 fell 2.91% to 7,046.57 and the VIX jumped to 26.23 after Nscale paused its West Virginia data centre for Anthropic over financing \u2014 while November CPI landed exactly on forecast (\u22120.1% m/m, +3.7% y/y), the 10-year Treasury held at 4.93%, MND's 30-year mortgage rate held at 7.33%, Freddie Mac rose to 7.23%, Nvidia fell 5.46% to $125.57 and AAA Florida diesel fell to $5.2609.",
     "Photo: Motley Fool"),
  },
  "2026-12-10": {
@@ -1105,6 +1110,8 @@ def render_article(md_text, date, prefix):
             '<p class="totop"><a href="#top">Back to top ↑</a></p>')
 
 FIN = {  # date -> (report glob, weekday label, archive one-liner)
+ "2026-12-11": ("sharma-daily-finance-news-2026-12-11-*", "Friday, December 11, 2026",
+   "Thu Dec 10 was the reversal: Dow plunged 1,586.58 (\u22123.13%) to 49,148.59 \u2014 second-steepest point drop of the year \u2014 S&P 500 7,046.57 (\u22122.91%), Nasdaq 23,334.34 (\u22123.03%), Russell 2000 2,653.03 (\u22122.99%), VIX 26.23 (+26.5%). November CPI landed exactly on forecast: headline \u22120.1% m/m (+3.7% y/y), core +0.2% (+2.9% y/y), shelter +0.4%, gasoline \u22128.6% \u2014 and January FedWatch firmed to 75.8% early to ~80% after CPI; brokerages at two-plus 2027 hikes (Morgan Stanley/Wells Fargo three). Bonds sat it out: par 10-year 4.93% (+1 bp), 2-year 4.78% unch., 30-year 5.30%. MND 30-year flat at 7.33% (FHA 6.92%, VA 6.93%); Freddie Mac weekly +2 bp to 7.23% (15-yr 6.51%). Claims 193,000 (+12,000), continuing 1.661M. The trigger was AI financing: Nscale paused its West Virginia Monarch data centre for Anthropic (up to $45B) for lack of financing (Q1 2027 target); Nebius \u22129.87%, Caterpillar \u22127.77% to $530.20. Nvidia fell 5.46% to $125.57 (year low $124.50) as Huang apologised to House Intelligence, acknowledged chip diversion to China and unveiled an own-for-life model. Builders reversed: DHI $143.15 (\u22123.48%), PHM $123.63 (\u22123.45%), LEN $75.85 (\u22124.25%), TOL $138.51 (\u22122.93%); Wells Fargo cut DHI target to $155, LEN to $76. Copper split: LME officials cash $12,270.00/t (+$75), 3-month $12,291.00/t, contango $21 (8th session), stocks 331,100 t; COMEX front $5.4750/lb (\u22121.86%). Lumber $551.50 (+$1.00); Nucor $1,365/st stands. Oil split: WTI $81.91 (\u22120.12%), Brent $90.18 (+0.54%). AAA Thu: U.S. regular $3.4631, U.S. diesel $5.3750; Florida regular $3.3666, Florida diesel $5.2609 (\u22122.91c, fourth straight new low). Gold: COMEX Dec $3,722.20 (\u22121.43%), Feb $3,745.80 (\u22121.47%). Bitcoin $46,920.25 (\u22126.97%). Altos Florida identical a sixth read ($469,999 / 86,905 / MAI 30). FRALEGE GROUP INC (Poinciana FL) filed Ch. 11 Thu (M.D. Fla. 26-09614). Ahead: funding expires midnight Fri Dec 11 (House CR 344\u201374 through Mar 19; Senate votes Fri; shutdown odds ~8%\u201314%); ICP Dec 14, Carrier Dec 15, Lennar Dec 16 (est.)."),
  "2026-12-10": ("sharma-daily-finance-news-2026-12-10-*", "Thursday, December 10, 2026",
    "Wed Dec 9 was the Fed's day: the FOMC hiked +25 bp to 4.00%–4.25% on a unanimous 12–0 vote (second hike of 2026) and the dot plot shifted sharply hawkish — median end-2027 4.625%, nine of 18 officials at two 2027 hikes, eight at three, one at cuts; 2027 PCE median 2.4% (from 2.3%). Banks moved prime 7.00% → 7.25% effective Thu Dec 10 (BNY, M&T, U.S. Bancorp, Wells Fargo, Northern Trust, Fifth Third); post-statement January-hike pricing rose to ~69%–76% from ~67%. Bonds rallied on hike day: par 10-year 4.92% (−9 bp, first sub-5% of this run), 2-year 4.78% (−5 bp), 30-year 5.31% (−7 bp), 10s–2s +14 bp. Stocks erased a 1.4% post-statement drop to close flat: Dow 50,735.17 (−0.01%), S&P 500 7,258.07 (+0.01%), Nasdaq 24,063.38 (+0.16%), Russell 2000 2,734.86 (+0.68%), VIX 20.73 (−5.04%); COMEX gold settled $3,801.80/oz (+0.12%). The rotation reversed: SOX +3.29% to 9,228.14, Nvidia +2.28% to $132.82, Microsoft −3.98% to $457.89, Tesla −4.30% to $349.02 (fourth straight fall), SpaceX +2.11%. After the close Nvidia filed its delayed 10-Q (4:41 PM ET): revenue $115.8B (+103%), Data Center $107.6B, net income $65.3B, EPS $2.70, gross margin 74.8%, NO restatement; two material weaknesses confirmed; SEC/DOJ/Commerce investigations disclosed, fines 'reasonably possible'; supply commitments $390B; Q4 guide $130B ±3%; Huang salary cut to $1 via 8-K; stock +~1.6% after hours. November existing-home sales fell 6.2% to 3.49M — lowest since July 2010, below 3.65M consensus, −14.7% y/y; median $409,400 (−0.1% y/y, second straight annual decline); inventory 1.50M (5.2 months); South 1.59M (−15.0%), median $355,400. MND 30-year 7.33% (−2 bp, lowest since Nov 30; 15-yr 6.94%, FHA 6.95%, VA 6.97%); Zillow purchase 30-year 7.16% (−5 bp), 15-yr 6.43% (−15 bp), VA 6.72%; MBA weekly (w/e Dec 4): contract rate 7.35% (from 7.28%), points 0.82, total apps −0.8%, purchase apps −4%, MBA jumbo 7.24%. Builders reversed Tuesday in full: DHI $148.31 (+2.3%), PHM $128.05 (+4.0%), LEN $79.22 (+3.8%), TOL $142.69 (+4.4%). Copper rose: LME officials cash $12,195.00/t (+$99.50), three-month $12,265.00/t (+$105.00), contango $70.00 (7th session), stocks 336,500 t (−2,425 t); COMEX front month settled $5.5785/lb (+7.60¢, +1.38%), HG=F close the same. CME lumber front month closed $550.50 (+$4.50); Nucor's $1,365/st stands (next letter Mon Dec 14). Oil fell on a fifth straight build: EIA crude +2.4M bbl to 424.6M (vs ~+1.3M expected), gasoline +4.4M, distillate +5.9M, SPR 267.1M; WTI settled $82.01 (−0.34%), Brent $89.70 (−1.16%, lowest in over two weeks). AAA Wednesday: U.S. regular $3.4609 (+0.13¢), U.S. diesel $5.4111 (−3.02¢); Florida regular $3.3811 (−1.55¢), Florida diesel $5.2900 (−2.03¢, third straight new low for this run). Bitcoin Wednesday close $50,433.05 (+6.56%). Altos Florida identical a fifth read (median list $469,999, inventory 86,905, MAI 30, 42% cut). SJ Woodwork & Cabinetry LLC (Groveland FL) filed Ch. 11 Sub V Wed (M.D. Fla. 26-09607); EMRO Homes Construction (Plano TX) also filed. LME 3-month close, WTI digest print, gold spot-style prints and Anthropic's Wed close quarantined in Could not verify. Ahead: CPI + Freddie Mac today Thu Dec 10, Huang House Intelligence testimony today; funding expires after Fri Dec 11; ICP +7.5% Dec 14, Carrier +8% Dec 15."),
  "2026-12-09": ("sharma-daily-finance-news-2026-12-09-*", "Wednesday, December 9, 2026",
@@ -1225,6 +1232,8 @@ LEGAL = {  # date -> (weekday label, biggest-story one-liner for hub cards/lists
    "Biggest story: the Ninth Circuit rules Tue Dec 8 that DHS had no power to cancel the Venezuelan TPS extension \u2014 the termination falls with it and the stay lapses Dec 15; plus the RNC v. Mi Familia Vota citizenship argument, the $2.5B Megaspeed/Nvidia indictment, DOJ's Washington suit and Nashville contracting finding, the $11M Thatcher plea with a DeLand count, the DOL 401(k) safe-harbour rule, and the SEC's cross-border sweep."),
  "2026-12-10": ("Thursday, December 10, 2026",
    "Biggest story: the Supreme Court rules 9\u20130 Wed Dec 9 in Salazar v. Paramount that any subscriber to any service from a video provider is a VPPA \u2018consumer\u2019 \u2014 plus the DHS v. D.V.D. deportation argument, Operation Fugazi (35 arrests in Osceola), the $249M Miss America verdict, SBA's first race-neutral 8(a) approval, and IRS Notice 2026-72 on employer meals."),
+ "2026-12-11": ("Friday, December 11, 2026",
+   "Biggest story: the Supreme Court denies a stay Thu Dec 10 and Florida executes Willie Seth Crain Jr., 80, at 6:12 PM \u2014 the record 22nd Florida execution of 2026; plus the National Compact to Defeat Violent Crime executive order, two Florida Supreme Court orders (bar accreditation; 24 new judgeships citing AI), the DOL prevailing-wage final rule, and the federal hemp limits taking effect Dec 11."),
 }
 
 def fin_report(date):
@@ -1317,8 +1326,18 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "Hensel Phelps tops out Tampa International's $1.5B Airside D (Construction Dive, Dec 8); the Dodge Momentum Index jumps 6.8% to 273.0 on healthcare, education and government planning; TKO and WWE announce a nearly 100,000 sq. ft. Performance Center in downtown Orlando and a $16.5M OUC Lake Highland Substation permit is recorded in Orlando; Washington State extends the HVAC GFCI exception into 2028 (ACCA, Dec 8). Product Spotlight (new today): Siemens LOGO! 9 programmable logic modules (electrical) and Webstone Carbon Steel Press by NIBCO (HVAC)."),
  "2026-12-10": ("sharma-tech-news-2026-12-10-*", "Thursday, December 10, 2026",
    "The Fed raises its benchmark rate 25 bp to 4.00%-4.25% and AGC warns input prices are up 13.3% against bid prices up 5.5% (Construction Dive, Dec 9); Nscale ramps down its Monarch data center campus over financing (Reuters, Dec 9); Orlando seeks bids for the $28.7M Corrine Drive redesign, and Florida YIMBY confirms the $1B W Pompano Beach groundbreaking. Product Spotlight (new today): Flexfire LEDs ColorBright RGB Valor LED strip light (electrical) and Trane IntelliPak rooftops with factory-installed Trane Cloud connectivity (HVAC)."),
+ "2026-12-11": ("sharma-tech-news-2026-12-11-*", "Friday, December 11, 2026",
+   "An electrical flash fire in a basement meter room injures workers at the former Pfizer HQ conversion in Manhattan (ENR, Dec 10); construction input prices climb 11.9% year over year, the fastest pace in four years, with wire and cable up 23.0% and switchgear up 12.4% (Cushman & Wakefield, Dec 10); data center builders shift from projects to production (ENR, Dec 10). In Florida, Winter Park approves a synagogue, daycare and five townhomes, and two 31-story towers are proposed in St. Petersburg. Product Spotlight (new today): Enphase Energy IQ Solid-State Transformer (electrical) and Rheem Torin commercial heat pump water heater (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-12-11": {
+  "lead": ("tech-2026-12-11-lead.webp", "FDNY ladder truck and emergency vehicles line East 42nd Street during the response to the fire at the former Pfizer headquarters",
+    "FDNY responds to the Dec. 10 electrical flash fire in the basement meter room at the former Pfizer headquarters in Midtown Manhattan — two workers were hospitalized with smoke inhalation at the office-to-residential conversion where two load-bearing columns buckled in July (ENR, Dec 10).",
+    "Photo courtesy FDNY/X via ENR"),
+  "inline": ("tech-2026-12-11-inline.jpeg", "The concrete diagrid under construction at 1401 Brickell by Santander in Miami",
+    "The concrete diagrid under construction at 1401 Brickell by Santander — vertical construction is advancing on the 50-story, approximately 765-foot office tower, with Coastal Construction as general contractor and delivery targeted in 2029 (Florida YIMBY, Dec 10).",
+    "Photo: Luis Ramirez via Florida YIMBY"),
+ },
  "2026-12-10": {
   "lead": ("tech-2026-12-10-lead.webp", "The Federal Reserve Building in Washington, D.C.",
     "The Federal Reserve Building in Washington, D.C. — the Fed on Dec 9 raised its benchmark rate 25 bp to 4.00%-4.25%; AGC told Construction Dive nonresidential input prices rose 13.3% year over year in October against bid prices up only 5.5% (Construction Dive, Dec 9).",
@@ -1523,6 +1542,11 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-12-11": {  # 2.1 Enphase IQ SST runs without a photo: the GlobeNewswire release carries no product photo (logo only)
+  "2.2": ("tech-torin.jpg", "Rheem Torin commercial heat pump water heater",
+    "The Rheem Torin — a monoblock commercial central heat pump water heater on R-454B in 68K and 120K BTU sizes (about 5.7 and 10 tons), requiring 480V three-phase power, cascadable up to 16 units for nearly 2 million BTU. Launched Dec 10, 2026; price not published.",
+    "Photo: Rheem via CleanTechnica / AWHI"),
+ },
  "2026-12-10": {
   "2.1": ("tech-flexfire.jpeg", "Flexfire LEDs ColorBright RGB Valor LED strip light in blue",
     "The Flexfire LEDs ColorBright RGB Valor — an IP67 diffused RGB LED strip for wet locations and exteriors, with an integrated silicone diffuser, 3-oz PCB and runs up to 16 feet in series. Launched Dec 9, 2026; price not published.",
@@ -2006,7 +2030,7 @@ body = f"""
 <div class="front">
 <div class="story nyt-lead"><span class="kicker">Legal Briefing</span>
 <a class="photolink" href="{LEGAL_BASE}/">{photo_html(home_imgs.get("legal"), "")}</a>
-<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-10'][1]}</a></h2>
+<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-11'][1]}</a></h2>
 <p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 8, 2026</p>
 <a class="cont" href="{LEGAL_BASE}/">Read today's legal briefing →</a></div>
 <div class="story"><span class="kicker">Finance Briefing</span>
@@ -2017,9 +2041,9 @@ body = f"""
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
 <a class="photolink" href="tech/index.html">{photo_html(tech_lead, "")}</a>
-<h2 class="headline"><a href="tech/index.html">Fed hikes rate again, adding pressure to construction bids: inputs up 13.3%, bid prices up 5.5%</a></h2>
-<p class="spotline">Product Spotlight — Electrical: <b>Flexfire LEDs ColorBright RGB Valor LED Strip Light</b> · HVAC: <b>Trane IntelliPak with Factory-Installed Trane Cloud Connectivity</b></p>
-<p class="byline">Sharma Tech · Edition of Dec 10, 2026</p>
+<h2 class="headline"><a href="tech/index.html">Electrical flash fire injures workers at a NYC tower conversion, and construction input costs climb at their fastest pace in four years</a></h2>
+<p class="spotline">Product Spotlight — Electrical: <b>Enphase Energy IQ Solid-State Transformer (IQ SST)</b> · HVAC: <b>Rheem Torin Commercial Heat Pump Water Heater</b></p>
+<p class="byline">Sharma Tech · Edition of Dec 11, 2026</p>
 <a class="cont" href="tech/index.html">Read today's tech briefing →</a></div>
 {permit_card}
 <h2 class="sec">Legal — Back Issues</h2><ul class="arch">{legal_arch}</ul>
