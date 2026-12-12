@@ -1249,6 +1249,8 @@ LEGAL = {  # date -> (weekday label, biggest-story one-liner for hub cards/lists
    "Biggest story: the Supreme Court rules 9\u20130 Wed Dec 9 in Salazar v. Paramount that any subscriber to any service from a video provider is a VPPA \u2018consumer\u2019 \u2014 plus the DHS v. D.V.D. deportation argument, Operation Fugazi (35 arrests in Osceola), the $249M Miss America verdict, SBA's first race-neutral 8(a) approval, and IRS Notice 2026-72 on employer meals."),
  "2026-12-11": ("Friday, December 11, 2026",
    "Biggest story: the Supreme Court denies a stay Thu Dec 10 and Florida executes Willie Seth Crain Jr., 80, at 6:12 PM \u2014 the record 22nd Florida execution of 2026; plus the National Compact to Defeat Violent Crime executive order, two Florida Supreme Court orders (bar accreditation; 24 new judgeships citing AI), the DOL prevailing-wage final rule, and the federal hemp limits taking effect Dec 11."),
+ "2026-12-12": ("Saturday, December 12, 2026",
+   "Biggest story: Justice Kagan issues an administrative stay Fri Dec 11 in Mullin v. National TPS Alliance, No. 26A841, pausing the ruling that would have restored Venezuelan TPS on Dec 15 \u2014 nothing changes Dec 15, response due noon ET Fri Dec 18; plus the HUD mixed-status rule blocked, NSPM-19, the Eleventh Circuit's Pons-Puig EB-1A ruling, Florida's juvenile speedy-trial amendments, the DOL prevailing-wage rule published at 91 FR 82032, and the IRS Voluntary Disclosure Program revamp."),
 }
 
 def fin_report(date):
@@ -2060,8 +2062,8 @@ body = f"""
 <div class="front">
 <div class="story nyt-lead"><span class="kicker">Legal Briefing</span>
 <a class="photolink" href="{LEGAL_BASE}/">{photo_html(home_imgs.get("legal"), "")}</a>
-<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-11'][1]}</a></h2>
-<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 8, 2026</p>
+<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-12'][1]}</a></h2>
+<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 12, 2026</p>
 <a class="cont" href="{LEGAL_BASE}/">Read today's legal briefing →</a></div>
 <div class="story"><span class="kicker">Finance Briefing</span>
 <a class="photolink" href="finance/index.html">{photo_html(home_imgs.get("finance"), "")}</a>
