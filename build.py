@@ -1328,8 +1328,18 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "The Fed raises its benchmark rate 25 bp to 4.00%-4.25% and AGC warns input prices are up 13.3% against bid prices up 5.5% (Construction Dive, Dec 9); Nscale ramps down its Monarch data center campus over financing (Reuters, Dec 9); Orlando seeks bids for the $28.7M Corrine Drive redesign, and Florida YIMBY confirms the $1B W Pompano Beach groundbreaking. Product Spotlight (new today): Flexfire LEDs ColorBright RGB Valor LED strip light (electrical) and Trane IntelliPak rooftops with factory-installed Trane Cloud connectivity (HVAC)."),
  "2026-12-11": ("sharma-tech-news-2026-12-11-*", "Friday, December 11, 2026",
    "An electrical flash fire in a basement meter room injures workers at the former Pfizer HQ conversion in Manhattan (ENR, Dec 10); construction input prices climb 11.9% year over year, the fastest pace in four years, with wire and cable up 23.0% and switchgear up 12.4% (Cushman & Wakefield, Dec 10); data center builders shift from projects to production (ENR, Dec 10). In Florida, Winter Park approves a synagogue, daycare and five townhomes, and two 31-story towers are proposed in St. Petersburg. Product Spotlight (new today): Enphase Energy IQ Solid-State Transformer (electrical) and Rheem Torin commercial heat pump water heater (HVAC)."),
+ "2026-12-12": ("sharma-tech-news-2026-12-12-*", "Saturday, December 12, 2026",
+   "Miami-Dade approves a $790.9M OHLA design-build contract to rebuild 7,168 linear ft of PortMiami bulkhead (ENR, Dec 11); Nscale pauses its $69B Monarch data center campus in West Virginia over unclosed financing despite a $44.6B Anthropic deal (Construction Dive, Dec 11); plaintiffs push back in the HVAC price-fixing case (ACHR News, Dec 11). In Florida, construction begins on Fort Lauderdale's $220M Water District (update) and Maison d'Or breaks ground in West Palm Beach. Product Spotlight (carried from Friday): Enphase Energy IQ Solid-State Transformer (electrical) and Rheem Torin commercial heat pump water heater (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-12-12": {
+  "lead": ("tech-2026-12-12-lead.webp", "PortMiami berths",
+    "PortMiami — Miami-Dade commissioners have unanimously approved a $790.9 million design-build agreement with OHLA USA to rebuild 7,168 linear ft of 50-year-old bulkhead at Berths 1–6, with a $739.5 million guaranteed maximum price and marine work starting March 2027 (ENR, Dec 11).",
+    "Photo courtesy PortMiami via ENR"),
+  "inline": ("tech-2026-12-12-inline.jpg", "Maison d'Or, east face, at 3773 South Flagler Drive in West Palm Beach",
+    "Maison d'Or, east face — Kolter Urban and Perko Development Partners have broken ground on the 19-story, 39-residence tower at 3773 South Flagler Drive, West Palm Beach, with residences from about 3,000 to more than 10,000 sq. ft. and prices starting at $5.7 million (Florida YIMBY, Dec 11).",
+    "Rendering: Kolter Urban via Florida YIMBY"),
+ },
  "2026-12-11": {
   "lead": ("tech-2026-12-11-lead.webp", "FDNY ladder truck and emergency vehicles line East 42nd Street during the response to the fire at the former Pfizer headquarters",
     "FDNY responds to the Dec. 10 electrical flash fire in the basement meter room at the former Pfizer headquarters in Midtown Manhattan — two workers were hospitalized with smoke inhalation at the office-to-residential conversion where two load-bearing columns buckled in July (ENR, Dec 10).",
@@ -1542,6 +1552,11 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-12-12": {  # weekend edition: Friday's pair carried forward unchanged; 2.1 Enphase IQ SST runs without a photo (logo only in its release)
+  "2.2": ("tech-torin.jpg", "Rheem Torin commercial heat pump water heater",
+    "The Rheem Torin — a monoblock commercial central heat pump water heater on R-454B in 68K and 120K BTU sizes (about 5.7 and 10 tons), requiring 480V three-phase power, cascadable up to 16 units for nearly 2 million BTU. Launched Dec 10, 2026; price not published.",
+    "Photo: Rheem via CleanTechnica / AWHI"),
+ },
  "2026-12-11": {  # 2.1 Enphase IQ SST runs without a photo: the GlobeNewswire release carries no product photo (logo only)
   "2.2": ("tech-torin.jpg", "Rheem Torin commercial heat pump water heater",
     "The Rheem Torin — a monoblock commercial central heat pump water heater on R-454B in 68K and 120K BTU sizes (about 5.7 and 10 tons), requiring 480V three-phase power, cascadable up to 16 units for nearly 2 million BTU. Launched Dec 10, 2026; price not published.",
@@ -2041,9 +2056,9 @@ body = f"""
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
 <a class="photolink" href="tech/index.html">{photo_html(tech_lead, "")}</a>
-<h2 class="headline"><a href="tech/index.html">Electrical flash fire injures workers at a NYC tower conversion, and construction input costs climb at their fastest pace in four years</a></h2>
+<h2 class="headline"><a href="tech/index.html">Miami-Dade approves a $790.9M PortMiami bulkhead rebuild, and a $69B data center campus pauses over financing</a></h2>
 <p class="spotline">Product Spotlight — Electrical: <b>Enphase Energy IQ Solid-State Transformer (IQ SST)</b> · HVAC: <b>Rheem Torin Commercial Heat Pump Water Heater</b></p>
-<p class="byline">Sharma Tech · Edition of Dec 11, 2026</p>
+<p class="byline">Sharma Tech · Edition of Dec 12, 2026</p>
 <a class="cont" href="tech/index.html">Read today's tech briefing →</a></div>
 {permit_card}
 <h2 class="sec">Legal — Back Issues</h2><ul class="arch">{legal_arch}</ul>
