@@ -1123,6 +1123,8 @@ def render_article(md_text, date, prefix):
             '<p class="totop"><a href="#top">Back to top ↑</a></p>')
 
 FIN = {  # date -> (report glob, weekday label, archive one-liner)
+ "2026-12-13": ("sharma-daily-finance-news-2026-12-13-*", "Sunday, December 13, 2026",
+   "Saturday Dec 12 was a closed-market day \u2014 Friday's closes stand: S&P 500 7,066.17 (+0.28%), Nasdaq 23,587.96 (+1.09%), Dow 48,993.88 (\u22120.31%), Russell 2000 2,646.16, VIX 23.25; par 10-year 4.88%, 2-year 4.74%; MND 30-year 7.25% stands (Zillow Saturday snapshot 7.04%, a different survey). The hard event: Trump signed the stopgap Saturday morning \u2014 H.R. 1520 is law, funding through Mar 19, 2027 (Senate 82\u201314). AAA Saturday: U.S. regular $3.4339, Florida regular $3.3292, Florida diesel $5.2116 (\u22122.53c, sixth straight new low). Bitcoin Saturday (Binance) $47,625.38 (+1.41%). Sucden Saturday commentary: copper slipped below $12,000/t toward $11,935/t \u2014 Friday officials stand (LME cash $12,007.00/t, COMEX $5.3890/lb). Madison lumber index $456 (+2% w/w); CME lumber week +2.7% to $553.50; Nucor $1,365/st stands. Altos Florida unchanged: $470,000 / 86,633 / MAI 30 / 43% cut. Sarasota week Dec 6\u201312: 341 new listings, 180 closed, median $427,182 at 91.6% of ask, 55.6% cash. Ahead: G20 Doral Dec 14\u201315 (Trump\u2013Xi; truce expires Jan 10), ICP Dec 14, Carrier Dec 15, PPI Tue, retail Wed, Lennar Dec 16 after close (cons. EPS $1.44), ECB/BoE/BoJ Dec 17\u201318. No new U.S. construction filing dated Saturday; Anderson Restoration (M.D. Fla. 3:26-bk-05734, petition Dec 11) surfaced in indexes Saturday."),
  "2026-12-12": ("sharma-daily-finance-news-2026-12-12-*", "Saturday, December 12, 2026",
    "Fri Dec 11 was the partial bounce: Nasdaq +1.09% to 23,587.96, S&P 500 +0.28% to 7,066.17, Dow \u22120.31% to 48,993.88, Russell 2000 \u22120.26% to 2,646.16, VIX 23.25 \u221211.36% \u2014 week still down: S&P \u22123.16%, Dow \u22123.48%. Oil plunged ~6%: WTI $77.20 (\u22125.75%), Brent $84.77 (\u22126.00%), lowest since August, after the House War Powers vote (213\u2013208) and Israel's 58\u201350 vote installing Eisenkot. Bonds rallied: par 10-year 4.88% (\u22125 bp), 2-year 4.74%, 30-year 5.26%. MND 30-year fell 8 bp to 7.25% \u2014 lowest since Nov 9 (FHA 6.86%, VA 6.87%); Freddie Mac stands at 7.23%. Fed stayed hawkish: Goolsbee said inflation is 'getting worse' in services, Waller called the dots 'a very hawkish signal'; FedWatch January ~73.5%; UBS pencils in January + March. Copper fell both exchanges: LME cash $12,007.00/t (\u2212$263), 3-month $12,055.50/t, contango $48.50 (9th session), stocks 332,850 t; COMEX front $5.3890/lb (\u22121.57%, week \u22123.39%). Lumber $553.50 (+$2.00); Nucor $1,365/st stands. AAA Fri: U.S. regular $3.4514, U.S. diesel $5.3377; Florida regular $3.3479, Florida diesel $5.2369 (\u22122.40c, fifth straight new low). Gold $3,753.40 (+0.20%). Bitcoin $46,962.88 (+0.09%). Builders stabilised: DHI $143.82 (+0.41%), PHM $124.04 (+0.28%), LEN $75.99 (+0.20%). Altos Florida finally moved: median list $470,000, inventory 86,633, MAI 30, 43% cut. Senate passed the stopgap 82\u201314 \u2014 funding through Mar 19, 2027, no shutdown. Saturday Dec 12: markets closed, Friday closes stand."),
  "2026-12-11": ("sharma-daily-finance-news-2026-12-11-*", "Friday, December 11, 2026",
@@ -1265,7 +1267,7 @@ for date, (pat, label, one) in FIN.items():
     (DOCS / "finance" / "archive" / f"{date}.html").write_text(
         shell("../../", f"Finance Briefing — {label}", body, active="finance"), encoding="utf-8")
 
-latest = "2026-12-12"
+latest = "2026-12-13"
 body = (f'<p class="crumb"><span class="kicker">Finance Briefing · Latest Edition</span></p>'
         f'<article>{render_article(fin_report(latest), latest, "../")}</article>')
 (DOCS / "finance" / "index.html").write_text(
@@ -2067,8 +2069,8 @@ body = f"""
 <a class="cont" href="{LEGAL_BASE}/">Read today's legal briefing →</a></div>
 <div class="story"><span class="kicker">Finance Briefing</span>
 <a class="photolink" href="finance/index.html">{photo_html(home_imgs.get("finance"), "")}</a>
-<h2 class="headline"><a href="finance/index.html">{FIN['2026-12-12'][2]}</a></h2>
-<p class="byline">Finance Briefing — Warren Buffett, CFO · Edition of Dec 11, 2026</p>
+<h2 class="headline"><a href="finance/index.html">{FIN['2026-12-13'][2]}</a></h2>
+<p class="byline">Finance Briefing — Warren Buffett, CFO · Edition of Dec 13, 2026</p>
 <a class="cont" href="finance/index.html">Read today's finance briefing →</a></div>
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
