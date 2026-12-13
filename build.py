@@ -1351,8 +1351,18 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "An electrical flash fire in a basement meter room injures workers at the former Pfizer HQ conversion in Manhattan (ENR, Dec 10); construction input prices climb 11.9% year over year, the fastest pace in four years, with wire and cable up 23.0% and switchgear up 12.4% (Cushman & Wakefield, Dec 10); data center builders shift from projects to production (ENR, Dec 10). In Florida, Winter Park approves a synagogue, daycare and five townhomes, and two 31-story towers are proposed in St. Petersburg. Product Spotlight (new today): Enphase Energy IQ Solid-State Transformer (electrical) and Rheem Torin commercial heat pump water heater (HVAC)."),
  "2026-12-12": ("sharma-tech-news-2026-12-12-*", "Saturday, December 12, 2026",
    "Miami-Dade approves a $790.9M OHLA design-build contract to rebuild 7,168 linear ft of PortMiami bulkhead (ENR, Dec 11); Nscale pauses its $69B Monarch data center campus in West Virginia over unclosed financing despite a $44.6B Anthropic deal (Construction Dive, Dec 11); plaintiffs push back in the HVAC price-fixing case (ACHR News, Dec 11). In Florida, construction begins on Fort Lauderdale's $220M Water District (update) and Maison d'Or breaks ground in West Palm Beach. Product Spotlight (carried from Friday): Enphase Energy IQ Solid-State Transformer (electrical) and Rheem Torin commercial heat pump water heater (HVAC)."),
+ "2026-12-13": ("sharma-tech-news-2026-12-13-*", "Sunday, December 13, 2026",
+   "Trump signs the stopgap funding bill (H.R. 1520) with full-year military construction money of $28.6B, up 45% for 290+ projects (AP, Dec 12); ACHR News weighs booming behind-the-meter gas for data centers against building gas restrictions now before the Supreme Court, and retells the refrigerant transition ahead of the 2029 allowance cliff (ACHR News, Dec 12). In Florida, the Epic Universe Dark Universe coaster prepares to go vertical in Orlando and Orlando moves the Corrine Drive bid opening to Dec 16; UF's $1.45B stadium renovation is approved (update). Product Spotlight (carried from Friday): Enphase Energy IQ Solid-State Transformer (electrical) and Rheem Torin commercial heat pump water heater (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-12-13": {
+  "lead": ("tech-2026-12-13-lead.jpg", "The U.S. Senate floor during the vote on H.R. 1520, showing the 82-14 tally",
+    "The U.S. Senate votes 82-14 on H.R. 1520, the continuing appropriations act — President Trump signed the stopgap on Dec 12, with full-year military construction funding of $28.6 billion, up 45%, for more than 290 projects (AP via WVLT, Dec 12).",
+    "Photo: U.S. Senate via The TW Star"),
+  "inline": ("tech-2026-12-13-inline.jpg", "Aerial view of the Dark Universe indoor roller coaster construction site at Universal Epic Universe, Orlando",
+    "Aerial view of the Dark Universe coaster site at Universal Epic Universe in Orlando — a mobile crane is staged to assemble the first of two tower cranes, and banks of electrical conduit are installed in the excavation behind Monsters Unchained (WDW News Today, Dec 12).",
+    "Photo: bioreconstruct via WDW News Today"),
+ },
  "2026-12-12": {
   "lead": ("tech-2026-12-12-lead.webp", "PortMiami berths",
     "PortMiami — Miami-Dade commissioners have unanimously approved a $790.9 million design-build agreement with OHLA USA to rebuild 7,168 linear ft of 50-year-old bulkhead at Berths 1–6, with a $739.5 million guaranteed maximum price and marine work starting March 2027 (ENR, Dec 11).",
@@ -1573,6 +1583,11 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-12-13": {  # weekend edition: Friday's pair carried forward unchanged; 2.1 Enphase IQ SST runs without a photo (logo only in its release)
+  "2.2": ("tech-torin.jpg", "Rheem Torin commercial heat pump water heater",
+    "The Rheem Torin — a monoblock commercial central heat pump water heater on R-454B in 68K and 120K BTU sizes (about 5.7 and 10 tons), requiring 480V three-phase power, cascadable up to 16 units for nearly 2 million BTU. Launched Dec 10, 2026; price not published.",
+    "Photo: Rheem via CleanTechnica / AWHI"),
+ },
  "2026-12-12": {  # weekend edition: Friday's pair carried forward unchanged; 2.1 Enphase IQ SST runs without a photo (logo only in its release)
   "2.2": ("tech-torin.jpg", "Rheem Torin commercial heat pump water heater",
     "The Rheem Torin — a monoblock commercial central heat pump water heater on R-454B in 68K and 120K BTU sizes (about 5.7 and 10 tons), requiring 480V three-phase power, cascadable up to 16 units for nearly 2 million BTU. Launched Dec 10, 2026; price not published.",
@@ -2077,9 +2092,9 @@ body = f"""
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
 <a class="photolink" href="tech/index.html">{photo_html(tech_lead, "")}</a>
-<h2 class="headline"><a href="tech/index.html">Miami-Dade approves a $790.9M PortMiami bulkhead rebuild, and a $69B data center campus pauses over financing</a></h2>
+<h2 class="headline"><a href="tech/index.html">Trump signs the stopgap with $28.6B for military construction, and an Epic Universe coaster goes vertical in Orlando</a></h2>
 <p class="spotline">Product Spotlight — Electrical: <b>Enphase Energy IQ Solid-State Transformer (IQ SST)</b> · HVAC: <b>Rheem Torin Commercial Heat Pump Water Heater</b></p>
-<p class="byline">Sharma Tech · Edition of Dec 12, 2026</p>
+<p class="byline">Sharma Tech · Edition of Dec 13, 2026</p>
 <a class="cont" href="tech/index.html">Read today's tech briefing →</a></div>
 {permit_card}
 <h2 class="sec">Legal — Back Issues</h2><ul class="arch">{legal_arch}</ul>
