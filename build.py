@@ -455,7 +455,12 @@ IMAGES = {
     "The U.S. Capitol at dusk — the Senate on Wednesday, Nov 18 cleared the BAAJA permitting bill's last 60-vote hurdle (final cloture 65–31), leaving only a simple-majority passage vote.",
     "Photo: Heatmap News"),
   "finance": ("2026-11-27-lead.jpg", "Wall Street trading floor",
-    "Friday, December 11: a partial bounce (Nasdaq +1.09% to 23,587.96, S&P 500 +0.28% to 7,066.17, Dow \u22120.31% to 48,993.88, VIX 23.25) as chips rebounded and oil plunged ~6% (WTI $77.20, Brent $84.77) on Middle East de-escalation \u2014 the 10-year fell to 4.88%, MND's 30-year fell 8 bp to 7.25%, copper fell on both exchanges (LME cash $12,007/t, COMEX $5.3890/lb), the Fed stayed hawkish (FedWatch January ~73.5%), the Senate averted a shutdown 82\u201314 and AAA Florida diesel fell to $5.2369.",
+    "Sunday, December 13: a closed-market day \u2014 Friday's closes stand (S&P 500 7,066.17, Nasdaq 23,587.96, Dow 48,993.88, 10-year 4.88%, MND 30-year 7.25%) \u2014 while Xi arrived in Miami for the G20 at Doral (Dec 14\u201315), Trump declined to confirm a trade-truce extension (expires Jan 10, 2027), futures reopened +0.3% to +0.5%, CME FedWatch firmed to 82.7% for a January hike, AAA Florida diesel fell a seventh straight day to $5.1840, Bitcoin was flat at $47,601.21 and ICP's increase (up to +7.5%) takes effect today, Mon Dec 14.",
+    "Photo: Motley Fool"),
+ },
+ "2026-12-14": {
+  "lead": ("2026-11-27-lead.jpg", "Wall Street trading floor",
+    "Sunday, December 13 was a closed-market day: Friday's closes stand (S&P 500 7,066.17, Nasdaq 23,587.96, Dow 48,993.88, 10-year 4.88%, MND 30-year 7.25%) while Xi arrived in Miami for the G20 at Doral, Trump declined to confirm a trade-truce extension, futures reopened +0.3% to +0.5%, CME FedWatch firmed to 82.7% for a January hike, AAA Florida diesel fell a seventh straight day to $5.1840 and ICP's increase (up to +7.5%) takes effect today.",
     "Photo: Motley Fool"),
  },
  "2026-12-12": {
@@ -630,6 +635,14 @@ def photo_html(entry, prefix, cls=""):
 
 # ---------- at-a-glance + key numbers (from each report's own summary) ----------
 FIN_GLANCE = {
+ "2026-12-14": [
+   "Sunday, December 13 was a closed-market day \u2014 Friday's closes stand: S&P 500 7,066.17 (+0.28%), Nasdaq 23,587.96 (+1.09%), Dow 48,993.88 (\u22120.31%), Russell 2000 2,646.16, VIX 23.25; par 10-year 4.88%, 2-year 4.74%, 30-year 5.26%; MND 30-year 7.25%; WTI $77.20, Brent $84.77; LME copper cash $12,007.00/t, COMEX $5.3890/lb. Funds target 4.00%\u20134.25%, prime 7.25%.",
+   "Xi arrived in Miami Sunday for the G20 at Trump National Doral (Mon\u2013Tue Dec 14\u201315, Trump\u2013Xi dinner Tuesday night); asked Sunday whether Xi had agreed to extend the trade truce (expires Jan 10, 2027), Trump declined to confirm \u2014 the extension is still verbal only. Futures reopened firmer Sunday evening: S&P 500 futures +0.4%, Nasdaq 100 +0.3%, Dow +0.3% (Barron's, after 6 PM ET); Reuters' early-Monday wrap: S&P futures +0.5%, Brent +0.3% to $85.01, WTI +0.2% to $77.34, Nikkei +2.0%.",
+   "January pricing firmed over the weekend: CME FedWatch (Sun evening, via Jin10) 82.7% for a +25 bp hike at the Jan 26\u201327 FOMC (hold 17.3%), up from ~73.5% Friday, with cumulative +50 bp through March at 53.2%; prediction markets sat lower at ~74.5%\u201378% (separate series). Mortgages unchanged: MND Friday 7.25% stands; Zillow Sunday purchase 7.04% (\u221227 bp on the week); Freddie Mac 7.23% stands to Thu Dec 17.",
+   "Copper: no Sunday settlement \u2014 Friday officials stand (LME cash $12,007.00/t, stocks 332,850 t; COMEX $5.3890/lb); Sunday's weekly review puts Friday's London three-month close at $11,978.50/t, \u22123.3% on the week, below $12,000 on a closing basis. Lumber stands (Madison $456/mfbm, CME $553.50); Nucor $1,365/st stands, weekly letter due today. No new PVC or R-454B print.",
+   "Fuel fell a seventh day: AAA Sunday \u2014 U.S. regular $3.4228 (\u22121.11c), U.S. diesel $5.2756; Florida regular $3.3146 (\u22121.46c), Florida diesel $5.1840 (\u22122.76c, seventh straight new low for this run). Bitcoin flat: Binance Sunday candle $47,601.21 (\u22120.05%); weekly close $47,587 ended a nine-week losing streak (+2.54%). Gold stands at Friday's $3,753.40/oz. Altos Florida unchanged a third read ($470,000 / 86,633 / MAI 30 / 43% cut). Builders stand (DHI $143.82, PHM $124.04, LEN $75.99).",
+   "Today, Mon Dec 14: G20 opens at Doral; ICP residential (up to +7.5%) and Dayus (+6% avg) take effect; Nucor letter due; Oracle reports after the close (cons. EPS $1.89, revenue $21.33B). Ahead: Carrier residential +8% and Wilo +7.5% Tue Dec 15, PPI Tue, retail sales Wed, Lennar Wed Dec 16 after the close, ECB/BoE/BoJ Dec 17\u201318. No new U.S. construction filing dated Sunday.",
+ ],
  "2026-12-12": [
    "Friday, December 11 was a partial bounce, not a repair: Nasdaq +1.09% to 23,587.96, S&P 500 +0.28% to 7,066.17, Dow \u22120.31% to 48,993.88, Russell 2000 \u22120.26% to 2,646.16, VIX 23.25 (\u221211.36%) \u2014 the week still ended down 3.16% (S&P), 3.48% (Dow), 4.57% (Russell). Chips rebounded (SOX +4.24% to 9,167.84; Broadcom +8.72%, Micron +6.62%, Nvidia +1.56% to $127.53) while neoclouds fell again.",
    "Oil plunged ~6% \u2014 WTI settled $77.20 (\u2212$4.71, \u22125.75%), Brent $84.77 (\u2212$5.41, \u22126.00%), both lowest since August \u2014 after the House passed a War Powers resolution 213\u2013208 on Iran and the Knesset voted 58\u201350 to install Eisenkot as prime minister. Bonds rallied on it: par 10-year 4.88% (\u22125 bp), 2-year 4.74% (\u22124 bp), 30-year 5.26%, 10s\u20132s +14 bp.",
@@ -843,6 +856,7 @@ FIN_GLANCE = {
    "Oil settled slightly higher (Brent $93.14, WTI $86.01); AAA diesel held under $6 at $5.98/gal. Central Florida October closings fell 4.0% YoY with the median at $390,000 (+1.3%)."],
 }
 FIN_NUMBERS = {
+ "2026-12-14": [("U.S. markets (Sun)", "Closed \u2014 Fri closes stand"), ("10-yr Treasury (Fri)", "4.88% \u00b7 2-yr 4.74%"), ("MND daily 30-yr (Fri)", "7.25% \u00b7 stands"), ("FedWatch Jan hike (Sun)", "82.7% \u00b7 was ~73.5% Fri"), ("S&P 500 futures (Sun eve)", "+0.4% \u00b7 Nasdaq +0.3%"), ("LME copper cash (Fri)", "$12,007.00/t \u00b7 officials"), ("AAA FL diesel (Sun)", "$5.1840/gal \u22122.76\u00a2 \u00b7 7th new low"), ("ICP increase", "Up to +7.5% \u00b7 today Mon Dec 14")],
  "2026-12-12": [("10-yr Treasury (Fri)", "4.88% \u22125 bp"), ("MND daily 30-yr (Fri)", "7.25% \u22128 bp \u00b7 low since Nov 9"), ("WTI crude (Fri)", "$77.20 \u22125.75% \u00b7 low since Aug"), ("S&P 500 (Fri)", "7,066.17 +0.28% \u00b7 week \u22123.16%"), ("FedWatch Jan hike (Fri)", "~73.5%"), ("LME copper cash (Fri)", "$12,007.00/t \u2212$263"), ("COMEX copper (Fri)", "$5.3890/lb \u22121.57%"), ("AAA FL diesel (Fri)", "$5.2369/gal \u22122.40\u00a2 \u00b7 5th new low")],
  "2026-12-10": [("Fed funds target (Wed)", "4.00–4.25% · +25 bp · 12–0"), ("Dot plot end-2027 median", "4.625% · two more hikes"),
    ("10-yr Treasury (Wed)", "4.92% −9 bp"), ("Prime rate (from today)", "7.25% · was 7.00%"),
@@ -1123,6 +1137,8 @@ def render_article(md_text, date, prefix):
             '<p class="totop"><a href="#top">Back to top ↑</a></p>')
 
 FIN = {  # date -> (report glob, weekday label, archive one-liner)
+ "2026-12-14": ("sharma-daily-finance-news-2026-12-14-*", "Monday, December 14, 2026",
+   "Sunday Dec 13 was a closed-market day \u2014 Friday's closes stand: S&P 500 7,066.17 (+0.28%), Nasdaq 23,587.96 (+1.09%), Dow 48,993.88 (\u22120.31%), Russell 2000 2,646.16, VIX 23.25; par 10-year 4.88%, 2-year 4.74%; MND 30-year 7.25% stands (Zillow Sunday purchase 7.04%, \u221227 bp on the week). Xi arrived in Miami Sunday for the G20 at Doral (Dec 14\u201315, Trump\u2013Xi dinner Tue night); Trump declined to confirm a truce extension (expires Jan 10, 2027). Futures reopened firmer Sunday evening (S&P +0.4%, Nasdaq +0.3%, Dow +0.3%). CME FedWatch firmed to 82.7% for a January hike (from ~73.5% Fri; cumulative +50 bp through March 53.2%); prediction markets ~74.5%\u201378%. AAA Sunday: U.S. regular $3.4228, Florida regular $3.3146, Florida diesel $5.1840 (\u22122.76c, seventh straight new low). Bitcoin $47,601.21 (\u22120.05%); weekly close ended a nine-week losing streak. Copper: Friday officials stand (LME cash $12,007.00/t, COMEX $5.3890/lb); Friday London 3-month close $11,978.50/t (\u22123.3% week). Altos Florida unchanged a third read ($470,000 / 86,633 / MAI 30 / 43% cut). Today: ICP up to +7.5% and Dayus +6% take effect, Nucor letter due, Oracle after the close (cons. EPS $1.89, rev $21.33B). Ahead: Carrier +8% Tue Dec 15, PPI Tue, retail Wed, Lennar Dec 16, ECB/BoE/BoJ Dec 17\u201318. No new U.S. construction filing dated Sunday."),
  "2026-12-13": ("sharma-daily-finance-news-2026-12-13-*", "Sunday, December 13, 2026",
    "Saturday Dec 12 was a closed-market day \u2014 Friday's closes stand: S&P 500 7,066.17 (+0.28%), Nasdaq 23,587.96 (+1.09%), Dow 48,993.88 (\u22120.31%), Russell 2000 2,646.16, VIX 23.25; par 10-year 4.88%, 2-year 4.74%; MND 30-year 7.25% stands (Zillow Saturday snapshot 7.04%, a different survey). The hard event: Trump signed the stopgap Saturday morning \u2014 H.R. 1520 is law, funding through Mar 19, 2027 (Senate 82\u201314). AAA Saturday: U.S. regular $3.4339, Florida regular $3.3292, Florida diesel $5.2116 (\u22122.53c, sixth straight new low). Bitcoin Saturday (Binance) $47,625.38 (+1.41%). Sucden Saturday commentary: copper slipped below $12,000/t toward $11,935/t \u2014 Friday officials stand (LME cash $12,007.00/t, COMEX $5.3890/lb). Madison lumber index $456 (+2% w/w); CME lumber week +2.7% to $553.50; Nucor $1,365/st stands. Altos Florida unchanged: $470,000 / 86,633 / MAI 30 / 43% cut. Sarasota week Dec 6\u201312: 341 new listings, 180 closed, median $427,182 at 91.6% of ask, 55.6% cash. Ahead: G20 Doral Dec 14\u201315 (Trump\u2013Xi; truce expires Jan 10), ICP Dec 14, Carrier Dec 15, PPI Tue, retail Wed, Lennar Dec 16 after close (cons. EPS $1.44), ECB/BoE/BoJ Dec 17\u201318. No new U.S. construction filing dated Saturday; Anderson Restoration (M.D. Fla. 3:26-bk-05734, petition Dec 11) surfaced in indexes Saturday."),
  "2026-12-12": ("sharma-daily-finance-news-2026-12-12-*", "Saturday, December 12, 2026",
@@ -1269,7 +1285,7 @@ for date, (pat, label, one) in FIN.items():
     (DOCS / "finance" / "archive" / f"{date}.html").write_text(
         shell("../../", f"Finance Briefing — {label}", body, active="finance"), encoding="utf-8")
 
-latest = "2026-12-13"
+latest = "2026-12-14"
 body = (f'<p class="crumb"><span class="kicker">Finance Briefing · Latest Edition</span></p>'
         f'<article>{render_article(fin_report(latest), latest, "../")}</article>')
 (DOCS / "finance" / "index.html").write_text(
@@ -2086,8 +2102,8 @@ body = f"""
 <a class="cont" href="{LEGAL_BASE}/">Read today's legal briefing →</a></div>
 <div class="story"><span class="kicker">Finance Briefing</span>
 <a class="photolink" href="finance/index.html">{photo_html(home_imgs.get("finance"), "")}</a>
-<h2 class="headline"><a href="finance/index.html">{FIN['2026-12-13'][2]}</a></h2>
-<p class="byline">Finance Briefing — Warren Buffett, CFO · Edition of Dec 13, 2026</p>
+<h2 class="headline"><a href="finance/index.html">{FIN['2026-12-14'][2]}</a></h2>
+<p class="byline">Finance Briefing — Warren Buffett, CFO · Edition of Dec 14, 2026</p>
 <a class="cont" href="finance/index.html">Read today's finance briefing →</a></div>
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
