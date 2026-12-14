@@ -1271,6 +1271,8 @@ LEGAL = {  # date -> (weekday label, biggest-story one-liner for hub cards/lists
    "Biggest story: Justice Kagan issues an administrative stay Fri Dec 11 in Mullin v. National TPS Alliance, No. 26A841, pausing the ruling that would have restored Venezuelan TPS on Dec 15 \u2014 nothing changes Dec 15, response due noon ET Fri Dec 18; plus the HUD mixed-status rule blocked, NSPM-19, the Eleventh Circuit's Pons-Puig EB-1A ruling, Florida's juvenile speedy-trial amendments, the DOL prevailing-wage rule published at 91 FR 82032, and the IRS Voluntary Disclosure Program revamp."),
  "2026-12-13": ("Sunday, December 13, 2026",
    "Biggest story: a thin Saturday \u2014 the President signs H.R. 1520 into law Sat Dec 12, averting a shutdown and funding most of the government through Mar 19, 2027; plus Judge Reyes's East Potomac preliminary injunction ordering the Park Service to operate the course, the D.C. Circuit's Kelly ruling (Fri Dec 11) confirming yesterday's unverified item, the EEOC reporting-rescission rule published at 91 FR 81958, and the H-2B supplemental-cap rule at 91 FR 82100."),
+ "2026-12-14": ("Monday, December 14, 2026",
+   "Biggest story: a thin Sunday \u2014 UPDATE: Judge Reyes orders East Potomac reopened by Thu Jan 15, 2027, with a joint operating plan due Wed Dec 23, 2026 (details reported Sun Dec 13); plus the Tsarnaev juror-bias ruling and the Ninth Circuit's Nexstar/Tegna hold-separate affirmance (both Fri Dec 11), AG Uthmeier's PortMiami examination, the Mimms bid-steering sentence, and a Chapter 11 filing dated Dec 13."),
 }
 
 def fin_report(date):
@@ -2097,8 +2099,8 @@ body = f"""
 <div class="front">
 <div class="story nyt-lead"><span class="kicker">Legal Briefing</span>
 <a class="photolink" href="{LEGAL_BASE}/">{photo_html(home_imgs.get("legal"), "")}</a>
-<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-13'][1]}</a></h2>
-<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 13, 2026</p>
+<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-14'][1]}</a></h2>
+<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 14, 2026</p>
 <a class="cont" href="{LEGAL_BASE}/">Read today's legal briefing →</a></div>
 <div class="story"><span class="kicker">Finance Briefing</span>
 <a class="photolink" href="finance/index.html">{photo_html(home_imgs.get("finance"), "")}</a>
