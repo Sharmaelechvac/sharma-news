@@ -1371,8 +1371,18 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "Miami-Dade approves a $790.9M OHLA design-build contract to rebuild 7,168 linear ft of PortMiami bulkhead (ENR, Dec 11); Nscale pauses its $69B Monarch data center campus in West Virginia over unclosed financing despite a $44.6B Anthropic deal (Construction Dive, Dec 11); plaintiffs push back in the HVAC price-fixing case (ACHR News, Dec 11). In Florida, construction begins on Fort Lauderdale's $220M Water District (update) and Maison d'Or breaks ground in West Palm Beach. Product Spotlight (carried from Friday): Enphase Energy IQ Solid-State Transformer (electrical) and Rheem Torin commercial heat pump water heater (HVAC)."),
  "2026-12-13": ("sharma-tech-news-2026-12-13-*", "Sunday, December 13, 2026",
    "Trump signs the stopgap funding bill (H.R. 1520) with full-year military construction money of $28.6B, up 45% for 290+ projects (AP, Dec 12); ACHR News weighs booming behind-the-meter gas for data centers against building gas restrictions now before the Supreme Court, and retells the refrigerant transition ahead of the 2029 allowance cliff (ACHR News, Dec 12). In Florida, the Epic Universe Dark Universe coaster prepares to go vertical in Orlando and Orlando moves the Corrine Drive bid opening to Dec 16; UF's $1.45B stadium renovation is approved (update). Product Spotlight (carried from Friday): Enphase Energy IQ Solid-State Transformer (electrical) and Rheem Torin commercial heat pump water heater (HVAC)."),
+ "2026-12-14": ("sharma-tech-news-2026-12-14-*", "Monday, December 14, 2026",
+   "AdventHealth to build a 120-bed hospital plus an 80,000 sq. ft. medical office building in Winter Haven, Polk County (announced Dec 11, reported Dec 12-13); CoreWeave plans a 192.5 MW AI data center campus in Indiantown, Florida (announced Dec 10, reported Dec 13); the 9th Edition Florida Building Code takes effect Dec 31, 2026; and the first Starship Super Heavy booster for a Florida launch arrives at Kennedy Space Center. Product Spotlight (new today): Klein Tools Speed Wind Multi-Groove Fiberglass Fish Tape, 100-ft (electrical) and STULZ CyberAir 3 Pro DX precision cooling (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-12-14": {
+  "lead": ("tech-2026-12-14-lead.jpg", "Rendering of the AdventHealth Winter Haven hospital campus",
+    "Rendering of the AdventHealth Winter Haven hospital campus in Polk County — a 120-bed full-service hospital plus a four-storey, 80,000 sq. ft. medical office building, construction starting early 2027 and completing 2029 (Business Observer, Dec 12).",
+    "Rendering: AdventHealth via Business Observer"),
+  "inline": ("tech-2026-12-14-inline.jpg", "ATMA Miami and the proposed north tower at 1001 and 1111 Brickell Bay Drive, viewed from Biscayne Bay",
+    "ATMA Miami at left and the proposed north tower at right, viewed from Biscayne Bay — plans filed for two supertalls of about 1,049 ft at 1001 and 1111 Brickell Bay Drive, Miami, designed by SHoP Architects (Florida YIMBY, Dec 13).",
+    "Rendering: SHoP Architects via Florida YIMBY"),
+ },
  "2026-12-13": {
   "lead": ("tech-2026-12-13-lead.jpg", "The U.S. Senate floor during the vote on H.R. 1520, showing the 82-14 tally",
     "The U.S. Senate votes 82-14 on H.R. 1520, the continuing appropriations act — President Trump signed the stopgap on Dec 12, with full-year military construction funding of $28.6 billion, up 45%, for more than 290 projects (AP via WVLT, Dec 12).",
@@ -1601,6 +1611,14 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-12-14": {
+  "2.1": ("tech-klein-fishtape.png", "Klein Tools Speed Wind Multi-Groove Fiberglass Fish Tape, 100-ft",
+    "The Klein Tools Speed Wind Multi-Groove Fiberglass Fish Tape — a 100-ft grooved fiberglass fish tape whose Speed Wind case rewinds about twice as fast using a 1/4-in screwdriver or 3/4-in conduit. Reported Dec 7, 2026; price not published.",
+    "Photo: Klein Tools via Electrical Industry News Week"),
+  "2.2": ("tech-stulz.jpg", "STULZ CyberAir 3 Pro DX precision cooling unit",
+    "The STULZ CyberAir 3 Pro DX — a perimeter precision cooling platform for data centers on R-454B (GWP 466), ahead of the EPA Jan 1, 2027 rule requiring new data center cooling refrigerants below 700 GWP, in 10 models from 17 to 115 kW. Launched Dec 11, 2026; price not published.",
+    "Photo: STULZ USA via PR Newswire"),
+ },
  "2026-12-13": {  # weekend edition: Friday's pair carried forward unchanged; 2.1 Enphase IQ SST runs without a photo (logo only in its release)
   "2.2": ("tech-torin.jpg", "Rheem Torin commercial heat pump water heater",
     "The Rheem Torin — a monoblock commercial central heat pump water heater on R-454B in 68K and 120K BTU sizes (about 5.7 and 10 tons), requiring 480V three-phase power, cascadable up to 16 units for nearly 2 million BTU. Launched Dec 10, 2026; price not published.",
@@ -2110,9 +2128,9 @@ body = f"""
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
 <a class="photolink" href="tech/index.html">{photo_html(tech_lead, "")}</a>
-<h2 class="headline"><a href="tech/index.html">Trump signs the stopgap with $28.6B for military construction, and an Epic Universe coaster goes vertical in Orlando</a></h2>
-<p class="spotline">Product Spotlight — Electrical: <b>Enphase Energy IQ Solid-State Transformer (IQ SST)</b> · HVAC: <b>Rheem Torin Commercial Heat Pump Water Heater</b></p>
-<p class="byline">Sharma Tech · Edition of Dec 13, 2026</p>
+<h2 class="headline"><a href="tech/index.html">AdventHealth builds a 120-bed hospital in Winter Haven, CoreWeave plans a 192.5 MW campus in Indiantown, and the 9th Edition Florida Building Code lands Dec 31</a></h2>
+<p class="spotline">Product Spotlight — Electrical: <b>Klein Tools Speed Wind Multi-Groove Fiberglass Fish Tape, 100-ft</b> · HVAC: <b>STULZ CyberAir 3 Pro DX Precision Cooling</b></p>
+<p class="byline">Sharma Tech · Edition of Dec 14, 2026</p>
 <a class="cont" href="tech/index.html">Read today's tech briefing →</a></div>
 {permit_card}
 <h2 class="sec">Legal — Back Issues</h2><ul class="arch">{legal_arch}</ul>
