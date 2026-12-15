@@ -1151,6 +1151,8 @@ def render_article(md_text, date, prefix):
             '<p class="totop"><a href="#top">Back to top ↑</a></p>')
 
 FIN = {  # date -> (report glob, weekday label, archive one-liner)
+ "2026-12-15": ("sharma-daily-finance-news-2026-12-15-*", "Tuesday, December 15, 2026",
+   "Mon Dec 14 was a down day: S&P 500 6,984.58 (\u22121.15%, first close below 7,000 since Nov 20), Dow 48,499.55 (\u22121.01%), Nasdaq 23,308.75 (\u22121.18%), Russell 2000 2,620.58, VIX 24.61; chips led down (SOX \u22123.07%) on the Senate Nvidia China-licence letter \u2014 Nvidia $123.62 (\u22123.07%), a 19-month low. Bonds eased: par 10-year 4.86% (\u22122 bp), 2-year 4.72%, 30-year 5.24%; FedWatch ~85% for a January hike (from ~69% a week earlier); prediction markets ~77%\u201378.5%. MND 30-year 7.25% unchanged (FHA 6.87%, VA 6.89%, jumbo 7.41%); Zillow purchase 7.04%; Freddie Mac 7.23% to Thu. Copper broke below $12,000 on the officials: LME cash $11,696.00/t (\u2212$311), 3-month $11,758.00/t, stocks 334,325 t; COMEX $5.2350/lb (\u22122.86%). Nucor HRC $1,375/st (+$10, 21st straight rise), CSI $1,445; lumber ~flat (settlement quarantined); no new PVC/R-454B print. Oil steadied: WTI $77.52 (+0.41%), Brent $84.78. AAA Mon: U.S. regular $3.4171, U.S. diesel $5.2403; Florida regular $3.3041, Florida diesel $5.1631 (\u22122.09c, eighth straight new low). Gold front $3,667.30 (\u22121.43%), silver $41.730 (\u22123.61%). Bitcoin $45,740.22 (\u22123.91%). Builders \u22123\u20134%: DHI $139.17, PHM $119.87, LEN $72.88. Oracle beat after the close: revenue $22.089B (+38%), EPS $2.04, cloud $14.3B (+80%), RPO $638B, FCF \u2212$24.4B, FY27 EPS guide $8.10+. G20 day one at Doral: Vietnam/India statements set no U.S. tariff rate (Section 301 governs; comments due Jan 5); China truce still expires Jan 10 \u2014 Trump\u2013Xi dinner tonight. Altos Florida unchanged a fourth read ($470,000 / 86,633 / MAI 30 / 43% cut). Today: PPI + Empire State 8:30 AM ET, Carrier +8% and Wilo +7.5% take effect. Ahead: retail sales Wed, Lennar Dec 16 after close, ECB/BoE Dec 17, BoJ Dec 18. No new U.S. construction filing dated Monday."),
  "2026-12-14": ("sharma-daily-finance-news-2026-12-14-*", "Monday, December 14, 2026",
    "Sunday Dec 13 was a closed-market day \u2014 Friday's closes stand: S&P 500 7,066.17 (+0.28%), Nasdaq 23,587.96 (+1.09%), Dow 48,993.88 (\u22120.31%), Russell 2000 2,646.16, VIX 23.25; par 10-year 4.88%, 2-year 4.74%; MND 30-year 7.25% stands (Zillow Sunday purchase 7.04%, \u221227 bp on the week). Xi arrived in Miami Sunday for the G20 at Doral (Dec 14\u201315, Trump\u2013Xi dinner Tue night); Trump declined to confirm a truce extension (expires Jan 10, 2027). Futures reopened firmer Sunday evening (S&P +0.4%, Nasdaq +0.3%, Dow +0.3%). CME FedWatch firmed to 82.7% for a January hike (from ~73.5% Fri; cumulative +50 bp through March 53.2%); prediction markets ~74.5%\u201378%. AAA Sunday: U.S. regular $3.4228, Florida regular $3.3146, Florida diesel $5.1840 (\u22122.76c, seventh straight new low). Bitcoin $47,601.21 (\u22120.05%); weekly close ended a nine-week losing streak. Copper: Friday officials stand (LME cash $12,007.00/t, COMEX $5.3890/lb); Friday London 3-month close $11,978.50/t (\u22123.3% week). Altos Florida unchanged a third read ($470,000 / 86,633 / MAI 30 / 43% cut). Today: ICP up to +7.5% and Dayus +6% take effect, Nucor letter due, Oracle after the close (cons. EPS $1.89, rev $21.33B). Ahead: Carrier +8% Tue Dec 15, PPI Tue, retail Wed, Lennar Dec 16, ECB/BoE/BoJ Dec 17\u201318. No new U.S. construction filing dated Sunday."),
  "2026-12-13": ("sharma-daily-finance-news-2026-12-13-*", "Sunday, December 13, 2026",
@@ -1287,6 +1289,8 @@ LEGAL = {  # date -> (weekday label, biggest-story one-liner for hub cards/lists
    "Biggest story: a thin Saturday \u2014 the President signs H.R. 1520 into law Sat Dec 12, averting a shutdown and funding most of the government through Mar 19, 2027; plus Judge Reyes's East Potomac preliminary injunction ordering the Park Service to operate the course, the D.C. Circuit's Kelly ruling (Fri Dec 11) confirming yesterday's unverified item, the EEOC reporting-rescission rule published at 91 FR 81958, and the H-2B supplemental-cap rule at 91 FR 82100."),
  "2026-12-14": ("Monday, December 14, 2026",
    "Biggest story: a thin Sunday \u2014 UPDATE: Judge Reyes orders East Potomac reopened by Thu Jan 15, 2027, with a joint operating plan due Wed Dec 23, 2026 (details reported Sun Dec 13); plus the Tsarnaev juror-bias ruling and the Ninth Circuit's Nexstar/Tegna hold-separate affirmance (both Fri Dec 11), AG Uthmeier's PortMiami examination, the Mimms bid-steering sentence, and a Chapter 11 filing dated Dec 13."),
+ "2026-12-15": ("Tuesday, December 15, 2026",
+   "Biggest story: the Supreme Court's Mon Dec 14 orders list denies review of the Texas and Louisiana Ten Commandments classroom laws \u2014 the Fifth Circuit rulings stand, with no grants and no merits opinion; plus the Comey dismissal, the FEMA grant-conditions vacatur, the Kalshi ruling and the 24-state CFTC suit, Florida EO 26-262 (G20 emergency), AG Uthmeier's Meta/Muse subpoena, Florida DOR corporate-tax relief to May 18, 2027, and the Character.AI sale hearing opening with no ruling."),
 }
 
 def fin_report(date):
@@ -1301,7 +1305,7 @@ for date, (pat, label, one) in FIN.items():
     (DOCS / "finance" / "archive" / f"{date}.html").write_text(
         shell("../../", f"Finance Briefing — {label}", body, active="finance"), encoding="utf-8")
 
-latest = "2026-12-14"
+latest = "2026-12-15"
 body = (f'<p class="crumb"><span class="kicker">Finance Briefing · Latest Edition</span></p>'
         f'<article>{render_article(fin_report(latest), latest, "../")}</article>')
 (DOCS / "finance" / "index.html").write_text(
@@ -2149,13 +2153,13 @@ body = f"""
 <div class="front">
 <div class="story nyt-lead"><span class="kicker">Legal Briefing</span>
 <a class="photolink" href="{LEGAL_BASE}/">{photo_html(home_imgs.get("legal"), "")}</a>
-<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-14'][1]}</a></h2>
+<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-15'][1]}</a></h2>
 <p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 14, 2026</p>
 <a class="cont" href="{LEGAL_BASE}/">Read today's legal briefing →</a></div>
 <div class="story"><span class="kicker">Finance Briefing</span>
 <a class="photolink" href="finance/index.html">{photo_html(home_imgs.get("finance"), "")}</a>
-<h2 class="headline"><a href="finance/index.html">{FIN['2026-12-14'][2]}</a></h2>
-<p class="byline">Finance Briefing — Warren Buffett, CFO · Edition of Dec 14, 2026</p>
+<h2 class="headline"><a href="finance/index.html">{FIN['2026-12-15'][2]}</a></h2>
+<p class="byline">Finance Briefing — Warren Buffett, CFO · Edition of Dec 15, 2026</p>
 <a class="cont" href="finance/index.html">Read today's finance briefing →</a></div>
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
