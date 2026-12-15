@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en" class="sk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#264387">
+<meta name="color-scheme" content="light">
+<script>(function(){try{if(localStorage.getItem("sk-scheme")==="dark"){var d=document.documentElement;d.setAttribute("data-scheme","dark");var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=d.getAttribute("data-theme")==="track"?"#1C1C1E":"#1a2f61"}}catch(e){}})()</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="News">
+<title>Sharma Tech — Tuesday, December 15, 2026 — Sharma News</title>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="https://sharma-kit.sharma-crew.workers.dev/assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://sharma-kit.sharma-crew.workers.dev/assets/favicon-32.png">
+<link rel="stylesheet" href="https://sharma-kit.sharma-crew.workers.dev/sharma-kit.css">
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<script src="https://sharma-kit.sharma-crew.workers.dev/sharma-kit.js" defer></script>
+<style>
+:root{--navy:#264387;--navy-d:#1a2f61;--gold:#F0A846;--ink:#1d2433;--mute:#5b6478;
+--line:#dfe4ee;--tint:#f4f6fb;--paper:#ffffff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--tint);color:var(--ink);
+font-family:-apple-system,"SF Pro Text",Inter,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+font-size:18px;line-height:1.65}
+h1,h2,h3,.headline,.item-head,.kicker,.secname,h2.sec,.glance h2,nav.main a,.top .ttl b,
+.spotline,.cont{font-family:-apple-system,"SF Pro Display",Inter,"Segoe UI",Arial,sans-serif;font-weight:700}
+a{color:var(--navy);text-decoration:underline;text-decoration-color:#b9c4dc;text-underline-offset:2px}
+a:hover{color:var(--navy-d);text-decoration-color:var(--navy-d)}
+.num,.kn b,.dateline{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
+/* ---------- header ---------- */
+.top{background:#fff;border-bottom:3px solid var(--gold)}
+.top .bar{max-width:1040px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;
+justify-content:space-between;gap:12px}
+.top .brand{display:block;line-height:0}
+.top img.logo{height:54px;width:auto}
+.top .ttl{text-align:right;line-height:1.25}
+.top .ttl b{display:block;font-size:19px;color:var(--navy-d);font-weight:700}
+.top .ttl span{display:block;font-size:14px;color:var(--mute)}
+nav.main{background:#fff;border-bottom:1px solid var(--line)}
+nav.main .in{max-width:1040px;margin:0 auto;padding:0 8px;display:flex;overflow-x:auto;
+-webkit-overflow-scrolling:touch;scrollbar-width:none}
+nav.main .in::-webkit-scrollbar{display:none}
+nav.main a{color:var(--navy);text-decoration:none;font-size:17px;font-weight:700;white-space:nowrap;
+padding:13px 12px;display:flex;align-items:center;min-height:48px}
+nav.main a:hover{color:var(--navy-d)}
+nav.main a.on{color:var(--navy-d);border-bottom:3px solid var(--gold);padding-bottom:10px}
+.wrap{max-width:1040px;margin:0 auto;padding:8px 16px 48px;background:#fff}
+/* ---------- photos ---------- */
+.photo{margin:10px 0 12px}
+.photo img{width:100%;height:auto;display:block;background:var(--tint);border:1px solid var(--line)}
+.photo figcaption{font-size:14px;color:var(--mute);margin-top:5px;line-height:1.45}
+.photo .credit{display:block;font-size:13px;color:var(--mute);margin-top:1px}
+.photo.small{max-width:430px}
+.story .photo img{max-height:260px;object-fit:cover;object-position:top}
+/* ---------- at a glance / key numbers ---------- */
+.glance{background:var(--tint);border-left:3px solid var(--gold);padding:12px 16px 6px;margin:16px 0 14px}
+.glance h2{font-size:14px;text-transform:uppercase;letter-spacing:.12em;color:var(--navy);
+margin:0 0 6px;border:none;padding:0;font-weight:700}
+.glance ul{margin:0 0 8px;padding-left:18px}
+.glance li{margin:4px 0;font-size:17px}
+.keynums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border:1px solid var(--line);
+margin:0 0 18px}
+.kn{padding:9px 12px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
+.kn b{display:block;font-size:28px;line-height:1.15;color:var(--navy-d)}
+.kn span{font-size:14px;color:var(--mute)}
+/* ---------- front page ---------- */
+.front{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:18px;
+border-bottom:1px solid var(--line);padding-bottom:18px}
+.story{padding:0 20px}
+.story:first-child{padding-left:0}
+.story + .story{border-left:1px solid var(--line);padding-right:0}
+.kicker{display:inline-block;font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+color:var(--navy);border-bottom:2px solid var(--gold);padding-bottom:2px}
+.story .headline,.techfeature .headline{font-weight:700;color:var(--navy-d);
+font-size:44px;line-height:1.12;margin:8px 0 10px}
+.byline{font-size:14px;color:var(--mute);margin:0 0 6px}
+.cont{font-size:17px;font-weight:700;color:var(--navy);display:inline-block;padding:10px 0}
+/* ---------- index / archive ---------- */
+h2.sec{font-size:30px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--navy);
+border-bottom:2px solid var(--navy);padding-bottom:6px;margin:34px 0 0}
+.arch{list-style:none;margin:0;padding:0}
+.arch li{border-bottom:1px solid var(--line);padding:12px 0;overflow:hidden}
+.arch li a{font-size:19px;font-weight:700;color:var(--navy-d);text-decoration:none}
+.arch li a:hover{text-decoration:underline}
+.arch .d{color:var(--mute);font-size:14px;letter-spacing:0;text-transform:none}
+.arch p{margin:2px 0 0;color:#3a4255;font-size:17px}
+.arch img.thumb{width:96px;height:64px;object-fit:cover;float:left;margin:3px 12px 4px 0;
+background:var(--tint);border:1px solid var(--line)}
+/* ---------- article pages ---------- */
+article{overflow-wrap:break-word;padding-top:4px;max-width:72ch}
+article h1{font-size:28px;line-height:1.2;color:var(--navy-d);margin:8px 0 10px}
+article h2{font-size:30px;line-height:1.2;color:var(--navy-d);margin-top:32px;border-bottom:2px solid var(--gold);padding-bottom:6px}
+article h3{font-size:22px;color:var(--ink);margin-top:24px}
+article a{word-break:break-word}
+article table{border-collapse:collapse;width:100%;display:block;overflow-x:auto;font-size:16px}
+article th,article td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:var(--tint);color:var(--navy-d)}
+article code{background:var(--tint);padding:1px 5px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em}
+article blockquote{border-left:3px solid var(--gold);margin:14px 0;padding:2px 14px;color:#3a4255}
+.windowline{font-size:16px;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:8px}
+.jump{position:sticky;top:0;z-index:6;background:#fff;border-bottom:1px solid var(--line);
+display:flex;gap:0 16px;overflow-x:auto;white-space:nowrap;padding:0;margin:0 0 6px;scrollbar-width:none}
+.jump::-webkit-scrollbar{display:none}
+.jump a{color:var(--navy);text-decoration:none;font-size:15px;font-weight:600;padding:14px 0}
+.jump a:hover{color:var(--navy-d);text-decoration:underline}
+.item{border-bottom:1px solid var(--line);padding:12px 0 12px}
+.item .item-head{font-size:26px;line-height:1.25;color:var(--navy-d);margin:2px 0 6px}
+.item .deck{margin:0 0 6px;color:#3a4255;font-size:20px;line-height:1.5}
+.item .impact{margin:0 0 4px;font-size:17px;background:#fff8ec;border-left:3px solid var(--gold);padding:6px 12px}
+.item .impact b{color:var(--navy-d)}
+.item-head a,.spotlight .item-head a,.headline a{color:inherit;text-decoration:none}
+.item-head a:hover,.spotlight .item-head a:hover,.headline a:hover{text-decoration:underline}
+a.photolink{display:block;text-decoration:none}
+.storyhead{font-size:28px;line-height:1.2;color:var(--navy-d);margin:6px 0 10px}
+details.full{margin-top:6px}
+details.full summary{cursor:pointer;font-size:16px;font-weight:600;color:var(--navy);padding:12px 0}
+details.full .fullbody{border-top:1px solid var(--line);padding-top:4px}
+.sec-intro{color:#3a4255}
+.totop{text-align:right;margin-top:22px}
+.totop a{font-size:15px;font-weight:600;padding:10px 0;display:inline-block}
+.secname{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);
+border-bottom:2px solid var(--navy);padding:6px 0;margin:12px 0 4px}
+.spotlight{border:1px solid var(--line);border-top:3px solid var(--gold);padding:14px 18px 10px;margin:0 0 22px;background:#fff}
+.spotlight .item-head{font-size:28px;line-height:1.25;color:var(--navy-d);margin:2px 0 6px}
+.spotlight .makerline{font-size:16px;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:7px;margin:0 0 10px}
+.spotlight .photo{max-width:560px}
+.spotlight .deck{font-size:20px;line-height:1.5;color:#3a4255;margin:0 0 6px}
+.techfeature{border-bottom:1px solid var(--line);padding:18px 0 18px;display:grid;
+grid-template-columns:300px 1fr;column-gap:20px;align-items:start}
+.techfeature .kicker{grid-column:1/-1;justify-self:start;margin-bottom:6px}
+.techfeature .photolink{grid-row:2/6}
+.techfeature.nophoto{grid-template-columns:1fr}
+.techfeature .photo{margin:4px 0 0}
+.techfeature .photo img{max-height:200px;object-fit:cover}
+.techfeature .photo figcaption{display:none}
+.spotline{font-size:17px;margin:0 0 6px}
+.crumb{color:var(--mute);font-size:14px;margin:14px 0 6px}
+.crumb a{padding:8px 0;display:inline-block}
+footer{background:var(--navy-d);color:#cfd8ee;border-top:3px solid var(--gold);font-size:14px}
+.pagehead{font-size:38px;line-height:1.15;color:var(--navy-d);margin:8px 0 10px}
+table.data{border-collapse:collapse;width:100%;font-size:17px;margin:6px 0 10px}
+table.data th,table.data td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+table.data th{background:var(--tint);color:var(--navy-d);
+font-family:"-apple-system","SF Pro Display",Inter,"Segoe UI",sans-serif;font-weight:700;font-size:17px}
+table.data td.n,table.data th.n{text-align:right;font-family:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
+.tblwrap{overflow-x:auto}
+footer .fin{max-width:1040px;margin:0 auto;padding:14px 16px 18px}
+footer .fin b{color:#fff}
+@media(max-width:760px){
+body{font-size:17px}
+.top img.logo{height:44px}
+.top .ttl b{font-size:17px}
+.top .ttl span{font-size:14px}
+.front{grid-template-columns:1fr}
+.story{padding:0}
+.story + .story{border-left:none;border-top:1px solid var(--line);margin-top:16px;padding-top:14px}
+.techfeature{grid-template-columns:1fr}
+.techfeature .photolink{grid-row:auto}
+.story .headline,.techfeature .headline{font-size:34px}
+article h1,.storyhead{font-size:26px}
+article h2{font-size:26px}
+.item .item-head{font-size:24px}
+.item .deck,.spotlight .deck{font-size:19px}
+.spotlight .item-head{font-size:26px}
+h2.sec{font-size:26px}
+.pagehead{font-size:30px}
+.kn b{font-size:24px}
+table.data{font-size:16px}
+.photo.small{max-width:none}
+.story .photo img{max-height:200px}
+}
+
+/* ---------- NYT LOOK (Sanjay 2026-11-20: "Still blocky — mimic NYT") —
+   Replaces the Home News v3 card look. New York Times style: flat white
+   paper, black serif headlines (Georgia), hairline rules instead of
+   cards/shadows/rounded corners, small sans kickers and bylines, photos
+   square-cornered with small gray captions. Content unchanged. ---------- */
+body{background:#fff;color:#121212}
+.wrap{background:#fff;padding-top:10px}
+nav.main{background:#fff;border-bottom:1px solid #121212}
+nav.main a{border-radius:0;color:#121212}
+nav.main a.on{background:none;color:#121212;border-bottom:3px solid #121212;box-shadow:none;padding-bottom:10px}
+h1,h2,h3,.headline,.item-head,.storyhead,.pagehead,.glance h2,.kn b{
+font-family:Georgia,"Times New Roman",Times,serif;color:#121212}
+.kicker{display:inline-block;background:none;color:#121212;box-shadow:none;border-radius:0;
+padding:0;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.glance{background:#fff;border:none;border-top:2px solid #121212;border-bottom:1px solid #DFDFDD;
+border-radius:0;box-shadow:none;padding:14px 0 8px;margin:14px 0 16px}
+.glance h2{font-family:-apple-system,"SF Pro Text",Inter,Arial,sans-serif;font-size:14px;
+font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.glance h2::after{display:none}
+.keynums{gap:0;border:none;border-bottom:1px solid #DFDFDD}
+.kn{background:#fff;border:none;border-right:1px solid #DFDFDD;border-radius:0;box-shadow:none;padding:10px 14px}
+.kn:last-child{border-right:none}
+.kn b{font-size:26px}
+.kn span{color:#727272}
+.front{grid-template-columns:1.55fr 1fr;gap:0;border-bottom:1px solid #DFDFDD;padding-bottom:20px;margin-top:16px}
+@media(max-width:760px){.front{grid-template-columns:1fr}}
+.story,.story:first-child,.story + .story,.techfeature{background:#fff;border:none;border-left:none;
+border-radius:0;box-shadow:none;padding:0 20px;overflow:visible;display:block;margin:0}
+.story:first-child{padding-left:0}
+.story + .story{border-left:1px solid #DFDFDD;padding-right:0}
+@media(max-width:760px){.story,.story:first-child,.story + .story{padding:0}
+.story + .story{border-left:none;border-top:1px solid #DFDFDD;margin-top:16px;padding-top:14px}}
+.story .kicker,.techfeature .kicker{margin:0}
+.story .photolink,.techfeature .photolink{display:block}
+.photo{margin:10px 0 12px}
+.photo img,.story .photo img,.techfeature .photo img,.front .story:first-child .photo img{
+border:none;border-radius:0;box-shadow:none;width:100%;height:auto;aspect-ratio:auto;
+max-height:none;object-fit:initial;background:none}
+.photo figcaption{padding:6px 0 0;font-size:12px;color:#727272;line-height:1.45}
+.photo .credit{font-size:11px;color:#727272;text-transform:none}
+.story .headline,.techfeature .headline{font-size:25px;line-height:1.2;letter-spacing:0;
+margin:8px 0 8px;padding:0;display:block;-webkit-line-clamp:none;overflow:visible}
+.front .story:first-child .headline{font-size:38px;line-height:1.12}
+.headline a,.item-head a{color:#121212}
+.byline,.spotline{padding:0;font-size:13px;color:#727272}
+.byline{font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.cont{display:inline-block;background:none;color:#121212;box-shadow:none;border-radius:0;
+margin:8px 0 0;padding:8px 0;font-size:14px;font-weight:700;text-decoration:underline;
+text-underline-offset:3px}
+.cont:hover{color:#121212}
+.techfeature{display:grid;grid-template-columns:300px 1fr;column-gap:20px;align-items:start;
+padding:18px 0;margin-top:0;border-bottom:1px solid #DFDFDD}
+@media(max-width:760px){.techfeature{grid-template-columns:1fr}}
+.techfeature .photo{margin:4px 0 0}
+.techfeature.nophoto{background:#fff;color:#121212;display:block}
+.techfeature.nophoto .headline,.techfeature.nophoto .headline a{color:#121212}
+.techfeature.nophoto .byline,.techfeature.nophoto .spotline{color:#727272}
+.techfeature.nophoto .cont{background:none;color:#121212}
+h2.sec,.pagehead{font-family:-apple-system,"SF Pro Text",Inter,Arial,sans-serif;font-size:15px;
+font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#121212;
+border-bottom:1px solid #121212;padding-bottom:6px}
+h2.sec::after,.pagehead::after{display:none}
+.arch li{background:#fff;border-bottom:1px solid #DFDFDD;border-radius:0;box-shadow:none;
+padding:14px 0;margin-bottom:0}
+.arch img.thumb{width:96px;height:72px;border:none;border-radius:0;margin:3px 12px 4px 0}
+.arch li a{color:#121212;font-family:Georgia,"Times New Roman",Times,serif}
+article{background:#fff;border-radius:0;box-shadow:none;padding:4px 0 28px;margin-top:6px}
+article .photo img{border-radius:0}
+.item{background:#fff;border-bottom:1px solid #DFDFDD;border-radius:0;box-shadow:none;
+padding:18px 0;margin-top:0}
+.item .item-head{font-size:26px;line-height:1.22}
+.item .deck{color:#333}
+.item .impact{background:#F7F7F5;border-left:2px solid #121212;border-radius:0;padding:8px 12px}
+.item .impact b{color:#121212}
+.spotlight{background:#fff;border:none;border-top:2px solid #121212;border-radius:0;
+box-shadow:none;padding:14px 0 10px}
+.jump{background:#fff;border-bottom:1px solid #DFDFDD}
+.jump a{background:none;border:none;border-radius:0;box-shadow:none;padding:12px 0;margin:0 16px 0 0;
+font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#121212}
+.tblwrap{background:#fff;border-radius:0;box-shadow:none;padding:0}
+table.data th{background:#F7F7F5;color:#121212}
+.storyhead{font-size:32px;line-height:1.15}
+a{color:#121212}
+html[data-scheme="dark"] .story,html[data-scheme="dark"] .techfeature,
+html[data-scheme="dark"] .item,html[data-scheme="dark"] .spotlight,
+html[data-scheme="dark"] article,html[data-scheme="dark"] .glance,
+html[data-scheme="dark"] .arch li,html[data-scheme="dark"] .kn{background:#fff}
+html[data-scheme="dark"] .story .headline,html[data-scheme="dark"] .techfeature .headline,
+html[data-scheme="dark"] .item .item-head,html[data-scheme="dark"] .storyhead{color:#121212}
+/* ---------- NYT FRONT PAGE STRUCTURE (Sanjay 2026-11-20: "Copy the real
+   NYT front page layout exactly") — blackletter masthead with double rule,
+   lead story centered in a wide middle column, secondary stories in ruled
+   side rails, glance and archives flowing in newspaper columns. Hub-only
+   grid uses :has(> .front) so edition/story pages keep the article layout. */
+.masthead{text-align:center;padding:20px 0 12px;border-bottom:4px double #121212;margin-bottom:6px}
+.mast-name{font-family:"UnifrakturMaguntia",Georgia,"Times New Roman",serif;
+font-size:68px;line-height:1;color:#121212}
+.mast-tag{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#555;margin-top:8px}
+@media(max-width:760px){.mast-name{font-size:44px}}
+nav.main{border-top:1px solid #DFDFDD}
+nav.main .in{justify-content:center}
+.wrap:has(> .front){display:grid;grid-template-columns:1fr 2.1fr 1.15fr;
+grid-template-areas:"head head head" "left center right" "left center right2"
+"glance glance glance";column-gap:0}
+.wrap:has(> .front) > .masthead{grid-area:head}
+.wrap:has(> .front) > .front{display:contents}
+.wrap:has(> .front) > .glance{grid-area:glance}
+.wrap:has(> .front) > h2.sec,.wrap:has(> .front) > .arch{grid-column:1 / -1}
+.nyt-lead{grid-area:center;padding:2px 22px 0 !important;border:none !important;
+display:flex !important;flex-direction:column;text-align:center}
+.nyt-lead .kicker{align-self:center}
+.nyt-lead .headline{order:1;font-size:44px !important;line-height:1.08 !important;margin:12px 0 10px}
+.nyt-lead .byline{order:2}
+.nyt-lead .photolink{order:3;margin-top:12px}
+.nyt-lead .photo figcaption{text-align:left}
+.nyt-lead .cont{order:4;align-self:center}
+.wrap:has(> .front) > .front .story:not(.nyt-lead){grid-area:left;
+padding-right:18px !important;border-right:1px solid #DFDFDD}
+.wrap:has(> .front) > .front .story:not(.nyt-lead) .headline{font-size:23px;line-height:1.22}
+.wrap:has(> .front) > .techfeature{grid-area:right;display:block;
+padding-left:18px;border-left:1px solid #DFDFDD;border-bottom:none}
+.wrap:has(> .front) > .techfeature .headline{font-size:20px;line-height:1.25}
+.wrap:has(> .front) > .techfeature.nophoto{grid-area:right2}
+@media(max-width:860px){
+.wrap:has(> .front){grid-template-columns:1fr;
+grid-template-areas:"head" "center" "left" "right" "right2" "glance"}
+.nyt-lead{padding:0 !important}
+.nyt-lead .headline{font-size:33px !important}
+.wrap:has(> .front) > .front .story:not(.nyt-lead){padding-right:0 !important;
+border-right:none;border-top:1px solid #DFDFDD;padding-top:14px;margin-top:6px}
+.wrap:has(> .front) > .techfeature{padding-left:0;border-left:none;
+border-top:1px solid #DFDFDD;padding-top:14px}}
+.glance ul{columns:2;column-gap:36px}
+@media(max-width:760px){.glance ul{columns:1}}
+.arch{columns:3;column-gap:30px}
+.arch li{break-inside:avoid}
+@media(max-width:860px){.arch{columns:1}}
+article{max-width:840px;margin-left:auto;margin-right:auto}
+article h1{text-align:center;font-size:40px;line-height:1.12}
+.crumb{text-align:center}
+.jump{justify-content:center}
+.jump a{margin:0 8px}
+.sitehead .brand{justify-content:center;text-align:center;flex-direction:column;gap:8px}
+.sitetitle{font-size:44px}
+.pagenav{justify-content:center}
+.frontmatter{text-align:center}
+.frontmatter h1.headline{font-size:48px}
+.frontmatter .coverage{margin:0 auto}
+/* ---------- CONSISTENT THROUGHOUT (Sanjay 2026-11-20) — every page type
+   carries the same NYT system: mini nameplate on section/story/archive
+   pages, paper-white footer with double rule, black rules under section
+   heads, centered serif page/story heads. ---------- */
+.masthead--mini{padding:12px 0 8px;margin-bottom:4px}
+.masthead--mini .mast-name{font-size:36px}
+.masthead--mini .mast-tag{display:none}
+footer{background:#fff;color:#555;border-top:4px double #121212}
+footer .fin b{color:#121212}
+article h2{border-bottom:1px solid #121212}
+.storyhead{text-align:center;font-size:36px;line-height:1.12;color:#121212}
+.pagehead{font-family:Georgia,"Times New Roman",Times,serif;text-align:center;
+font-size:40px;text-transform:none;letter-spacing:0;color:#121212}
+.secname{font-family:-apple-system,"SF Pro Text",Inter,Arial,sans-serif;font-size:15px;
+font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#121212;
+border-bottom:1px solid #121212;padding:6px 0;text-align:center}
+.windowline{text-align:center;border-bottom:none;color:#727272}
+.totop{text-align:center}
+.totop a{color:#555;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+details.full summary{color:#121212}
+/* ---------- REFINEMENT — THE CLICK (Sanjay 2026-11-20: "more refined,
+   especially when clicking") — story/edition pages read like an NYT
+   article: narrow serif reading column, proper byline/caption small
+   print, ruled full-text section, quiet link behaviour. ---------- */
+article{max-width:720px}
+article p,.item .deck,.deck,details.full .fullbody{font-family:Georgia,"Times New Roman",Times,serif;
+font-size:18px;line-height:1.62;color:#333}
+.storyhead{font-size:38px;letter-spacing:-.01em;margin-top:10px}
+article h1{letter-spacing:-.01em}
+.crumb{font-family:-apple-system,"SF Pro Text",Inter,Arial,sans-serif;font-size:12px;
+text-transform:uppercase;letter-spacing:.06em;color:#727272}
+.photo figcaption{font-size:12px;color:#727272;line-height:1.5}
+.photo .credit{font-size:11px;color:#909090;display:block;margin-top:2px}
+.item{padding:22px 0}
+.item .impact{font-family:-apple-system,"SF Pro Text",Inter,Arial,sans-serif;font-size:16px;line-height:1.55}
+.item-head a:hover,.headline a:hover,.arch li a:hover{text-decoration:underline;text-underline-offset:3px}
+a{-webkit-tap-highlight-color:transparent}
+details.full{margin-top:10px}
+details.full summary{font-family:-apple-system,"SF Pro Text",Inter,Arial,sans-serif;
+font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#121212;
+padding:14px 0;border-top:1px solid #DFDFDD;list-style:none}
+details.full .fullbody{border-top:1px solid #DFDFDD;padding-top:10px}
+::selection{background:#E8EEF7}
+html{scroll-behavior:smooth}
+.glance li{margin:0;padding:7px 0;border-bottom:1px solid #EDEDEB;font-size:16.5px;line-height:1.5}
+.glance li:last-child{border-bottom:none}
+.kn span{font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+</style></head>
+<body id="top" class="sk">
+<header class="sk-header"><div class="sk-header__bar">
+<div class="sk-header__lead"><a class="sk-header__logo" href="../../index.html"><img src="https://sharma-kit.sharma-crew.workers.dev/assets/logo-white-header.png" alt="Sharma Electric &amp; HVAC" width="103" height="20"></a></div>
+<div class="sk-header__title">Sharma News</div>
+<div class="sk-header__trail"><a class="sk-header__btn" href="../../more/" aria-label="More"><svg class="sk-icon"><use href="#i-more"/></svg></a></div>
+</div></header>
+<div class="sk-offline"></div>
+<nav class="main"><div class="in">
+<a href="../../index.html">Home</a>
+<a href="https://sharmaelechvac.github.io/sharma-legal-briefing/">Legal</a>
+<a href="../../finance/index.html">Finance</a>
+<a href="../../finance/archive/index.html">Finance archive</a>
+<a href="../../tech/index.html" class="on">Tech</a>
+<a href="../../tech/archive/index.html">Tech archive</a>
+<a href="../../permits/index.html">Permit News</a>
+</div></nav>
+<div class="wrap"><div class="masthead masthead--mini"><div class="mast-name">Sharma News</div></div><p class="crumb"><a href="../index.html">Tech Briefing</a> · <a href="index.html">Archive</a></p><article><div class="secname">Construction · Engineering · Tech</div><h1>Sharma Tech — Construction / Engineering / Tech News</h1>
+<p class="windowline">Edition No. 31 — Tuesday, December 15, 2026 (ET)</p>
+<div class="sec-intro">
+<p>Daily edition for Sharma Electric &amp; HVAC (Florida electrical + HVAC subcontractor). News window: Mon Dec 14, 5:00 AM ET – Tue Dec 15, 5:00 AM ET. Monday was a full publishing day: every confirmed item below is dated Mon Dec 14, 2026 and was verified on its source page, except one labelled 72-hour item (the OUC Stanton vote preview, Dec 13). Two items are labelled updates — the Hillsborough College trustees' unanimous approval of the Rays stadium ground lease (held as not confirmed in Edition No. 30 because the meeting had not yet happened) and ENR's Dec 14 deep report on the Nscale Monarch pause (the pause itself was announced Dec 9 and carried in earlier editions; the Dec 14 report adds the Dec 4 air permit and the financing figures). One item is labelled opinion (PJM's COO on the capacity auction) and one is labelled opinion from a trade association (ABC Florida Gulf Coast's permitting agenda). Tuesday edition: the Product Spotlight carries NEW weekday picks, different from Monday's pair (Klein Tools Speed Wind fish tape and STULZ CyberAir 3 Pro DX) — both of today's picks were themselves released on Dec 14, 2026. Prices are stated only where a source publishes one. Photos are pulled from the articles cited, and each PHOTO line names its source page. Florida's Dec 14 items include five in Sharma's territory: the MCO capital program and Orange County overnight closures (Orange County), the FDOT Lake County draft plan (Lake County), the I-95 Palm Bay Road closure (Brevard County) and the Hexam Weeki Wachee plat approval (Hernando County), plus the OUC Stanton vote set for today, Dec 15 (Orange County).</p>
+<hr />
+</div><nav class="jump"><a href="#glance">At a Glance</a><a href="#spotlight">Product Spotlight</a><a href="#sec-1">Section 1 — Top construction / engineering / tech stories</a><a href="#sec-2">Section 3 — Not confirmed</a><a href="#sec-3">About the reporting window</a></nav><div class="glance" id="glance"><h2>At a Glance</h2><ul><li><strong>UPDATE — Hillsborough College trustees unanimously approve the Rays stadium ground lease (Dec 14):</strong> a 99-year lease at $10/year on the Dale Mabry campus to secure bond financing for the $2.36B stadium; up to $263M in bonds still needs court validation, and 11 buildings are to be demolished, tennis center first, pending state approval.</li>
+<li><strong>MCO board approves a net $934.6M increase to Orlando International's capital program (Orange County, in territory):</strong> including at least 7 new gates at Airside 2 (Gates 100–129); Orlando Executive's program rises $10.4M (AAAE, Dec 14).</li>
+<li><strong>Power groups press DOE to avoid blanket restrictions on foreign grid parts:</strong> a 13-group coalition including NEMA, SEIA and the U.S. Chamber urges transition periods ahead of DOE rules due Dec 24 covering transformers, batteries, inverters and software (Utility Dive, Dec 14).</li>
+<li><strong>Kiewit gets full notice to proceed on Broadwing Energy:</strong> the first U.S. utility-scale gas plant with carbon capture — 400 MW in Decatur, Illinois, $2.9B in debt financing, about 650 construction jobs, Google and ADM as offtakers (ENR, Dec 14).</li>
+<li><strong>Applied Digital lines up $1.49B for the Meta-leased Delta Forge 1 campus in Louisiana:</strong> the first 150-MW building of a 300-MW, $3.6B campus with a substation on 500-plus acres, operations from mid-2027 (ENR, Dec 14).</li>
+<li><strong>UPDATE — Nscale's Monarch pause, in detail:</strong> ENR's Dec 14 report adds a Dec 4 air permit for a 2.16-GW on-site plant (864 Caterpillar gensets), $10–10.5B first-building capex and $44.6B in Anthropic agreements at risk; financing close is targeted for Q1 2027.</li>
+<li><strong>Florida briefs:</strong> Broward Health's $130.8M medical office building tops out in Fort Lauderdale; Gateway Jax and KETTLER partner on a $250M Riverfront Plaza hotel and residences in Jacksonville; ABC Florida Gulf Coast sets a permitting-reform and prefab-tax agenda for the 2027 session (labelled opinion); and the OUC board votes today, Dec 15, on the Stanton dual-fuel plan (Dec 13 preview, 72-hour item).</li>
+<li><strong>Crew routing, in territory:</strong> I-4 Exit 68 / Apopka-Vineland, Lee Road and Orange Blossom Trail overnight closures run through Dec 18 (Orange County); the I-95 Palm Bay Road Exit 176 off-ramp closed overnight Dec 14–15 and Fiske Boulevard work runs Dec 14–20 (Brevard County).</li>
+<li><strong>Electrical spotlight (new today):</strong> <strong>Enphase IQ System Controller 4</strong> — a service-entrance-rated microgrid interconnection device (200 A, 160 A continuous) that brings whole-home backup and up to 100 A of standby-generator integration to homes where the IQ Meter Collar is not approved. First U.S. shipments announced <strong>Dec 14, 2026</strong>. The release publishes no price; Enphase's store product page lists $1,619.00.</li>
+<li><strong>HVAC spotlight (new today):</strong> <strong>Bosch SCS Light 14.3 Air Conditioner</strong> — the lead unit of Bosch Home Comfort's new affordable standard-efficiency lineup announced <strong>Dec 14, 2026</strong>: 14.3 SEER2, 1.5–5 tons, R-454B, microchannel coil and a salt-spray-rated finish built for southern and coastal climates. No price published.</li></ul></div><h2 id="spotlight">Product Spotlight</h2><p class="sec-intro">A cool new electrical product and a cool new HVAC product every weekday — fresh picks Monday–Friday; weekends carry Friday's picks.</p><div class="spotlight"><span class="kicker">Electrical Spotlight</span><h3 class="item-head"><a href="../../tech/story/2026-12-15-2-1-electrical-spotlight-enphase-iq-system-controller-4.html">2.1 — ELECTRICAL SPOTLIGHT: Enphase IQ System Controller 4</a></h3><a class="photolink" href="../../tech/story/2026-12-15-2-1-electrical-spotlight-enphase-iq-system-controller-4.html"><figure class="photo "><img src="../../img/tech-enphase-sc4.png" alt="Enphase IQ System Controller 4" loading="lazy"><figcaption>The Enphase IQ System Controller 4 — a service-entrance-rated microgrid interconnection device (200 A, 160 A continuous) bringing whole-home backup and up to 100 A of standby-generator integration to homes where the IQ Meter Collar is not approved. First U.S. shipments announced Dec 14, 2026; the release publishes no price (Enphase's store page lists $1,619.00).<span class="credit">Photo: Enphase Energy</span></figcaption></figure></a><p class="makerline">Maker: Enphase Energy, Inc. (Fremont, California) · Released: Mon Dec 14, 2026 — Enphase announced first U.S. shipments of the IQ System Controller 4 on Dec 14, 2026 (GlobeNewswire, 8:00 a.m. ET). That is a…</p><p class="deck"><b>Why it's cool:</b> This is the piece that makes whole-home backup possible in utility territories that have not approved the IQ Meter Collar — a real Florida install blocker. For Sharma's electrical crews it means fewer boxes on the wall, no backup-subpanel circuit shuffle, faster service-entrance work, and a clean generator-integration upsell for…</p><a class="cont" href="../../tech/story/2026-12-15-2-1-electrical-spotlight-enphase-iq-system-controller-4.html">Read the full story &rarr;</a></div>
+<div class="spotlight"><span class="kicker">HVAC Spotlight</span><h3 class="item-head"><a href="../../tech/story/2026-12-15-2-2-hvac-spotlight-bosch-scs-light-14-3-air-conditioner.html">2.2 — HVAC SPOTLIGHT: Bosch SCS Light 14.3 Air Conditioner</a></h3><a class="photolink" href="../../tech/story/2026-12-15-2-2-hvac-spotlight-bosch-scs-light-14-3-air-conditioner.html"><figure class="photo "><img src="../../img/tech-bosch-scs.png" alt="Bosch SCS Light 14.3 air conditioner" loading="lazy"><figcaption>The Bosch SCS Light 14.3 — lead unit of Bosch Home Comfort's new affordable lineup: 14.3 SEER2, 1.5 to 5 tons, R-454B, microchannel coil and a salt-spray-rated finish built for southern and coastal climates. Announced Dec 14, 2026; price not published.<span class="credit">Photo: Bosch Home Comfort</span></figcaption></figure></a><p class="makerline">Maker: Bosch Home Comfort (Bosch Home Comfort Americas) · Released: Mon Dec 14, 2026 — Bosch Home Comfort announced its new affordable, standard-efficiency heating and cooling lineup on Dec 14, 2026 (HVAC Insider, Dec…</p><p class="deck"><b>Why it's cool:</b> This is a Florida-shaped product: the SCS Light 14.3 is sized and finished for hot, humid, coastal installs — salt-spray-rated for the corrosion that eats coastal condensers — on R-454B, at a value price point Sharma can quote to budget-pressed replacement clients without leaving the Bosch name. The 1.5–5 ton range covers the core…</p><a class="cont" href="../../tech/story/2026-12-15-2-2-hvac-spotlight-bosch-scs-light-14-3-air-conditioner.html">Read the full story &rarr;</a></div><h2 id="sec-1">Section 1 — Top construction / engineering / tech stories</h2><a class="photolink" href="../../tech/story/2026-12-15-1-1-update-florida-hillsborough-college-trustees-unanimously-app.html"><figure class="photo "><img src="../../img/tech-2026-12-15-lead.webp" alt="The final beam of Broward Health's new medical office building raised into place in Fort Lauderdale" loading="lazy"><figcaption>The final beam of Broward Health's new medical office building is raised into place in Fort Lauderdale — Robins & Morton topped out the $130.8M, 188,000 sq. ft. building with 129 exam rooms, plus a 7-story, 700-space garage (Construction Dive, Dec 14).<span class="credit">Photo courtesy of Broward Health via Construction Dive</span></figcaption></figure></a><div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-1-update-florida-hillsborough-college-trustees-unanimously-app.html">1.1 — UPDATE — FLORIDA: Hillsborough College trustees unanimously approve the Rays stadium ground lease — Spectrum News / Bay News 9, Mon Dec 14, 2026</a></h3><p class="deck">What happened: The Hillsborough College Board of Trustees voted unanimously on Monday Dec 14 to approve a new ground lease with the Tampa Bay Rays to secure bond financing, and to seek state approval to begin demolishing…</p><a class="cont" href="../../tech/story/2026-12-15-1-1-update-florida-hillsborough-college-trustees-unanimously-app.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-2-florida-mco-board-approves-a-net-934-6m-increase-to-orlando.html">1.2 — FLORIDA: MCO board approves a net $934.6M increase to Orlando International's capital program, including at least 7 new Airside 2 gates — AAAE Airport Magazine, Mon Dec 14, 2026</a></h3><p class="deck">What happened: The Greater Orlando Aviation Authority Board approved Fiscal Year 2027 updates to the multi-year capital improvement plans at Orlando International Airport (MCO) and Orlando Executive Airport (ORL). At MCO the…</p><a class="cont" href="../../tech/story/2026-12-15-1-2-florida-mco-board-approves-a-net-934-6m-increase-to-orlando.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-3-florida-robins-morton-tops-out-broward-health-s-130-8m-medic.html">1.3 — FLORIDA: Robins & Morton tops out Broward Health's $130.8M medical office building in Fort Lauderdale — Construction Dive, Mon Dec 14, 2026</a></h3><p class="deck">What happened: Contractor Robins & Morton and Broward Health topped out a new medical office building and parking garage in Fort Lauderdale, per a Thursday announcement reported Dec 14. The project costs $130.8 million (Broward…</p><a class="cont" href="../../tech/story/2026-12-15-1-3-florida-robins-morton-tops-out-broward-health-s-130-8m-medic.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-4-kiewit-to-proceed-on-broadwing-energy-the-first-u-s-utility.html">1.4 — Kiewit to proceed on Broadwing Energy, the first U.S. utility-scale gas plant with carbon capture — ENR, Mon Dec 14, 2026</a></h3><p class="deck">What happened: Low Carbon Infrastructure (Houston, owned by I Squared Capital) announced a final investment decision for Broadwing Energy, a 400-MW integrated gas-turbine plant with carbon capture and storage in Decatur,…</p><a class="cont" href="../../tech/story/2026-12-15-1-4-kiewit-to-proceed-on-broadwing-energy-the-first-u-s-utility.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-5-applied-digital-lines-up-1-49b-for-delta-forge-1-a-meta-leas.html">1.5 — Applied Digital lines up $1.49B for Delta Forge 1, a Meta-leased AI campus in Louisiana — ENR, Mon Dec 14, 2026</a></h3><p class="deck">What happened: Dallas-based Applied Digital Corp. completed a $1.49-billion senior secured notes offering on Dec. 11 to finance construction of the first 150-MW data center building at the Delta Forge 1 AI campus in Rapides…</p><a class="cont" href="../../tech/story/2026-12-15-1-5-applied-digital-lines-up-1-49b-for-delta-forge-1-a-meta-leas.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-6-update-enr-s-deep-report-on-the-nscale-monarch-pause-adds-th.html">1.6 — UPDATE: ENR's deep report on the Nscale Monarch pause adds the air permit and the financing figures — ENR, Mon Dec 14, 2026 (pause announced Dec 9)</a></h3><p class="deck">What happened: London-based Nscale is temporarily pausing construction at the Monarch Compute Campus near Point Pleasant, West Virginia (about 2,250 acres on the Ohio River in Mason County), with a staged wind-down, essential…</p><a class="cont" href="../../tech/story/2026-12-15-1-6-update-enr-s-deep-report-on-the-nscale-monarch-pause-adds-th.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-7-designing-ai-data-centers-for-more-than-one-power-future-enr.html">1.7 — Designing AI data centers for more than one power future — ENR, Mon Dec 14, 2026</a></h3><p class="deck">What happened: ENR reports that utility delays are forcing AI data center teams to design for multiple operating configurations — temporary commissioning power, independent on-site generation, and eventual grid-connected service…</p><a class="cont" href="../../tech/story/2026-12-15-1-7-designing-ai-data-centers-for-more-than-one-power-future-enr.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-8-power-groups-call-on-doe-to-avoid-blanket-restrictions-on-fo.html">1.8 — Power groups call on DOE to avoid blanket restrictions on foreign grid parts — Utility Dive, Mon Dec 14, 2026</a></h3><p class="deck">What happened: A coalition of 13 groups wrote to the director of DOE's Office of Cybersecurity, Energy Security and Emergency Response urging "transition periods" and no "blanket restrictions" on foreign-sourced grid equipment in…</p><a class="cont" href="../../tech/story/2026-12-15-1-8-power-groups-call-on-doe-to-avoid-blanket-restrictions-on-fo.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-9-southeast-utilities-stymie-regional-transmission-planning-to.html">1.9 — Southeast utilities stymie regional transmission planning to boost profits, FERC complaint alleges — Utility Dive, Mon Dec 14, 2026</a></h3><p class="deck">What happened: Southern Co., Duke Energy and other Southeastern utilities have "stacked the deck" so the Southeastern Regional Transmission Planning (SERTP) process will not produce regional projects, per a complaint filed Friday…</p><a class="cont" href="../../tech/story/2026-12-15-1-9-southeast-utilities-stymie-regional-transmission-planning-to.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-10-opinion-what-pjm-s-capacity-auction-is-telling-us-about-the.html">1.10 — OPINION: What PJM's capacity auction is telling us about the electricity market — Utility Dive, Mon Dec 14, 2026 (labelled opinion on the source)</a></h3><p class="deck">What happened: PJM Interconnection COO Stu Bresler writes that PJM began its capacity auction for the 2029/2030 delivery year last week amid calls to postpone it or exclude projected data center demand from the load forecast. PJM…</p><a class="cont" href="../../tech/story/2026-12-15-1-10-opinion-what-pjm-s-capacity-auction-is-telling-us-about-the.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-11-florida-abc-florida-gulf-coast-sets-a-permitting-reform-and.html">1.11 — FLORIDA: ABC Florida Gulf Coast sets a permitting-reform and prefab-tax agenda for the 2027 session — Saltmarsh Advisors, Mon Dec 14, 2026 (labelled opinion)</a></h3><p class="deck">What happened: Steve Cona III, President & CEO of Associated Builders & Contractors, Florida Gulf Coast Chapter, sets two 2027-session asks in a guest article: (1) statewide permitting reform with enforceable deadlines for local…</p><a class="cont" href="../../tech/story/2026-12-15-1-11-florida-abc-florida-gulf-coast-sets-a-permitting-reform-and.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-12-florida-ouc-board-votes-today-dec-15-on-the-stanton-energy.html">1.12 — FLORIDA: OUC board votes today, Dec 15, on the Stanton Energy Center dual-fuel plan — The Florida Press, Sun Dec 13, 2026 (reported here as a 72-hour item)</a></h3><p class="deck">What happened: The Orlando Utilities Commission board is scheduled to vote Tuesday Dec 15 on a 20-year Electric Integrated Resource Plan that would abandon OUC's 2020 promise to stop burning coal and instead convert both coal…</p><a class="cont" href="../../tech/story/2026-12-15-1-12-florida-ouc-board-votes-today-dec-15-on-the-stanton-energy.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-13-florida-fdot-draft-five-year-plan-sets-11-19m-for-sr-50-cle.html">1.13 — FLORIDA: FDOT draft five-year plan sets $11.19M for SR 50 Clermont repaving and $2.67M for a CR 561A roundabout — Clermont Post, Mon Dec 14, 2026</a></h3><p class="deck">What happened: FDOT's draft five-year work program (covering July 1, 2027–June 30, 2032; the Lake County project list is dated Dec. 9) sets aside: State Road 50, County Road 561/12th Street to Bloxam Avenue, Clermont —…</p><a class="cont" href="../../tech/story/2026-12-15-1-13-florida-fdot-draft-five-year-plan-sets-11-19m-for-sr-50-cle.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-14-florida-overnight-closures-on-i-4-at-exit-68-lee-road-and-o.html">1.14 — FLORIDA: Overnight closures on I-4 at Exit 68, Lee Road and Orange Blossom Trail, week of Dec 14 — Orlando Local Today, checked Mon Dec 14, 2026</a></h3><p class="deck">What happened: I-4 at Apopka-Vineland Road (SR 535), sign and mast-arm work: the westbound I-4 exit ramp at Exit 68 closes 10 p.m. Tuesday Dec 15 to 6 a.m. (detour Exit 70, Daryl Carter Pkwy, Palm Pkwy); northbound…</p><a class="cont" href="../../tech/story/2026-12-15-1-14-florida-overnight-closures-on-i-4-at-exit-68-lee-road-and-o.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-15-florida-brief-i-95-palm-bay-road-exit-176-off-ramp-closed-o.html">1.15 — FLORIDA — BRIEF: I-95 Palm Bay Road Exit 176 off-ramp closed overnight Dec 14–15; Fiske Boulevard work Dec 14–20 — Space Coast Morning Brief, Mon Dec 14, 2026</a></h3><p class="deck">What happened: FDOT scheduled closure of the northbound I-95 off-ramp to Palm Bay Road, Exit 176, from 8 p.m. Monday Dec 14 until 6 a.m. Tuesday, with a posted detour continuing to U.S. 192, Exit 180, then returning south on…</p><a class="cont" href="../../tech/story/2026-12-15-1-15-florida-brief-i-95-palm-bay-road-exit-176-off-ramp-closed-o.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-16-florida-brief-hernando-planning-zoning-approves-the-hexam-w.html">1.16 — FLORIDA — BRIEF: Hernando Planning & Zoning approves the Hexam Weeki Wachee conditional plat — Florida Record, Mon Dec 14, 2026</a></h3><p class="deck">What happened: The Hernando County Planning and Zoning Commission on Dec 14 approved the conditional plat (SUB0000632026) for the Hexam Weeki Wachee Subdivision — described in the report's summary as a commercial center anchored…</p><a class="cont" href="../../tech/story/2026-12-15-1-16-florida-brief-hernando-planning-zoning-approves-the-hexam-w.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-17-florida-gateway-jax-and-kettler-partner-on-a-250m-riverfron.html">1.17 — FLORIDA: Gateway Jax and KETTLER partner on a $250M Riverfront Plaza Hotel & Residences in Jacksonville — Florida YIMBY, Mon Dec 14, 2026</a></h3><p class="deck">What happened: Gateway Jax formed a joint venture with KETTLER to develop Riverfront Plaza Hotel & Residences, an approximately 20-story mixed-use tower on a 1.26-acre parcel at the northeastern corner of Riverfront Plaza, the…</p><a class="cont" href="../../tech/story/2026-12-15-1-17-florida-gateway-jax-and-kettler-partner-on-a-250m-riverfron.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-18-florida-brief-favergray-completes-vandeveer-n11-the-first-p.html">1.18 — FLORIDA — BRIEF: FaverGray completes Vandeveer (N11), the first Pearl Square building in downtown Jacksonville — PR Newswire, Mon Dec 14, 2026</a></h3><p class="deck">What happened: FaverGray completed construction of Vandeveer (N11), a 205-unit mixed-use multifamily community at 515 N. Pearl Street, downtown Jacksonville — the first residential building completed within Gateway Jax's Pearl…</p><a class="cont" href="../../tech/story/2026-12-15-1-18-florida-brief-favergray-completes-vandeveer-n11-the-first-p.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-19-florida-brief-developer-to-seek-approvals-for-the-george-35.html">1.19 — FLORIDA — BRIEF: Developer to seek approvals for The George, 350 apartments in West Palm Beach's Nora District — Florida YIMBY, Mon Dec 14, 2026</a></h3><p class="deck">What happened: A West Palm Beach-based developer plans The George, the second phase of the Nora District, at 456 11th St., West Palm Beach: 11 stories and 350 apartments, 52 of them (almost 15%) designated affordable/workforce…</p><a class="cont" href="../../tech/story/2026-12-15-1-19-florida-brief-developer-to-seek-approvals-for-the-george-35.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-20-florida-brief-uli-panel-advises-st-pete-leaders-on-the-8-1b.html">1.20 — FLORIDA — BRIEF: ULI panel advises St. Pete leaders on the $8.1B Historic Gas Plant District — Business Observer, Mon Dec 14, 2026</a></h3><p class="deck">What happened: An Urban Land Institute Advisory Services Panel (nine experts, a week in the city, about 70 stakeholder interviews) presented recommendations, reported Dec 14, for the 86-acre Historic Gas Plant District around…</p><a class="cont" href="../../tech/story/2026-12-15-1-20-florida-brief-uli-panel-advises-st-pete-leaders-on-the-8-1b.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-21-florida-brief-miller-construction-breaks-ground-on-the-35-6.html">1.21 — FLORIDA — BRIEF: Miller Construction breaks ground on the $35.6M Foundry Festival Industrial project in Pompano Beach — CRE Sources, Mon Dec 14, 2026</a></h3><p class="deck">What happened: Miller Construction began construction on Foundry Festival Industrial, a 476,897 sq. ft. industrial development at 2900 W. Sample Road, Pompano Beach, on the former Festival Flea Market site, for client Foundry…</p><a class="cont" href="../../tech/story/2026-12-15-1-21-florida-brief-miller-construction-breaks-ground-on-the-35-6.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-22-brief-sauer-construction-wins-a-48m-dod-contract-for-a-ch-5.html">1.22 — BRIEF: Sauer Construction wins a $48M DoD contract for a CH-53K gearbox facility in North Carolina — Jacksonville Daily Record, Mon Dec 14, 2026</a></h3><p class="deck">What happened: Jacksonville-based Sauer Construction announced Dec. 14 that it landed a $48 million Department of Defense contract for the construction phase of its Early Contractor Involvement project with Naval Facilities…</p><a class="cont" href="../../tech/story/2026-12-15-1-22-brief-sauer-construction-wins-a-48m-dod-contract-for-a-ch-5.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-23-brief-california-s-solar-and-battery-property-tax-exclusion.html">1.23 — BRIEF: California's solar and battery property-tax exclusion expires Jan. 1, 2027 — Canary Media, Mon Dec 14, 2026</a></h3><p class="deck">What happened: Since 1980, California law has excluded solar and battery installations from higher property taxes; that exclusion is about to expire. Absent a legislative fix, starting Jan. 1, 2027 every county must begin…</p><a class="cont" href="../../tech/story/2026-12-15-1-23-brief-california-s-solar-and-battery-property-tax-exclusion.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-24-brief-floating-solar-grows-fivefold-on-ohio-reservoirs-in-2.html">1.24 — BRIEF: Floating solar grows fivefold on Ohio reservoirs in 2026 — Canary Media, Mon Dec 14, 2026</a></h3><p class="deck">What happened: Ohio floating solar capacity has grown fivefold this year, to just under 10 MW across three reservoirs, all serving water utilities. Developer D3Energy built all three: the village of Monroeville at 6 MW and the…</p><a class="cont" href="../../tech/story/2026-12-15-1-24-brief-floating-solar-grows-fivefold-on-ohio-reservoirs-in-2.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-25-brief-eg4-electronics-takes-reservations-for-the-homestead.html">1.25 — BRIEF: EG4 Electronics takes reservations for the Homestead 60, a preassembled solar-plus-battery kit — Fast Company, Mon Dec 14, 2026</a></h3><p class="deck">What happened: Texas startup EG4 Electronics is taking reservations for the Homestead 60, a preassembled, ground-mounted solar-plus-battery kit roughly the size of a shed: a structure holding 24 solar panels across ground-mounted…</p><a class="cont" href="../../tech/story/2026-12-15-1-25-brief-eg4-electronics-takes-reservations-for-the-homestead.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-26-brief-synchrony-financing-is-embedded-in-housecall-pro-esti.html">1.26 — BRIEF: Synchrony financing is embedded in Housecall Pro estimates and invoices — ACHR News, Mon Dec 14, 2026 (underlying announcement Dec 10)</a></h3><p class="deck">What happened: Synchrony is expanding its independent-software-vendor partnerships; its new integration with Housecall Pro embeds promotional financing into estimates and invoices. Housecall Pro is a field service platform…</p><a class="cont" href="../../tech/story/2026-12-15-1-26-brief-synchrony-financing-is-embedded-in-housecall-pro-esti.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-27-brief-atlas-copco-discloses-an-ongoing-cyber-security-incid.html">1.27 — BRIEF: Atlas Copco discloses an ongoing cyber security incident — Atlas Copco Group, Mon Dec 14, 2026</a></h3><p class="deck">What happened: Atlas Copco Group said in its own Dec 14 release that an ongoing cyber security incident has been detected, remediation actions have been activated, and relevant resources are working to regain complete integrity…</p><a class="cont" href="../../tech/story/2026-12-15-1-27-brief-atlas-copco-discloses-an-ongoing-cyber-security-incid.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-28-brief-a-70-mile-stretch-of-florida-s-turnpike-closed-dec-14.html">1.28 — BRIEF: A 70-mile stretch of Florida's Turnpike closed Dec 14 for the G20 summit — USA TODAY, Mon Dec 14, 2026</a></h3><p class="deck">What happened: For the G20 Leaders' Summit, a roughly 70-mile stretch of Florida's Turnpike was scheduled to close on Monday Dec 14: northbound lanes from State Road 836 in Miami-Dade to Southern Boulevard in Palm Beach County,…</p><a class="cont" href="../../tech/story/2026-12-15-1-28-brief-a-70-mile-stretch-of-florida-s-turnpike-closed-dec-14.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-29-brief-watchdog-finds-waste-and-abuse-in-california-high-spe.html">1.29 — BRIEF: Watchdog finds waste and abuse in California High-Speed Rail adviser contracts — Construction Dive, Mon Dec 14, 2026</a></h3><p class="deck">What happened: California High-Speed Rail Authority executives "engaged in both waste and abuse" on more than $2.2 million in legal and financial adviser contracts from September 2024 through early October 2025, per the…</p><a class="cont" href="../../tech/story/2026-12-15-1-29-brief-watchdog-finds-waste-and-abuse-in-california-high-spe.html">Read the full story &rarr;</a></div>
+<div class="item"><h3 class="item-head"><a href="../../tech/story/2026-12-15-1-30-brief-pennsylvania-democrats-unveil-a-100-day-clean-energy.html">1.30 — BRIEF: Pennsylvania Democrats unveil a 100-day clean-energy plan built on distributed energy — Canary Media, Mon Dec 14, 2026</a></h3><p class="deck">What happened: Pennsylvania Democratic energy leadership, with nonprofit PennFuture, released a 100-day legislative blueprint after November elections gave Democrats full state-government control for the first time in three…</p><a class="cont" href="../../tech/story/2026-12-15-1-30-brief-pennsylvania-democrats-unveil-a-100-day-clean-energy.html">Read the full story &rarr;</a></div><a class="photolink" href="../../tech/story/2026-12-15-1-2-florida-mco-board-approves-a-net-934-6m-increase-to-orlando.html"><figure class="photo small"><img src="../../img/tech-2026-12-15-inline.jpg" alt="Riverfront Plaza along Independent Drive in Jacksonville, looking east" loading="lazy"><figcaption>Riverfront Plaza along Independent Drive looking east — Gateway Jax and KETTLER will develop a $250M, roughly 20-story hotel and residences tower on the former Jacksonville Landing site, construction expected to begin in 2028 (Florida YIMBY, Dec 14).<span class="credit">Rendering: Gateway Jax via Florida YIMBY</span></figcaption></figure></a>
+<h2 id="sec-2">Section 3 — Not confirmed</h2><div class="item"><p class="deck">Karman Industries $320M Series B — Dec 14 cooling-press coverage is a re-report of a Dec 11 announcement, already covered — Cooling Post published a Dec 14 report on Karman Industries' $320M Series B for CO2-based data center…</p><a class="cont" href="../../tech/story/2026-12-15-section-3-not-confirmed.html">Read this section in full &rarr;</a></div>
+<h2 id="sec-3">About the reporting window</h2><div class="item"><p class="deck">Confirmed in-window (Dec 14, 5:00 AM – Dec 15, 5:00 AM ET) publications: items 1.1 (Spectrum News / Bay News 9, Dec 14, corroborated the same day), 1.2 (AAAE, Dec 14), 1.3, 1.5, 1.18 and 1.29 (Construction Dive and PR Newswire,…</p><a class="cont" href="../../tech/story/2026-12-15-about-the-reporting-window.html">Read this section in full &rarr;</a></div><p class="totop"><a href="#top">Back to top ↑</a></p></article></div>
+<footer><div class="fin"><b>Sharma Electric &amp; HVAC</b> · Sharma News, updated daily at 5:00 AM ET. News summaries for the Sharma team. Not legal or financial advice.</div></footer>
+<script>if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) { addEventListener("load", function(){ navigator.serviceWorker.register("../../sw.js?kit=https://sharma-kit.sharma-crew.workers.dev", { scope: "/sharma-news/" }).catch(function(){}); }); }</script>
+</body></html>

@@ -455,7 +455,12 @@ IMAGES = {
     "The U.S. Capitol at dusk — the Senate on Wednesday, Nov 18 cleared the BAAJA permitting bill's last 60-vote hurdle (final cloture 65–31), leaving only a simple-majority passage vote.",
     "Photo: Heatmap News"),
   "finance": ("2026-11-27-lead.jpg", "Wall Street trading floor",
-    "Sunday, December 13: a closed-market day \u2014 Friday's closes stand (S&P 500 7,066.17, Nasdaq 23,587.96, Dow 48,993.88, 10-year 4.88%, MND 30-year 7.25%) \u2014 while Xi arrived in Miami for the G20 at Doral (Dec 14\u201315), Trump declined to confirm a trade-truce extension (expires Jan 10, 2027), futures reopened +0.3% to +0.5%, CME FedWatch firmed to 82.7% for a January hike, AAA Florida diesel fell a seventh straight day to $5.1840, Bitcoin was flat at $47,601.21 and ICP's increase (up to +7.5%) takes effect today, Mon Dec 14.",
+    "Monday, December 14: S&P 500 fell 1.15% to 6,984.58 \u2014 first close below 7,000 since Nov 20 \u2014 Dow \u22121.01% to 48,499.55, Nasdaq \u22121.18%, as chips slid on the Nvidia China-licence letter (Nvidia \u22123.07% to a 19-month low); the 10-year eased to 4.86%, MND's 30-year held at 7.25%, CME FedWatch held ~85% for a January hike, LME copper cash broke below $12,000 to $11,696.00/t, Nucor raised HRC a 21st straight week to $1,375/st, AAA Florida diesel fell an eighth straight day to $5.1631, Oracle beat after the close and the G20 opened at Doral with no U.S. tariff rate set \u2014 Carrier residential +8% takes effect today, Tue Dec 15.",
+    "Photo: Motley Fool"),
+ },
+ "2026-12-15": {
+  "lead": ("2026-11-27-lead.jpg", "Wall Street trading floor",
+    "Monday, December 14: stocks fell \u2014 S&P 500 \u22121.15% to 6,984.58, its first close below 7,000 since Nov 20, Dow \u22121.01% to 48,499.55, Nasdaq \u22121.18% \u2014 as chips slid on the Nvidia China-licence letter (Nvidia \u22123.07% to $123.62, a 19-month low), while the 10-year eased to 4.86%, MND's 30-year held at 7.25%, LME copper cash broke below $12,000 to $11,696.00/t, Nucor raised HRC a 21st straight week to $1,375/st, AAA Florida diesel fell an eighth straight day to $5.1631, Oracle beat after the close (revenue $22.089B, EPS $2.04) and the G20 opened at Doral with no U.S. tariff rate set.",
     "Photo: Motley Fool"),
  },
  "2026-12-14": {
@@ -635,6 +640,14 @@ def photo_html(entry, prefix, cls=""):
 
 # ---------- at-a-glance + key numbers (from each report's own summary) ----------
 FIN_GLANCE = {
+ "2026-12-15": [
+   "Monday, December 14 was a full trading day, and a down one: S&P 500 6,984.58 (\u221281.59, \u22121.15%) \u2014 first close below 7,000 since Nov 20 \u2014 Dow 48,499.55 (\u22121.01%), Nasdaq 23,308.75 (\u22121.18%), Russell 2000 2,620.58 (\u22120.97%), VIX 24.61 (+5.85%); chips led down (SOX \u22123.07%) after a bipartisan Senate letter urged Commerce to suspend Nvidia's China chip-export licences \u2014 Nvidia \u22123.07% to $123.62, a 19-month low. Bonds eased: par 10-year 4.86% (\u22122 bp), 2-year 4.72%, 30-year 5.24%; funds target 4.00%\u20134.25%, prime 7.25%.",
+   "January pricing held its weekend firmness: CME FedWatch ~85% for a Jan 26\u201327 hike (from ~69% a week earlier; cumulative +50 bp through March ~51.2%); prediction markets lower at ~77%\u201378.5% (separate series); dollar index ~105.71, a 21-month high. Mortgages flat: MND 30-year 7.25% (unchanged), 15-year 6.87%, FHA 6.87% (+1 bp), VA 6.89% (+2 bp), jumbo 7.41% (+1 bp); Zillow purchase 7.04% (unchanged); Freddie Mac 7.23% stands to Thu Dec 17.",
+   "Copper broke below $12,000 on the officials: LME cash $11,696.00/t (\u2212$311.00), three-month $11,758.00/t, stocks 334,325 t; COMEX front month $5.2350/lb (\u22122.86%). Steel's escalator ran a 21st week: Nucor HRC $1,375/st (+$10), CSI $1,445 (+$10), lead times 3\u20135 weeks. Lumber essentially unchanged (~$553.50\u2013$554.00; exact settlement quarantined). No new PVC or R-454B print.",
+   "Oil steadied after Friday's ~6% plunge: WTI $77.52 (+0.41%), Brent $84.78 (+$0.01) on Hormuz tanker strikes. Fuel fell an eighth day: AAA Monday \u2014 U.S. regular $3.4171, U.S. diesel $5.2403; Florida regular $3.3041 (\u22121.05c), Florida diesel $5.1631 (\u22122.09c, eighth straight new low for this run). Gold front month $3,667.30/oz (\u22121.43%), most-active Feb $3,689.60; silver $41.730 (\u22123.61%). Bitcoin $45,740.22 (\u22123.91%). Builders fell 3\u20134%: DHI $139.17, PHM $119.87, LEN $72.88 \u2014 Lennar reports Wed Dec 16 after the close.",
+   "After the close Oracle beat: Q2 FY27 revenue $22.089B (+38%) vs ~$21.33B consensus, non-GAAP EPS $2.04 vs $1.89; cloud revenue $14.3B (+80%), RPO $638B, Q2 free cash flow \u2212$24.4B on ~$30.8B capex; FY27 EPS guidance raised to $8.10+; shares spiked ~+4\u20136% after hours, then faded toward flat on the call. G20 day one at Doral: Xi criticised protectionism, Trump announced a Russia\u2013Ukraine Christmas ceasefire (Dec 24\u201326) and signed a U.S.\u2013Argentina tech memo; Vietnam and India statements announced \u2014 but neither sets a U.S. tariff rate (USTR Section 301 still governs: Vietnam up to 35% / 20% with agreement, India up to 25% / 17%; comments due Jan 5); the China truce still expires Jan 10, no extension \u2014 Trump\u2013Xi dinner tonight.",
+   "Altos Florida unchanged a fourth read (page dated Tue Dec 15: $470,000 / 86,633 / MAI 30 / 43% cut). Today, Tue Dec 15: November PPI + Empire State at 8:30 AM ET (headline consensus \u22120.2% m/m / +5.8% y/y Econoday, \u22120.1% / +6.0% Dow Jones); Carrier residential (+8%) and Wilo pumps (+7.5%) take effect; Trump\u2013Xi dinner tonight. Ahead: retail sales + industrial production Wed, Lennar Wed after close, Freddie Mac Thu Dec 17, ECB/BoE Thu, BoJ Fri Dec 18. No new U.S. construction filing dated Monday.",
+ ],
  "2026-12-14": [
    "Sunday, December 13 was a closed-market day \u2014 Friday's closes stand: S&P 500 7,066.17 (+0.28%), Nasdaq 23,587.96 (+1.09%), Dow 48,993.88 (\u22120.31%), Russell 2000 2,646.16, VIX 23.25; par 10-year 4.88%, 2-year 4.74%, 30-year 5.26%; MND 30-year 7.25%; WTI $77.20, Brent $84.77; LME copper cash $12,007.00/t, COMEX $5.3890/lb. Funds target 4.00%\u20134.25%, prime 7.25%.",
    "Xi arrived in Miami Sunday for the G20 at Trump National Doral (Mon\u2013Tue Dec 14\u201315, Trump\u2013Xi dinner Tuesday night); asked Sunday whether Xi had agreed to extend the trade truce (expires Jan 10, 2027), Trump declined to confirm \u2014 the extension is still verbal only. Futures reopened firmer Sunday evening: S&P 500 futures +0.4%, Nasdaq 100 +0.3%, Dow +0.3% (Barron's, after 6 PM ET); Reuters' early-Monday wrap: S&P futures +0.5%, Brent +0.3% to $85.01, WTI +0.2% to $77.34, Nikkei +2.0%.",
@@ -856,6 +869,7 @@ FIN_GLANCE = {
    "Oil settled slightly higher (Brent $93.14, WTI $86.01); AAA diesel held under $6 at $5.98/gal. Central Florida October closings fell 4.0% YoY with the median at $390,000 (+1.3%)."],
 }
 FIN_NUMBERS = {
+ "2026-12-15": [("S&P 500 (Mon)", "6,984.58 · −1.15% · below 7,000"), ("10-yr Treasury (Mon)", "4.86% · 2-yr 4.72%"), ("MND daily 30-yr (Mon)", "7.25% · unchanged"), ("FedWatch Jan hike (Mon)", "~85% · was ~69% a week ago"), ("LME copper cash (Mon)", "$11,696.00/t · −$311 · below $12k"), ("Nucor HRC (Mon)", "$1,375/st · +$10 · 21st rise"), ("AAA FL diesel (Mon)", "$5.1631/gal · −2.09¢ · 8th new low"), ("Carrier increase", "+8% residential · today Tue Dec 15")],
  "2026-12-14": [("U.S. markets (Sun)", "Closed \u2014 Fri closes stand"), ("10-yr Treasury (Fri)", "4.88% \u00b7 2-yr 4.74%"), ("MND daily 30-yr (Fri)", "7.25% \u00b7 stands"), ("FedWatch Jan hike (Sun)", "82.7% \u00b7 was ~73.5% Fri"), ("S&P 500 futures (Sun eve)", "+0.4% \u00b7 Nasdaq +0.3%"), ("LME copper cash (Fri)", "$12,007.00/t \u00b7 officials"), ("AAA FL diesel (Sun)", "$5.1840/gal \u22122.76\u00a2 \u00b7 7th new low"), ("ICP increase", "Up to +7.5% \u00b7 today Mon Dec 14")],
  "2026-12-12": [("10-yr Treasury (Fri)", "4.88% \u22125 bp"), ("MND daily 30-yr (Fri)", "7.25% \u22128 bp \u00b7 low since Nov 9"), ("WTI crude (Fri)", "$77.20 \u22125.75% \u00b7 low since Aug"), ("S&P 500 (Fri)", "7,066.17 +0.28% \u00b7 week \u22123.16%"), ("FedWatch Jan hike (Fri)", "~73.5%"), ("LME copper cash (Fri)", "$12,007.00/t \u2212$263"), ("COMEX copper (Fri)", "$5.3890/lb \u22121.57%"), ("AAA FL diesel (Fri)", "$5.2369/gal \u22122.40\u00a2 \u00b7 5th new low")],
  "2026-12-10": [("Fed funds target (Wed)", "4.00–4.25% · +25 bp · 12–0"), ("Dot plot end-2027 median", "4.625% · two more hikes"),
@@ -1373,8 +1387,18 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "Trump signs the stopgap funding bill (H.R. 1520) with full-year military construction money of $28.6B, up 45% for 290+ projects (AP, Dec 12); ACHR News weighs booming behind-the-meter gas for data centers against building gas restrictions now before the Supreme Court, and retells the refrigerant transition ahead of the 2029 allowance cliff (ACHR News, Dec 12). In Florida, the Epic Universe Dark Universe coaster prepares to go vertical in Orlando and Orlando moves the Corrine Drive bid opening to Dec 16; UF's $1.45B stadium renovation is approved (update). Product Spotlight (carried from Friday): Enphase Energy IQ Solid-State Transformer (electrical) and Rheem Torin commercial heat pump water heater (HVAC)."),
  "2026-12-14": ("sharma-tech-news-2026-12-14-*", "Monday, December 14, 2026",
    "AdventHealth to build a 120-bed hospital plus an 80,000 sq. ft. medical office building in Winter Haven, Polk County (announced Dec 11, reported Dec 12-13); CoreWeave plans a 192.5 MW AI data center campus in Indiantown, Florida (announced Dec 10, reported Dec 13); the 9th Edition Florida Building Code takes effect Dec 31, 2026; and the first Starship Super Heavy booster for a Florida launch arrives at Kennedy Space Center. Product Spotlight (new today): Klein Tools Speed Wind Multi-Groove Fiberglass Fish Tape, 100-ft (electrical) and STULZ CyberAir 3 Pro DX precision cooling (HVAC)."),
+ "2026-12-15": ("sharma-tech-news-2026-12-15-*", "Tuesday, December 15, 2026",
+   "UPDATE: Hillsborough College trustees unanimously approve the Rays stadium ground lease (Dec 14) for the $2.36B stadium; MCO board approves a net $934.6M capital increase including at least 7 new Airside 2 gates (Orange County, in territory); power groups press DOE to avoid blanket restrictions on foreign grid parts ahead of the Dec 24 rule; Kiewit proceeds on Broadwing Energy, the first U.S. utility-scale gas plant with carbon capture; and Applied Digital lines up $1.49B for the Meta-leased Delta Forge 1 campus. Product Spotlight (new today): Enphase IQ System Controller 4 (electrical) and Bosch SCS Light 14.3 Air Conditioner (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-12-15": {
+  "lead": ("tech-2026-12-15-lead.webp", "The final beam of Broward Health's new medical office building raised into place in Fort Lauderdale",
+    "The final beam of Broward Health's new medical office building is raised into place in Fort Lauderdale — Robins & Morton topped out the $130.8M, 188,000 sq. ft. building with 129 exam rooms, plus a 7-story, 700-space garage (Construction Dive, Dec 14).",
+    "Photo courtesy of Broward Health via Construction Dive"),
+  "inline": ("tech-2026-12-15-inline.jpg", "Riverfront Plaza along Independent Drive in Jacksonville, looking east",
+    "Riverfront Plaza along Independent Drive looking east — Gateway Jax and KETTLER will develop a $250M, roughly 20-story hotel and residences tower on the former Jacksonville Landing site, construction expected to begin in 2028 (Florida YIMBY, Dec 14).",
+    "Rendering: Gateway Jax via Florida YIMBY"),
+ },
  "2026-12-14": {
   "lead": ("tech-2026-12-14-lead.jpg", "Rendering of the AdventHealth Winter Haven hospital campus",
     "Rendering of the AdventHealth Winter Haven hospital campus in Polk County — a 120-bed full-service hospital plus a four-storey, 80,000 sq. ft. medical office building, construction starting early 2027 and completing 2029 (Business Observer, Dec 12).",
@@ -1611,6 +1635,14 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-12-15": {
+  "2.1": ("tech-enphase-sc4.png", "Enphase IQ System Controller 4",
+    "The Enphase IQ System Controller 4 — a service-entrance-rated microgrid interconnection device (200 A, 160 A continuous) bringing whole-home backup and up to 100 A of standby-generator integration to homes where the IQ Meter Collar is not approved. First U.S. shipments announced Dec 14, 2026; the release publishes no price (Enphase's store page lists $1,619.00).",
+    "Photo: Enphase Energy"),
+  "2.2": ("tech-bosch-scs.png", "Bosch SCS Light 14.3 air conditioner",
+    "The Bosch SCS Light 14.3 — lead unit of Bosch Home Comfort's new affordable lineup: 14.3 SEER2, 1.5 to 5 tons, R-454B, microchannel coil and a salt-spray-rated finish built for southern and coastal climates. Announced Dec 14, 2026; price not published.",
+    "Photo: Bosch Home Comfort"),
+ },
  "2026-12-14": {
   "2.1": ("tech-klein-fishtape.png", "Klein Tools Speed Wind Multi-Groove Fiberglass Fish Tape, 100-ft",
     "The Klein Tools Speed Wind Multi-Groove Fiberglass Fish Tape — a 100-ft grooved fiberglass fish tape whose Speed Wind case rewinds about twice as fast using a 1/4-in screwdriver or 3/4-in conduit. Reported Dec 7, 2026; price not published.",
@@ -2128,9 +2160,9 @@ body = f"""
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
 <a class="photolink" href="tech/index.html">{photo_html(tech_lead, "")}</a>
-<h2 class="headline"><a href="tech/index.html">AdventHealth builds a 120-bed hospital in Winter Haven, CoreWeave plans a 192.5 MW campus in Indiantown, and the 9th Edition Florida Building Code lands Dec 31</a></h2>
-<p class="spotline">Product Spotlight — Electrical: <b>Klein Tools Speed Wind Multi-Groove Fiberglass Fish Tape, 100-ft</b> · HVAC: <b>STULZ CyberAir 3 Pro DX Precision Cooling</b></p>
-<p class="byline">Sharma Tech · Edition of Dec 14, 2026</p>
+<h2 class="headline"><a href="tech/index.html">Rays stadium lease approved in Tampa, MCO adds $934.6M in capital projects, and power groups press DOE on foreign grid parts</a></h2>
+<p class="spotline">Product Spotlight — Electrical: <b>Enphase IQ System Controller 4</b> · HVAC: <b>Bosch SCS Light 14.3 Air Conditioner</b></p>
+<p class="byline">Sharma Tech · Edition of Dec 15, 2026</p>
 <a class="cont" href="tech/index.html">Read today's tech briefing →</a></div>
 {permit_card}
 <h2 class="sec">Legal — Back Issues</h2><ul class="arch">{legal_arch}</ul>
