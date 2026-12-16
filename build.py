@@ -1306,7 +1306,9 @@ LEGAL = {  # date -> (weekday label, biggest-story one-liner for hub cards/lists
  "2026-12-14": ("Monday, December 14, 2026",
    "Biggest story: a thin Sunday \u2014 UPDATE: Judge Reyes orders East Potomac reopened by Thu Jan 15, 2027, with a joint operating plan due Wed Dec 23, 2026 (details reported Sun Dec 13); plus the Tsarnaev juror-bias ruling and the Ninth Circuit's Nexstar/Tegna hold-separate affirmance (both Fri Dec 11), AG Uthmeier's PortMiami examination, the Mimms bid-steering sentence, and a Chapter 11 filing dated Dec 13."),
  "2026-12-15": ("Tuesday, December 15, 2026",
-   "Biggest story: the Supreme Court's Mon Dec 14 orders list denies review of the Texas and Louisiana Ten Commandments classroom laws \u2014 the Fifth Circuit rulings stand, with no grants and no merits opinion; plus the Comey dismissal, the FEMA grant-conditions vacatur, the Kalshi ruling and the 24-state CFTC suit, Florida EO 26-262 (G20 emergency), AG Uthmeier's Meta/Muse subpoena, Florida DOR corporate-tax relief to May 18, 2027, and the Character.AI sale hearing opening with no ruling."),
+   "Biggest story: the Supreme Court's Mon Dec 14 orders list denies review of the Texas and Louisiana Ten Commandments classroom laws \u2014 the Fifth Circuit rulings stand, with no grants and no merits opinion; plus the Comey dismissal, the FEMA grant-conditions vacatur, the Kalshi ruling and the 24-state CFTC suit, Florida EO 26-262 (G20 emergency), AG Uthmeier's Meta/Muse subpoena, Florida DOR corporate-tax relief to May 18, 2027, and the Character.AI sale hearing opening with no ruling."),,
+ "2026-12-16": ("Wednesday, December 16, 2026",
+   "Biggest story: Brightspeed files Chapter 11 on Tue Dec 15 \u2014 the Apollo-backed fiber builder (S.D. Tex., No. 26-90841) entered with $2.5B in DIP financing committed and won approval for the first $600M draw the same day; plus Minnesota's murder charge against a Border Patrol agent in the Pretti killing, the Supreme Court's 26A458 emergency denial, the House's 212\u2013216 NDAA rule rejection, Florida EO 26-263 and the Cabinet's 287(g) repayment warning, the FTC's $100M FleetCor fuel-card order, and Caesarstone's silica Chapter 11."),
 }
 
 def fin_report(date):
@@ -2187,8 +2189,8 @@ body = f"""
 <div class="front">
 <div class="story nyt-lead"><span class="kicker">Legal Briefing</span>
 <a class="photolink" href="{LEGAL_BASE}/">{photo_html(home_imgs.get("legal"), "")}</a>
-<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-15'][1]}</a></h2>
-<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 14, 2026</p>
+<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-16'][1]}</a></h2>
+<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 15, 2026</p>
 <a class="cont" href="{LEGAL_BASE}/">Read today's legal briefing →</a></div>
 <div class="story"><span class="kicker">Finance Briefing</span>
 <a class="photolink" href="finance/index.html">{photo_html(home_imgs.get("finance"), "")}</a>
