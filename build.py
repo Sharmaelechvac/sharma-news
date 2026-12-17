@@ -1429,8 +1429,18 @@ TECH = {  # date -> (report glob, weekday label, archive one-liner)
    "UPDATE: Hillsborough College trustees unanimously approve the Rays stadium ground lease (Dec 14) for the $2.36B stadium; MCO board approves a net $934.6M capital increase including at least 7 new Airside 2 gates (Orange County, in territory); power groups press DOE to avoid blanket restrictions on foreign grid parts ahead of the Dec 24 rule; Kiewit proceeds on Broadwing Energy, the first U.S. utility-scale gas plant with carbon capture; and Applied Digital lines up $1.49B for the Meta-leased Delta Forge 1 campus. Product Spotlight (new today): Enphase IQ System Controller 4 (electrical) and Bosch SCS Light 14.3 Air Conditioner (HVAC)."),
  "2026-12-16": ("sharma-tech-news-2026-12-16-*", "Wednesday, December 16, 2026",
    "UPDATE: OUC board unanimously approves the Stanton dual-fuel energy plan (Orange County, in territory), dropping the 2027 coal exit; WWE breaks ground on its roughly $100M Performance Center in downtown Orlando (Orange County, in territory); deep transportation cuts stay in the stopgap through March 19, 2027; materials prices fall 1.5% in November but stay up 9.4% on the year with copper wire and cable up 24.7%; and Oracle completes the Abilene Stargate campus ahead of schedule. Product Spotlight (new today): SolarEdge Nexis (electrical) and Thermal Master THOR 004 – Leak Master (HVAC)."),
+ "2026-12-17": ("sharma-tech-news-2026-12-17-*", "Thursday, December 17, 2026",
+   "Sphere Entertainment and Universal announce intent to develop an 18,000-seat Sphere venue at Universal Orlando (Orange County, in territory); UPDATE: Jacobs is selected for MCO's Airside 2 wing expansion adding 8 gates; ABC backlog rises to 8.6 months while confidence slips; HVAC technician shortage could reach 89,000 by 2030; and Georgia orders large-load customers to cover more of their fuel costs. Product Spotlight (new today): Eaton NeoCore medium-voltage solid-state transformer (electrical) and Ecoforest ecoGEO+ 4-25 PRO ground-source heat pump (HVAC)."),
 }
 TECH_IMAGES = {  # photos pulled from the articles the report cites
+ "2026-12-17": {
+  "lead": ("tech-2026-12-17-lead.jpg", "Rendering of the proposed Lake Eola Gateway entrance in downtown Orlando",
+    "Rendering of the proposed Lake Eola Gateway entrance in downtown Orlando — city staff recommend the Appearance Review Board approve demolishing the six-story City Centre building (built 1925) at 205 E. Central Blvd to build the new park entrance (Orlando Shine, Dec 16).",
+    "Rendering: City of Orlando via Orlando Shine"),
+  "inline": ("tech-2026-12-17-inline.jpg", "The Link at Boca exterior in Boca Raton",
+    "The Link at Boca exterior — the 8-story mixed-use project at 680 West Yamato Road, next to the Boca Raton Tri-Rail station, has topped out with 340 apartments, more than 20,000 sq. ft. of retail and a 650-space garage (Florida YIMBY, Dec 16).",
+    "Photo: 13th Floor Investments via Florida YIMBY"),
+ },
  "2026-12-16": {
   "lead": ("tech-2026-12-16-lead.jpg", "The two coal-fired units at the Stanton Energy Center in east Orlando",
     "The two coal-fired units at the Stanton Energy Center in east Orlando — the OUC board on Dec 15 unanimously approved a new energy plan converting both units to run on coal or natural gas, with no deadline for ending coal use (Central Florida Public Media, Dec 15).",
@@ -1683,6 +1693,11 @@ TECH_IMAGES = {  # photos pulled from the articles the report cites
  },
 }
 TECH_SPOT = {  # date -> report item no. -> photo entry (from the cited article/product page)
+ "2026-12-17": {
+  "2.2": ("tech-ecoforest.jpg", "Ecoforest ecoGEO+ 4-25 PRO indoor ground-source heat pump",
+    "The Ecoforest ecoGEO+ 4-25 PRO — an indoor water-to-water ground-source heat pump on natural refrigerant R290 (propane): 3.9-25 kW heating, active cooling to 24.4 kW, up to 8 units in cascade for 200 kW, and domestic hot water to 75 °C without auxiliary heating. Launched Dec 16, 2026; price not published, specifications labelled preliminary by the manufacturer.",
+    "Photo: Ecoforest"),
+ },
  "2026-12-16": {
   "2.1": ("tech-solaredge-nexis.jpg", "SolarEdge Nexis three-phase solar-plus-storage system installed in a garage",
     "The SolarEdge Nexis — a next-generation residential solar-plus-storage system with single-phase (2.2-10 kW) and three-phase (8-20 kW) SiC inverters under one part number per phase, click-together 5 kWh LFP battery blocks scaling to 80 kWh per inverter, and full-home backup up to 20 kW. Commercially launched in the Netherlands Dec 15, 2026; price not published, no U.S. availability stated.",
@@ -2216,9 +2231,9 @@ body = f"""
 </div>
 <div class="techfeature"><span class="kicker">Construction · Engineering · Tech</span>
 <a class="photolink" href="tech/index.html">{photo_html(tech_lead, "")}</a>
-<h2 class="headline"><a href="tech/index.html">OUC approves Stanton dual-fuel plan in Orlando, WWE breaks ground on $100M Performance Center, and transportation cuts stay in the stopgap</a></h2>
-<p class="spotline">Product Spotlight — Electrical: <b>SolarEdge Nexis</b> · HVAC: <b>Thermal Master THOR 004 – Leak Master</b></p>
-<p class="byline">Sharma Tech · Edition of Dec 16, 2026</p>
+<h2 class="headline"><a href="tech/index.html">Sphere venue announced for Universal Orlando, Jacobs picked for MCO Airside 2 expansion, and backlog rises as confidence slips</a></h2>
+<p class="spotline">Product Spotlight — Electrical: <b>Eaton NeoCore</b> · HVAC: <b>Ecoforest ecoGEO+ 4-25 PRO</b></p>
+<p class="byline">Sharma Tech · Edition of Dec 17, 2026</p>
 <a class="cont" href="tech/index.html">Read today's tech briefing →</a></div>
 {permit_card}
 <h2 class="sec">Legal — Back Issues</h2><ul class="arch">{legal_arch}</ul>
