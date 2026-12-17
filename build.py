@@ -1325,6 +1325,8 @@ LEGAL = {  # date -> (weekday label, biggest-story one-liner for hub cards/lists
    "Biggest story: the Supreme Court's Mon Dec 14 orders list denies review of the Texas and Louisiana Ten Commandments classroom laws \u2014 the Fifth Circuit rulings stand, with no grants and no merits opinion; plus the Comey dismissal, the FEMA grant-conditions vacatur, the Kalshi ruling and the 24-state CFTC suit, Florida EO 26-262 (G20 emergency), AG Uthmeier's Meta/Muse subpoena, Florida DOR corporate-tax relief to May 18, 2027, and the Character.AI sale hearing opening with no ruling."),
  "2026-12-16": ("Wednesday, December 16, 2026",
    "Biggest story: Brightspeed files Chapter 11 on Tue Dec 15 \u2014 the Apollo-backed fiber builder (S.D. Tex., No. 26-90841) entered with $2.5B in DIP financing committed and won approval for the first $600M draw the same day; plus Minnesota's murder charge against a Border Patrol agent in the Pretti killing, the Supreme Court's 26A458 emergency denial, the House's 212\u2013216 NDAA rule rejection, Florida EO 26-263 and the Cabinet's 287(g) repayment warning, the FTC's $100M FleetCor fuel-card order, and Caesarstone's silica Chapter 11."),
+ "2026-12-17": ("Thursday, December 17, 2026",
+   "Biggest story: Optimum Communications enters a prepackaged Chapter 11 on Wed Dec 16 \u2014 the RSA, backed by holders of more than two-thirds of CSC Holdings' ~$22B of funded debt, cuts total funded debt from ~$25.3B to ~$7.4B (a $17.9B reduction) with confirmation expected in late January 2027; plus the FTC's record $1 billion COPPA settlement with Google, the Supreme Court's vacatur of the Alabama congressional-map rulings and its grant of United States v. Carroll, the House's split night (FISA extension passes, NDAA fails, ROTOR Act to the President), four states' suit against the major AI developers, the Character.AI sale approval, Miami-Dade's veto of the MIA no-bid jet-terminal deal, and DHS's termination of TPS for Sudan."),
 }
 
 def fin_report(date):
@@ -2220,8 +2222,8 @@ body = f"""
 <div class="front">
 <div class="story nyt-lead"><span class="kicker">Legal Briefing</span>
 <a class="photolink" href="{LEGAL_BASE}/">{photo_html(home_imgs.get("legal"), "")}</a>
-<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-16'][1]}</a></h2>
-<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 15, 2026</p>
+<h2 class="headline"><a href="{LEGAL_BASE}/">{LEGAL['2026-12-17'][1]}</a></h2>
+<p class="byline">Legal Briefing — Harvey, Legal Advisor · Edition of Dec 17, 2026</p>
 <a class="cont" href="{LEGAL_BASE}/">Read today's legal briefing →</a></div>
 <div class="story"><span class="kicker">Finance Briefing</span>
 <a class="photolink" href="finance/index.html">{photo_html(home_imgs.get("finance"), "")}</a>
